@@ -1,33 +1,36 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public class BuildManager : MonoBehaviour
 {
     public static BuildManager instance;
-    [SerializeField] public Dictionary<Vector3, string> grid;
-
-    public GameObject wallPrefab;
+    public Tilemap grid;
+    [SerializeField]public Dictionary<Vector3Int, string> gameobjGrid;
     public PlayerScript player;
+
+    [Header("Tiles")]
+    public Tile wall;
+    public Tile spike;
     private void Awake()
     {
         instance = this;
     }
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
+        if (Input.GetMouseButton(0))
         {
             var mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
             var roundedPos = Vector3Int.RoundToInt(mousePos);
             roundedPos.z = 0;
 
-            if (grid.ContainsKey(roundedPos) || roundedPos == player.posToGo) 
+            if(grid.GetTile(roundedPos) || gameobjGrid.ContainsKey(roundedPos) || roundedPos == player.posToGo)
             {
                 print("occupied");
             }
             else
             {
-                var newWall = Instantiate(wallPrefab);
-                newWall.transform.position = roundedPos;
+                grid.SetTile(roundedPos, wall);
             }
         }
     }

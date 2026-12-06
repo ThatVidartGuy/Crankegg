@@ -1,5 +1,6 @@
 using System.Collections.Generic;
 using UnityEngine;
+using UnityEngine.Tilemaps;
 
 public class PlayerScript : MonoBehaviour
 {
@@ -16,7 +17,6 @@ public class PlayerScript : MonoBehaviour
     public float speed;
     public float cooldown;
     public float waitTime;
-    public GameObject spikesWalk;
 
     [Header("Dead")]
     public bool dead;
@@ -43,36 +43,65 @@ public class PlayerScript : MonoBehaviour
             if (cooldown >= waitTime)
             {
                 cooldown = 0;
-                var newDir = posToGo + dir;
+                Vector3Int newDir = Vector3Int.RoundToInt(posToGo + dir);
 
-                if (!buildManager.grid.ContainsKey(newDir))
+                if (buildManager.grid.GetTile(newDir)) //Si hay un Tile
                 {
-                    CreateSpike();
-                    posToGo = newDir;
-                }
-                else
-                {
-                    string id = buildManager.grid[newDir];
+                    TileBase tile = buildManager.grid.GetTile(newDir);
 
-                    if (id == "wall")
+                    if (tile.name == "Wall")
                     {
                         Rotate();
                     }
-                    else if (id == "spike")
+                    else if (tile.name == "Spike")
                     {
-                        CreateSpike();
-                        posToGo = newDir;
+                        CreateSpike(newDir, true);
+                        Avanzar(newDir);
+
                         dead = true;
                         anim.SetBool("Dead", true);
                         sr.sprite = sprites[4];
                         print("murio");
+                    }                 
+                }
+                else if (buildManager.gameobjGrid.ContainsKey(newDir)) //Si hay un GameObj
+                {
+                    string id = buildManager.gameobjGrid[newDir];
+                    
+                    if(id.Contains("portal"))
+                    {
+                        foreach (GameObject portal in GameObject.FindGameObjectsWithTag("Portal"))
+                        {
+                            var script = portal.GetComponent<PortalScript>();
+                            if(script.id == id && script.pos != newDir)
+                            {
+                                CreateSpike(Vector3Int.zero, false);
+
+                                transform.position = portal.transform.position;
+
+                                Vector3Int newnewDir = Vector3Int.RoundToInt(transform.position + dir);
+                                Avanzar(newnewDir);
+                            }
+                        }
                     }
                 }
+                else //Nada
+                {
+                    CreateSpike(newDir, true);
+                    Avanzar(newDir);
+                } 
             }
             else
             {
                 cooldown += Time.fixedDeltaTime;
             }
+        }
+    }
+    private void Update()
+    {
+        if (Input.GetKeyDown(KeyCode.E))
+        {
+            Time.timeScale += 1;
         }
     }
     void Rotate()
@@ -94,9 +123,19 @@ public class PlayerScript : MonoBehaviour
             else sr.sprite = sprites[3];
         } 
     }
-    void CreateSpike()
+    bool CheckIfOccupied(Vector3Int tile)
     {
-        var newSpike = Instantiate(spikesWalk);
-        newSpike.transform.position = posToGo;
+        return !buildManager.grid.GetTile(tile) && !buildManager.gameobjGrid.ContainsKey(tile);
+    }
+    void CreateSpike(Vector3Int tile, bool check)
+    {
+        if (check && !CheckIfOccupied(tile)) return;
+
+        Vector3Int pos = Vector3Int.RoundToInt(posToGo);
+        buildManager.grid.SetTile(pos, buildManager.spike);
+    }
+    void Avanzar(Vector3 pos)
+    {
+        posToGo = pos;
     }
 }
