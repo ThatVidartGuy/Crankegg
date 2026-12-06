@@ -4,9 +4,17 @@ using UnityEngine;
 public class PlayerScript : MonoBehaviour
 {
     public float speed;
+    public Vector3 oldPos;
     public Vector3 posToGo;
     public Vector3 dir;
-    [SerializeField] public Dictionary<Vector3, bool> newDic;
+    public BuildManager buildManager;
+    public float cooldown;
+    public float waitTime;
+    private void Start()
+    {
+        buildManager = BuildManager.instance;
+        posToGo = transform.position;
+    }
     private void FixedUpdate()
     {
         if (Vector3.Distance(transform.position, posToGo) > .01f)
@@ -16,22 +24,34 @@ public class PlayerScript : MonoBehaviour
         else
         {
             transform.position = posToGo;
-            var newDir = posToGo + dir;
-            if (!newDic.ContainsKey(newDir))
-                posToGo = newDir;
-            else
-            {
-                if(dir.x != 0)
-                {
-                    dir.y = -dir.x;
-                    dir.x = 0;
+            oldPos = transform.position;
+
+            if(cooldown >= waitTime)
+            {          
+                var newDir = posToGo + dir;
+                if (!buildManager.grid.ContainsKey(newDir))
+                { 
+                    posToGo = newDir;
+                    cooldown = 0;
                 }
-                else if (dir.y != 0)
+                else
                 {
-                    dir.x = dir.y;
-                    dir.y = 0;
+                    if (dir.x != 0)
+                    {
+                        dir.y = -dir.x;
+                        dir.x = 0;
+                    }
+                    else if (dir.y != 0)
+                    {
+                        dir.x = dir.y;
+                        dir.y = 0;
+                    }
                 }
             }
+            else
+            {
+                cooldown += Time.fixedDeltaTime;
+            }   
         }
     }
 }
