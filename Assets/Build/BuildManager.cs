@@ -20,7 +20,7 @@ public class BuildManager : MonoBehaviour
             var roundedPos = Vector3Int.RoundToInt(mousePos);
             roundedPos.z = 0;
 
-            if (grid.ContainsKey(roundedPos) || roundedPos == player.oldPos || roundedPos == player.posToGo) 
+            if (grid.ContainsKey(roundedPos) || roundedPos == player.posToGo) 
             {
                 print("occupied");
             }

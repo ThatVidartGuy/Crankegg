@@ -230,12 +230,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -265724655
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
   m_Sprite: {fileID: -6287787046888575383, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
-  m_Color: {r: 1, g: 0.4198113, b: 0.4198113, a: 1}
+  m_Color: {r: 0.6745098, g: 0.99607843, b: 0.627451, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
@@ -273,7 +273,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: d47e342a5b84c8944a5ab8b70f4e4313, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::PlayerScript
-  oldPos: {x: 0, y: 0, z: 0}
   posToGo: {x: 0, y: 0, z: 0}
   dir: {x: 0, y: -1, z: 0}
   sprites:
@@ -281,9 +280,11 @@ MonoBehaviour:
   - {fileID: -1182821291677670348, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
   - {fileID: -2311659948842064771, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
   - {fileID: 7364682651488144517, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
+  - {fileID: -4709456396536258026, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
   speed: 10
   cooldown: 0
   waitTime: 0.5
+  spikesWalk: {fileID: 418669154564560257, guid: 6c80221635cc59f4d945d1945cef9c36, type: 3}
   dead: 0
 --- !u!95 &485063190
 Animator:
@@ -388,7 +389,7 @@ Camera:
   m_Enabled: 1
   serializedVersion: 2
   m_ClearFlags: 2
-  m_BackGroundColor: {r: 0.19215687, g: 0.3019608, b: 0.4745098, a: 0}
+  m_BackGroundColor: {r: 0, g: 0, b: 0, a: 0}
   m_projectionMatrixMode: 1
   m_GateFitMode: 2
   m_FOVAxisMode: 0
@@ -485,7 +486,7 @@ MonoBehaviour:
   m_Intensity: 1
   m_LightVolumeIntensity: 1
   m_LightVolumeEnabled: 0
-  m_ApplyToSortingLayers: 00000000i
+  m_ApplyToSortingLayers: 00000000115d29f0i
   m_LightCookieSprite: {fileID: 0}
   m_DeprecatedPointLightCookieSprite: {fileID: 0}
   m_LightOrder: 0
@@ -629,12 +630,12 @@ SpriteRenderer:
   m_AutoUVMaxAngle: 89
   m_LightmapParameters: {fileID: 0}
   m_GlobalIlluminationMeshLod: 0
-  m_SortingLayerID: 0
-  m_SortingLayer: 0
+  m_SortingLayerID: -265724655
+  m_SortingLayer: 1
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 1285655129, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
-  m_Color: {r: 1, g: 0.42352942, b: 0.42352942, a: 1}
+  m_Sprite: {fileID: 1725610038, guid: 9aca1eda17c865440a06e16d0a93de7c, type: 3}
+  m_Color: {r: 0.67416865, g: 0.99607843, b: 0.627451, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0

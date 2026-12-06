@@ -5,9 +5,9 @@ public class PlayerScript : MonoBehaviour
 {
     private BuildManager buildManager;
     private SpriteRenderer sr;
+    private Animator anim;
 
     [Header("Positions")]
-    public Vector3 oldPos;
     public Vector3 posToGo;
     public Vector3 dir;
     public Sprite[] sprites;
@@ -16,12 +16,14 @@ public class PlayerScript : MonoBehaviour
     public float speed;
     public float cooldown;
     public float waitTime;
+    public GameObject spikesWalk;
 
     [Header("Dead")]
     public bool dead;
     private void Start()
     {
         sr = GetComponent<SpriteRenderer>();
+        anim = GetComponent<Animator>();
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
@@ -35,7 +37,6 @@ public class PlayerScript : MonoBehaviour
         else
         {
             transform.position = posToGo;
-            oldPos = transform.position;
 
             if (dead) return;
 
@@ -46,6 +47,7 @@ public class PlayerScript : MonoBehaviour
 
                 if (!buildManager.grid.ContainsKey(newDir))
                 {
+                    CreateSpike();
                     posToGo = newDir;
                 }
                 else
@@ -58,8 +60,11 @@ public class PlayerScript : MonoBehaviour
                     }
                     else if (id == "spike")
                     {
+                        CreateSpike();
                         posToGo = newDir;
                         dead = true;
+                        anim.SetBool("Dead", true);
+                        sr.sprite = sprites[4];
                         print("murio");
                     }
                 }
@@ -70,39 +75,28 @@ public class PlayerScript : MonoBehaviour
             }
         }
     }
-    public void Rotate()
+    void Rotate()
     {
         if (dir.x != 0)
         {
             dir.y = -dir.x;
             dir.x = 0;
 
-            if(dir.y > 0)
-            {
-                //Arriba
-                sr.sprite = sprites[1];
-            }
-            else
-            {
-                //Abajo
-                sr.sprite = sprites[0];
-            }
+            if(dir.y > 0) sr.sprite = sprites[1];
+            else sr.sprite = sprites[0];
         }
         else if (dir.y != 0)
         {
             dir.x = dir.y;
             dir.y = 0;
 
-            if (dir.x > 0)
-            {
-                //Derecha
-                sr.sprite = sprites[2];
-            }
-            else
-            {
-                //Izquierda
-                sr.sprite = sprites[3];
-            }
-        }
+            if (dir.x > 0) sr.sprite = sprites[2];
+            else sr.sprite = sprites[3];
+        } 
+    }
+    void CreateSpike()
+    {
+        var newSpike = Instantiate(spikesWalk);
+        newSpike.transform.position = posToGo;
     }
 }
