@@ -11,7 +11,7 @@ public class BuildManager : MonoBehaviour
 
     [Header("Tiles")]
     public Tile wall;
-    public Tile spike;
+    public AnimatedTile spike;
     private void Awake()
     {
         instance = this;

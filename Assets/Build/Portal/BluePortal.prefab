@@ -11,6 +11,7 @@ GameObject:
   - component: {fileID: 7276170068025959250}
   - component: {fileID: 2069999776980082677}
   - component: {fileID: 5005747629843024381}
+  - component: {fileID: 8726187973929191006}
   m_Layer: 0
   m_Name: BluePortal
   m_TagString: Portal
@@ -82,7 +83,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 38d1c1d8f8a336644915c30ec9722552, type: 3}
+  m_Sprite: {fileID: -2059116131, guid: 38d1c1d8f8a336644915c30ec9722552, type: 3}
   m_Color: {r: 0.2028302, g: 0.3292023, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -107,3 +108,25 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::PortalScript
   id: blueportal
   pos: {x: 0, y: 0, z: 0}
+--- !u!95 &8726187973929191006
+Animator:
+  serializedVersion: 7
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8067831859149049592}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: af8d53f0c7ec19948add651652f28be3, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_AnimatePhysics: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0

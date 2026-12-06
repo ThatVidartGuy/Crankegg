@@ -5,13 +5,12 @@ using UnityEngine.Tilemaps;
 public class PlayerScript : MonoBehaviour
 {
     private BuildManager buildManager;
-    private SpriteRenderer sr;
     private Animator anim;
+    private Animator legAnim;
 
     [Header("Positions")]
     public Vector3 posToGo;
     public Vector3 dir;
-    public Sprite[] sprites;
 
     [Header("Movement")]
     public float speed;
@@ -22,8 +21,8 @@ public class PlayerScript : MonoBehaviour
     public bool dead;
     private void Start()
     {
-        sr = GetComponent<SpriteRenderer>();
         anim = GetComponent<Animator>();
+        legAnim = transform.GetChild(0).GetComponent<Animator>();
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
@@ -53,14 +52,14 @@ public class PlayerScript : MonoBehaviour
                     {
                         Rotate();
                     }
-                    else if (tile.name == "Spike")
+                    else if (tile.name == "Spikes")
                     {
                         CreateSpike(newDir, true);
                         Avanzar(newDir);
 
                         dead = true;
-                        anim.SetBool("Dead", true);
-                        sr.sprite = sprites[4];
+                        legAnim.SetBool("Dead", true);
+                        anim.SetInteger("State", 4);
                         print("murio");
                     }                 
                 }
@@ -111,16 +110,16 @@ public class PlayerScript : MonoBehaviour
             dir.y = -dir.x;
             dir.x = 0;
 
-            if(dir.y > 0) sr.sprite = sprites[1];
-            else sr.sprite = sprites[0];
+            if(dir.y > 0) anim.SetInteger("State", 1);
+            else anim.SetInteger("State", 0);
         }
         else if (dir.y != 0)
         {
             dir.x = dir.y;
             dir.y = 0;
 
-            if (dir.x > 0) sr.sprite = sprites[2];
-            else sr.sprite = sprites[3];
+            if (dir.x > 0) anim.SetInteger("State", 3);
+            else anim.SetInteger("State", 2);
         } 
     }
     bool CheckIfOccupied(Vector3Int tile)
