@@ -101,6 +101,7 @@ public class PlayerScript : MonoBehaviour
                         foreach (GameObject flecha in GameObject.FindGameObjectsWithTag("Arrow"))
                         {
                             var script = flecha.GetComponent<RedireccionarScript>();
+                            print(flecha);
                             if (script.pos == newDir)
                             {
                                 SavePos();
@@ -113,6 +114,18 @@ public class PlayerScript : MonoBehaviour
                                 SetAnim();
                             }
                         }
+                    }
+                    if (id.Contains("trampolin"))
+                    {
+                        SavePos();
+
+                        CreateSpike(Vector3Int.RoundToInt(transform.position), true);
+
+                        var newnewDir = newDir + Vector3Int.RoundToInt(dir * 2);
+                        if (CheckIfNotOccupied(newnewDir))
+                            Avanzar(Vector3Int.RoundToInt(newnewDir));
+                        else
+                            Avanzar(newDir);
                     }
                 }
                 else //Nada
@@ -145,7 +158,7 @@ public class PlayerScript : MonoBehaviour
     {
         if (positions.Count < 1) return;
 
-        var lastPos = positions.Count- 1;
+        var lastPos = positions.Count - 1;
         var lastDir = directions.Count - 1;
 
         if (buildManager.grid.GetTile(positions[lastPos]))
@@ -179,7 +192,7 @@ public class PlayerScript : MonoBehaviour
         var posRight = Vector3Int.RoundToInt(transform.position + Vector3.right);
         var posLeft = Vector3Int.RoundToInt(transform.position + Vector3.left);
 
-        if(dir.x != 0)
+        if (dir.x != 0)
         {
             if (CheckIfNotOccupied(posUp))
             {
@@ -201,7 +214,7 @@ public class PlayerScript : MonoBehaviour
                 dir.x = -1;
                 dir.y = 0;
             }
-            else if(ob)
+            else if (ob)
             {
                 Rotate90();
             }
@@ -227,8 +240,8 @@ public class PlayerScript : MonoBehaviour
             {
                 dir.x = 0;
                 dir.y = -1;
-            }     
-            else if(ob)
+            }
+            else if (ob)
             {
                 Rotate90();
             }
@@ -251,9 +264,9 @@ public class PlayerScript : MonoBehaviour
     }
     void SetAnim()
     {
-        if(dir.x > 0) anim.SetInteger("State", 3);
-        else if(dir.x < 0) anim.SetInteger("State", 2);
-        else if(dir.y > 0) anim.SetInteger("State", 1);
+        if (dir.x > 0) anim.SetInteger("State", 3);
+        else if (dir.x < 0) anim.SetInteger("State", 2);
+        else if (dir.y > 0) anim.SetInteger("State", 1);
         else anim.SetInteger("State", 0);
     }
     bool CheckIfNotOccupied(Vector3Int tile)
