@@ -12,19 +12,19 @@ public class RedireccionarScript : MonoBehaviour
 
         if(dir.x > 0)
         {
-            transform.Rotate(0, 0, -90);
+            transform.Rotate(0, 0, 0);
         }
         else if(dir.x < 0)
         {
-            transform.Rotate(0, 0, 90);
+            transform.Rotate(0, 0, 180);
         }
         else if(dir.y > 0)
         {
-            //Nada
+            transform.Rotate(0, 0, 90);
         }
         else
         {
-            transform.Rotate(0, 0, 180);
+            transform.Rotate(0, 0, -90);
         }
     }
 }

@@ -26,7 +26,7 @@ public class BuildManager : MonoBehaviour
 
             if(grid.GetTile(roundedPos) || gameobjGrid.ContainsKey(roundedPos) || roundedPos == player.posToGo)
             {
-                print("occupied");
+                
             }
             else
             {

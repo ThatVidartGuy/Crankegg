@@ -20,9 +20,15 @@ public class PlayerScript : MonoBehaviour
     public float speed;
     public float cooldown;
     public float waitTime;
-    public Tile movementTile;
+    public AnimatedTile movementTile;
+
+    [Header("Wawlk")]
+    public bool playingParticle;
+    public ParticleSystem particle;
+    public AudioSource walkSound;
 
     [Header("Dead")]
+    public AudioSource dieSound;
     public bool dead;
 
     [Header("Puntaje")]
@@ -40,10 +46,40 @@ public class PlayerScript : MonoBehaviour
     {
         if (Vector3.Distance(transform.position, posToGo) > .01f)
         {
+            if (!playingParticle)
+            {
+                particle.Play();
+                playingParticle = true;
+
+                if (dir.x > 0)
+                {
+                    particle.transform.rotation = Quaternion.Euler(0,-90, -90);
+                }
+                else if (dir.x < 0)
+                {
+                    particle.transform.rotation = Quaternion.Euler(180, -90, -90);
+                }
+                else if (dir.y > 0)
+                {
+                    particle.transform.rotation = Quaternion.Euler(90, -90, -90);
+                }
+                else
+                {
+                    particle.transform.rotation = Quaternion.Euler(-90, -90, -90);
+                }
+
+                walkSound.pitch = Random.Range(0.7f, 1.3f);
+                walkSound.Play();
+            }
+
             transform.position = Vector3.Lerp(transform.position, posToGo, speed * Time.fixedDeltaTime);
         }
         else
         {
+            playingParticle = false;
+            particle.Stop();
+            walkSound.Stop();
+
             transform.position = posToGo;
 
             if (dead) return;
@@ -57,7 +93,7 @@ public class PlayerScript : MonoBehaviour
                 {
                     TileBase tile = buildManager.grid.GetTile(newDir);
 
-                    if (tile.name == "Wall")
+                    if (tile.name.Contains("wall"))
                     {
                         Rotate(true);
                     }
@@ -70,7 +106,8 @@ public class PlayerScript : MonoBehaviour
                         Avanzar(Vector3Int.RoundToInt(newDir));
 
                         dead = true;
-                        legAnim.SetBool("Dead", true);
+                        dieSound.Play();
+                        legAnim.SetInteger("State", 3);
                         anim.SetInteger("State", 4);
                     }
                 }
@@ -101,7 +138,6 @@ public class PlayerScript : MonoBehaviour
                         foreach (GameObject flecha in GameObject.FindGameObjectsWithTag("Arrow"))
                         {
                             var script = flecha.GetComponent<RedireccionarScript>();
-                            print(flecha);
                             if (script.pos == newDir)
                             {
                                 SavePos();
@@ -121,11 +157,8 @@ public class PlayerScript : MonoBehaviour
 
                         CreateSpike(Vector3Int.RoundToInt(transform.position), true);
 
-                        var newnewDir = newDir + Vector3Int.RoundToInt(dir * 2);
-                        if (CheckIfNotOccupied(newnewDir))
-                            Avanzar(Vector3Int.RoundToInt(newnewDir));
-                        else
-                            Avanzar(newDir);
+                        Avanzar(newDir);
+                        dir *= 2;
                     }
                 }
                 else //Nada
@@ -180,7 +213,6 @@ public class PlayerScript : MonoBehaviour
         SetAnim();
 
         dead = false;
-        legAnim.SetBool("Dead", false);
 
         positions.RemoveAt(lastPos);
         directions.RemoveAt(lastDir);
@@ -264,10 +296,26 @@ public class PlayerScript : MonoBehaviour
     }
     void SetAnim()
     {
-        if (dir.x > 0) anim.SetInteger("State", 3);
-        else if (dir.x < 0) anim.SetInteger("State", 2);
-        else if (dir.y > 0) anim.SetInteger("State", 1);
-        else anim.SetInteger("State", 0);
+        if (dir.x > 0) 
+        { 
+            anim.SetInteger("State", 3);
+            legAnim.SetInteger("State", 1);
+        }
+        else if (dir.x < 0)
+        { 
+            anim.SetInteger("State", 2);
+            legAnim.SetInteger("State", 2);
+        }
+        else if (dir.y > 0)
+        {
+            anim.SetInteger("State", 1);
+            legAnim.SetInteger("State", 0);
+        }
+        else
+        {
+            anim.SetInteger("State", 0);
+            legAnim.SetInteger("State", 0);
+        }
     }
     bool CheckIfNotOccupied(Vector3Int tile)
     {
@@ -286,5 +334,7 @@ public class PlayerScript : MonoBehaviour
     void Avanzar(Vector3 pos)
     {
         posToGo = pos;
+        if (dir.x > 1) dir.x /= 2;
+        if (dir.y > 1) dir.y /= 2;
     }
 }

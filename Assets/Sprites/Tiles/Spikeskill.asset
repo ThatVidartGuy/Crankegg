@@ -13,9 +13,8 @@ MonoBehaviour:
   m_Name: Spikeskill
   m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
   m_AnimatedSprites:
-  - {fileID: 1272304172, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  - {fileID: -1379155978, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  - {fileID: -308825773, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  - {fileID: 427517703678913625, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  - {fileID: -3597292557467026941, guid: 8723706232931ec4da604fa80973e30b, type: 3}
   m_MinSpeed: 3
   m_MaxSpeed: 3
   m_AnimationStartTime: 0

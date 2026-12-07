@@ -6,6 +6,7 @@ TagManager:
   tags:
   - Portal
   - Arrow
+  - Bomba
   layers:
   - Default
   - TransparentFX

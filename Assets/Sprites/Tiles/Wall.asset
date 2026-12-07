@@ -10,10 +10,10 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
-  m_Name: Wall
+  m_Name: wall
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: 906738821, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  m_Color: {r: 0.5137255, g: 0.3019608, b: 0.76862746, a: 1}
+  m_Sprite: {fileID: -4415704770701272927, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1
     e01: 0
