@@ -10,11 +10,11 @@ GameObject:
   m_Component:
   - component: {fileID: 3819586634977659130}
   - component: {fileID: 1414723438161213196}
-  - component: {fileID: 653333345545910647}
   - component: {fileID: 894218259873343074}
+  - component: {fileID: -5311588195791865904}
   m_Layer: 0
   m_Name: Trampolin
-  m_TagString: Untagged
+  m_TagString: Trampolin
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -94,20 +94,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &653333345545910647
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6097353524725934248}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: db7021a1bd294b041bf6597a08a708e2, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::TrampolinScript
-  id: trampolin
-  pos: {x: 0, y: 0, z: 0}
 --- !u!95 &894218259873343074
 Animator:
   serializedVersion: 7
@@ -130,3 +116,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &-5311588195791865904
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6097353524725934248}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa83ac6eefe9b1f4d90ad19e0996ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectScript
+  id: trampolin
+  pos: {x: 0, y: 0, z: 0}
+  constructed: 0
+  dir: {x: -10, y: 0, z: 0}
+  scriptableObj: {fileID: 11400000, guid: 5ac0f244a211585488a41bf4cd5b06ea, type: 2}

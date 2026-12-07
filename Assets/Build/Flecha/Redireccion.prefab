@@ -10,8 +10,8 @@ GameObject:
   m_Component:
   - component: {fileID: 4426964446261952420}
   - component: {fileID: 5463556789875855442}
-  - component: {fileID: 5076627862808796753}
   - component: {fileID: 8897992077647913225}
+  - component: {fileID: 3441008630872244641}
   m_Layer: 0
   m_Name: Redireccion
   m_TagString: Arrow
@@ -83,7 +83,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 2258540985690915058, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  m_Sprite: {fileID: 3716102740334373650, guid: 8723706232931ec4da604fa80973e30b, type: 3}
   m_Color: {r: 0.5529412, g: 0.7176471, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -94,21 +94,6 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_SpriteSortPoint: 0
   m_BlendShapeWeights: []
---- !u!114 &5076627862808796753
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 6340229704066571328}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 613bfae95d7c3f64da753b7ce16e36ef, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::RedireccionarScript
-  id: arrow
-  pos: {x: 0, y: 0, z: 0}
-  dir: {x: 0, y: 1, z: 0}
 --- !u!95 &8897992077647913225
 Animator:
   serializedVersion: 7
@@ -131,3 +116,20 @@ Animator:
   m_AllowConstantClipSamplingOptimization: 1
   m_KeepAnimatorStateOnDisable: 0
   m_WriteDefaultValuesOnDisable: 0
+--- !u!114 &3441008630872244641
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6340229704066571328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: aa83ac6eefe9b1f4d90ad19e0996ced4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::ObjectScript
+  id: arrow
+  pos: {x: 0, y: 0, z: 0}
+  constructed: 0
+  dir: {x: 0, y: 1, z: 0}
+  scriptableObj: {fileID: 11400000, guid: 8592277f8f01b954fad3cb4a376a244c, type: 2}

@@ -1,7 +1,8 @@
 using System.Collections.Generic;
-using System.Linq;
+using System.Collections;
 using TMPro;
 using UnityEngine;
+using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 
 public class PlayerScript : MonoBehaviour
@@ -15,25 +16,31 @@ public class PlayerScript : MonoBehaviour
     public List<Vector3> directions;
     public Vector3 posToGo;
     public Vector3 dir;
+    public bool savedDir;
 
     [Header("Movement")]
     public float speed;
     public float cooldown;
     public float waitTime;
     public AnimatedTile movementTile;
+    public int multiplier;
 
-    [Header("Wawlk")]
+    [Header("Walk")]
     public bool playingParticle;
     public ParticleSystem particle;
-    public AudioSource walkSound;
 
     [Header("Dead")]
-    public AudioSource dieSound;
     public bool dead;
 
     [Header("Puntaje")]
     public int puntos;
     public TextMeshProUGUI puntosText;
+
+    [Header("Sounds")]
+    public AudioSource walkSound;
+    public AudioSource dieSound;
+    public AudioSource boing;
+    public AudioSource portalSound;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -41,6 +48,8 @@ public class PlayerScript : MonoBehaviour
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
+        SavePos();
+        SaveDir();
     }
     private void FixedUpdate()
     {
@@ -48,12 +57,14 @@ public class PlayerScript : MonoBehaviour
         {
             if (!playingParticle)
             {
+                savedDir = false;
+
                 particle.Play();
                 playingParticle = true;
 
                 if (dir.x > 0)
                 {
-                    particle.transform.rotation = Quaternion.Euler(0,-90, -90);
+                    particle.transform.rotation = Quaternion.Euler(0, -90, -90);
                 }
                 else if (dir.x < 0)
                 {
@@ -87,85 +98,81 @@ public class PlayerScript : MonoBehaviour
             if (cooldown >= waitTime)
             {
                 cooldown = 0;
-                Vector3Int newDir = Vector3Int.RoundToInt(posToGo + dir);
 
-                if (buildManager.grid.GetTile(newDir)) //Si hay un Tile
+                if (!savedDir)
                 {
-                    TileBase tile = buildManager.grid.GetTile(newDir);
+                    SaveDir();
+                    savedDir = true;
+                }
 
-                    if (tile.name.Contains("wall"))
+                multiplier = 1;
+
+                foreach (GameObject trampolin in GameObject.FindGameObjectsWithTag("Trampolin"))
+                {
+                    var script = trampolin.GetComponent<ObjectScript>();
+                    var pos = Vector3Int.RoundToInt(transform.position);
+
+                    if (script.pos == pos)
                     {
-                        Rotate(true);
-                    }
-                    else if (tile.name.Contains("kill"))
-                    {
-                        SavePos();
-
-                        CreateSpike(Vector3Int.RoundToInt(transform.position), true);
-
-                        Avanzar(Vector3Int.RoundToInt(newDir));
-
-                        dead = true;
-                        dieSound.Play();
-                        legAnim.SetInteger("State", 3);
-                        anim.SetInteger("State", 4);
+                        multiplier = 2;
                     }
                 }
-                else if (buildManager.gameobjGrid.ContainsKey(newDir)) //Si hay un GameObj
+
+                Vector3Int newDir = Vector3Int.RoundToInt(transform.position + dir * multiplier);
+
+                if (buildManager.baseGrid.GetTile(newDir))//Basegrid
                 {
-                    string id = buildManager.gameobjGrid[newDir];
+                    TileBase tile = buildManager.baseGrid.GetTile(newDir);
+
+                    if (tile.name.Contains("wall")) Rotate(true);
+                    else if (tile.name.Contains("kill")) OnSpike(newDir);
+                }
+                else if (buildManager.constructionGrid.GetTile(newDir)) //Constructiongrid
+                {
+                    TileBase tile = buildManager.constructionGrid.GetTile(newDir);
+
+                    if (tile.name.Contains("wall")) Rotate(true);
+                }
+                else if (buildManager.gameobjBaseGrid.ContainsKey(newDir)) //BaseGameObj
+                {
+                    GameObject obj = buildManager.gameobjBaseGrid[newDir];
+                    ObjectScript script = obj.GetComponent<ObjectScript>();
+                    string id = script.id;
 
                     if (id.Contains("portal"))
                     {
-                        foreach (GameObject portal in GameObject.FindGameObjectsWithTag("Portal"))
-                        {
-                            var script = portal.GetComponent<PortalScript>();
-                            if (script.id == id && script.pos != newDir)
-                            {
-                                SavePos();
-
-                                CreateSpike(Vector3Int.zero, false);
-
-                                transform.position = portal.transform.position;
-
-                                Avanzar(Vector3Int.RoundToInt(transform.position));
-                            }
-                        }
+                        OnPortal(newDir, obj, id);
                     }
-
-                    if (id.Contains("arrow"))
+                    else if (id.Contains("arrow"))
                     {
-                        foreach (GameObject flecha in GameObject.FindGameObjectsWithTag("Arrow"))
-                        {
-                            var script = flecha.GetComponent<RedireccionarScript>();
-                            if (script.pos == newDir)
-                            {
-                                SavePos();
-
-                                CreateSpike(Vector3Int.RoundToInt(transform.position), true);
-
-                                Avanzar(Vector3Int.RoundToInt(newDir));
-
-                                dir = script.dir;
-                                SetAnim();
-                            }
-                        }
+                        OnArrow(newDir, script);
                     }
-                    if (id.Contains("trampolin"))
+                    else
                     {
-                        SavePos();
-
-                        CreateSpike(Vector3Int.RoundToInt(transform.position), true);
-
                         Avanzar(newDir);
-                        dir *= 2;
+                    }
+                }
+                else if (buildManager.gameobjConstructionGrid.ContainsKey(newDir)) //ConstruccionGameObj
+                {
+                    GameObject obj = buildManager.gameobjConstructionGrid[newDir];
+                    ObjectScript script = obj.GetComponent<ObjectScript>();
+                    string id = script.id;
+
+                    if (id.Contains("portal"))
+                    {
+                        OnPortal(newDir, obj, id);
+                    }
+                    else if (id.Contains("arrow"))
+                    {
+                        OnArrow(newDir, script);
+                    }
+                    else
+                    {
+                        Avanzar(newDir);
                     }
                 }
                 else //Nada
                 {
-                    SavePos();
-
-                    CreateSpike(Vector3Int.RoundToInt(transform.position), true);
                     Avanzar(newDir);
                 }
             }
@@ -175,73 +182,130 @@ public class PlayerScript : MonoBehaviour
             }
         }
     }
+    void OnArrow(Vector3Int newDir, ObjectScript script)
+    {
+        Avanzar(Vector3Int.RoundToInt(newDir));
+
+        dir = script.dir;
+        SetAnim();
+    }
+    void OnPortal(Vector3Int newDir, GameObject obj, string id)
+    {
+        bool other = false;
+
+        foreach (GameObject portal in GameObject.FindGameObjectsWithTag("Portal"))
+        {
+            ObjectScript script = portal.GetComponent<ObjectScript>();
+
+            if (script.id == id && script.pos != newDir)
+            {
+                other = true;
+
+                Avanzar(newDir);
+
+                transform.position = portal.transform.position;
+                Avanzar(transform.position);
+                SaveDir();
+                savedDir = false;
+
+                portalSound.Play();
+            }
+        }
+
+        if(!other) Avanzar(newDir);
+    }
+    void OnSpike(Vector3Int newDir)
+    {
+        Avanzar(newDir);
+
+        dead = true;
+        dieSound.Play();
+        legAnim.SetInteger("State", 3);
+        anim.SetInteger("State", 4);
+    }
     private void Update()
     {
         if (Input.GetKeyDown(KeyCode.Z))
         {
-            Undo();
+            StartUndo();
         }
+    }
+    public void StartUndo()
+    {
+        StartCoroutine(Undo());
     }
     void SavePos()
     {
         positions.Add(Vector3Int.RoundToInt(transform.position));
+    }
+    void SaveDir()
+    {
         directions.Add(dir);
     }
-    void Undo()
+    IEnumerator Undo()
     {
-        if (positions.Count < 1) return;
+        yield return new WaitUntil(() =>
+            positions.Count == directions.Count);
+
+        if (positions.Count < 2) yield break;
 
         var lastPos = positions.Count - 1;
         var lastDir = directions.Count - 1;
 
-        if (buildManager.grid.GetTile(positions[lastPos]))
+        if (buildManager.baseGrid.GetTile(positions[lastPos]))
         {
-            TileBase tile = buildManager.grid.GetTile(positions[lastPos]);
+            TileBase tile = buildManager.baseGrid.GetTile(positions[lastPos]);
 
             if (tile.name.Contains("kill"))
             {
-                buildManager.grid.SetTile(positions[lastPos], null);
+                buildManager.baseGrid.SetTile(positions[lastPos], null);
                 puntos--;
                 puntosText.text = puntos + " Tiles";
             }
         }
 
         transform.position = positions[lastPos];
-        Avanzar(transform.position);
+        posToGo = transform.position;
         dir = directions[lastDir];
         cooldown = -.25f;
         SetAnim();
 
         dead = false;
+        savedDir = false;
 
         positions.RemoveAt(lastPos);
         directions.RemoveAt(lastDir);
     }
+    public void ResetScene()
+    {
+        string currentScene = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentScene);
+    }
     void Rotate(bool ob)
     {
-        var posUp = Vector3Int.RoundToInt(transform.position + Vector3.up);
-        var posDown = Vector3Int.RoundToInt(transform.position + Vector3.down);
-        var posRight = Vector3Int.RoundToInt(transform.position + Vector3.right);
-        var posLeft = Vector3Int.RoundToInt(transform.position + Vector3.left);
+        var posUp = Vector3Int.RoundToInt(transform.position + Vector3.up * multiplier);
+        var posDown = Vector3Int.RoundToInt(transform.position + Vector3.down * multiplier);
+        var posRight = Vector3Int.RoundToInt(transform.position + Vector3.right * multiplier);
+        var posLeft = Vector3Int.RoundToInt(transform.position + Vector3.left * multiplier);
 
         if (dir.x != 0)
         {
-            if (CheckIfNotOccupied(posUp))
+            if (CheckIfNotOccupied(posUp, false))
             {
                 dir.x = 0;
                 dir.y = 1;
             }
-            else if (CheckIfNotOccupied(posDown))
+            else if (CheckIfNotOccupied(posDown, false))
             {
                 dir.x = 0;
                 dir.y = -1;
             }
-            else if (CheckIfNotOccupied(posRight))
+            else if (CheckIfNotOccupied(posRight, false))
             {
                 dir.x = 1;
                 dir.y = 0;
             }
-            else if (CheckIfNotOccupied(posLeft))
+            else if (CheckIfNotOccupied(posLeft, false))
             {
                 dir.x = -1;
                 dir.y = 0;
@@ -253,22 +317,22 @@ public class PlayerScript : MonoBehaviour
         }
         else
         {
-            if (CheckIfNotOccupied(posRight))
+            if (CheckIfNotOccupied(posRight, false))
             {
                 dir.x = 1;
                 dir.y = 0;
             }
-            else if (CheckIfNotOccupied(posLeft))
+            else if (CheckIfNotOccupied(posLeft, false))
             {
                 dir.x = -1;
                 dir.y = 0;
             }
-            else if (CheckIfNotOccupied(posUp))
+            else if (CheckIfNotOccupied(posUp, false))
             {
                 dir.x = 0;
                 dir.y = 1;
             }
-            else if (CheckIfNotOccupied(posDown))
+            else if (CheckIfNotOccupied(posDown, false))
             {
                 dir.x = 0;
                 dir.y = -1;
@@ -296,13 +360,13 @@ public class PlayerScript : MonoBehaviour
     }
     void SetAnim()
     {
-        if (dir.x > 0) 
-        { 
+        if (dir.x > 0)
+        {
             anim.SetInteger("State", 3);
             legAnim.SetInteger("State", 1);
         }
         else if (dir.x < 0)
-        { 
+        {
             anim.SetInteger("State", 2);
             legAnim.SetInteger("State", 2);
         }
@@ -317,24 +381,37 @@ public class PlayerScript : MonoBehaviour
             legAnim.SetInteger("State", 0);
         }
     }
-    bool CheckIfNotOccupied(Vector3Int tile)
+    bool CheckIfNotOccupied(Vector3Int tile, bool gameObj)
     {
-        return !buildManager.grid.GetTile(tile) && !buildManager.gameobjGrid.ContainsKey(tile);
+        if (gameObj)
+        {
+            return !buildManager.baseGrid.GetTile(tile)
+            && !buildManager.constructionGrid.GetTile(tile)
+            && !buildManager.gameobjBaseGrid.ContainsKey(tile)
+            && !buildManager.gameobjConstructionGrid.ContainsKey(tile);
+        }
+        else
+        {
+            return !buildManager.baseGrid.GetTile(tile)
+            && !buildManager.constructionGrid.GetTile(tile);
+        }
     }
     void CreateSpike(Vector3Int tile, bool check)
     {
-        if (check && !CheckIfNotOccupied(tile)) return;
+        if (check && !CheckIfNotOccupied(tile, true)) return;
 
         Vector3Int pos = Vector3Int.RoundToInt(posToGo);
-        buildManager.grid.SetTile(pos, movementTile);
+        buildManager.baseGrid.SetTile(pos, movementTile);
 
         puntos++;
         puntosText.text = puntos + " Tiles";
     }
     void Avanzar(Vector3 pos)
     {
+        if (multiplier != 1) boing.Play();
+
+        SavePos();
+        CreateSpike(Vector3Int.RoundToInt(transform.position), true);
         posToGo = pos;
-        if (dir.x > 1) dir.x /= 2;
-        if (dir.y > 1) dir.y /= 2;
     }
 }
