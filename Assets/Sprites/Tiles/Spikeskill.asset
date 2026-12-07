@@ -10,14 +10,14 @@ MonoBehaviour:
   m_Enabled: 1
   m_EditorHideFlags: 0
   m_Script: {fileID: 11500000, guid: 13b75c95f34a00d4e8c04f76b73312e6, type: 3}
-  m_Name: Spikes
+  m_Name: Spikeskill
   m_EditorClassIdentifier: Unity.2D.Tilemap.Extras::UnityEngine.Tilemaps.AnimatedTile
   m_AnimatedSprites:
-  - {fileID: -1551537901, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  - {fileID: -2078230843, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  - {fileID: -142159040, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  m_MinSpeed: 0.2
-  m_MaxSpeed: 0.2
+  - {fileID: 1272304172, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  - {fileID: -1379155978, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  - {fileID: -308825773, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  m_MinSpeed: 3
+  m_MaxSpeed: 3
   m_AnimationStartTime: 0
   m_AnimationStartFrame: 0
   m_TileColliderType: 0
