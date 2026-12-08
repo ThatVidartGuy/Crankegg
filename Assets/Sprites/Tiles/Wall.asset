@@ -12,7 +12,7 @@ MonoBehaviour:
   m_Script: {fileID: 13312, guid: 0000000000000000e000000000000000, type: 0}
   m_Name: wall
   m_EditorClassIdentifier: UnityEngine.dll::UnityEngine.Tilemaps.Tile
-  m_Sprite: {fileID: -4415704770701272927, guid: 8723706232931ec4da604fa80973e30b, type: 3}
+  m_Sprite: {fileID: -4415704770701272927, guid: 4074e3c86f68df040b1c409d417c0259, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_Transform:
     e00: 1

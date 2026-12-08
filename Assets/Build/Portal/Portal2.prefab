@@ -13,7 +13,7 @@ GameObject:
   - component: {fileID: 8726187973929191006}
   - component: {fileID: 5258160423209703089}
   m_Layer: 0
-  m_Name: BluePortal
+  m_Name: Portal2
   m_TagString: Portal
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -83,12 +83,12 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 5356783237309784193, guid: 8723706232931ec4da604fa80973e30b, type: 3}
-  m_Color: {r: 0.2028302, g: 0.3292023, b: 1, a: 1}
+  m_Sprite: {fileID: 5356783237309784193, guid: 4074e3c86f68df040b1c409d417c0259, type: 3}
+  m_Color: {r: 0.3254902, g: 0.40784317, b: 0.73333335, a: 1}
   m_FlipX: 0
   m_FlipY: 0
   m_DrawMode: 0
-  m_Size: {x: 0.2, y: 0.18}
+  m_Size: {x: 0.08, y: 0.06}
   m_AdaptiveModeThreshold: 0.5
   m_SpriteTileMode: 0
   m_WasSpriteAssigned: 1
@@ -128,8 +128,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: aa83ac6eefe9b1f4d90ad19e0996ced4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::ObjectScript
-  id: blueportal
+  id: portal1
   pos: {x: 0, y: 0, z: 0}
   constructed: 0
   dir: {x: -10, y: 0, z: 0}
-  scriptableObj: {fileID: 11400000, guid: 922f5889c34ddb34fa312084348ece82, type: 2}

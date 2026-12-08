@@ -34,7 +34,7 @@ public class BuildManager : MonoBehaviour
         }
         if (Input.GetMouseButton(1))
         {
-            if (SomethingInPos(roundedPos) && grid.GetTile(roundedPos).name.Contains("crate"))
+            if (grid.GetTile(roundedPos) && grid.GetTile(roundedPos).name.Contains("box"))
             {
                 grid.SetTile(roundedPos, null);
             }

@@ -22,8 +22,11 @@ public class PlayerScript : MonoBehaviour
     public float speed;
     public float cooldown;
     public float waitTime;
-    public AnimatedTile movementTile;
     public int multiplier;
+    public RuleTile pasoUp;
+    public RuleTile pasoDown;
+    public RuleTile pasoRight;
+    public RuleTile pasoLeft;
 
     [Header("Walk")]
     public bool playingParticle;
@@ -372,8 +375,27 @@ public class PlayerScript : MonoBehaviour
     {
         if (check && !CheckIfNotOccupied(tile, true)) return;
 
+        RuleTile selectedTile = pasoUp;
+
+        if (dir.x > 0)
+        {
+            selectedTile = pasoRight;
+        }
+        else if (dir.x < 0)
+        {
+            selectedTile = pasoLeft;
+        }
+        else if (dir.y > 0)
+        {
+            selectedTile = pasoUp;
+        }
+        else
+        {
+            selectedTile = pasoDown;
+        }
+
         Vector3Int pos = Vector3Int.RoundToInt(posToGo);
-        buildManager.grid.SetTile(pos, movementTile);
+        buildManager.grid.SetTile(pos, selectedTile);
 
         puntos++;
         puntosText.text = puntos + " Tiles";
