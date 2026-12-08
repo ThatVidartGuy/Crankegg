@@ -8,6 +8,7 @@ TagManager:
   - Arrow
   - Bomba
   - Trampolin
+  - Escalera
   layers:
   - Default
   - TransparentFX

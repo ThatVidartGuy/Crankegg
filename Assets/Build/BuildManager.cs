@@ -8,6 +8,7 @@ public class BuildManager : MonoBehaviour
 {
     public static BuildManager instance;
     public Tilemap grid;
+    public Tilemap pasosGrid;
     [SerializeField]public Dictionary<Vector3Int, GameObject> gameobjGrid;
     public PlayerScript player;
     public Tile wall;
@@ -34,7 +35,7 @@ public class BuildManager : MonoBehaviour
         }
         if (Input.GetMouseButton(1))
         {
-            if (grid.GetTile(roundedPos) && grid.GetTile(roundedPos).name.Contains("box"))
+            if (grid.GetTile(roundedPos) && grid.GetTile(roundedPos).name == "box")
             {
                 grid.SetTile(roundedPos, null);
             }
@@ -43,6 +44,7 @@ public class BuildManager : MonoBehaviour
     bool SomethingInPos(Vector3Int pos)
     {
         return grid.GetTile(pos)
+            || pasosGrid.GetTile(pos)
             || gameobjGrid.ContainsKey(pos)
             || player.posToGo == pos
             || Vector3Int.RoundToInt(player.transform.position) == pos;
