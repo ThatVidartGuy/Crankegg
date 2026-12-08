@@ -40,12 +40,6 @@ public class PlayerScript : MonoBehaviour
     [Header("Puntaje")]
     public int puntos;
     public TextMeshProUGUI puntosText;
-
-    [Header("Sounds")]
-    public AudioSource walkSound;
-    public AudioSource dieSound;
-    public AudioSource boing;
-    public AudioSource portalSound;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -83,8 +77,7 @@ public class PlayerScript : MonoBehaviour
                     particle.transform.rotation = Quaternion.Euler(-90, -90, -90);
                 }
 
-                walkSound.pitch = Random.Range(0.7f, 1.3f);
-                walkSound.Play();
+                SoundManager.PlaySound(SoundType.PASOS);
 
                 spriteAnim.SetTrigger("Walk");
             }
@@ -94,8 +87,7 @@ public class PlayerScript : MonoBehaviour
         else
         {
             playingParticle = false;
-            particle.Stop();
-            walkSound.Stop();
+            particle.Stop();        
 
             transform.position = posToGo;
 
@@ -144,12 +136,12 @@ public class PlayerScript : MonoBehaviour
 
                     if (tile.name.Contains("wall")) Rotate(true);
                     else if (tile.name.Contains("box"))
-                    {            
+                    {
                         if (tileInPos && tileInPos.name.Contains("box"))
                         {
                             Avanzar(newDir);
                         }
-                        else if(onLadder)
+                        else if (onLadder)
                         {
                             Avanzar(newDir);
                         }
@@ -220,11 +212,11 @@ public class PlayerScript : MonoBehaviour
                 SaveDir();
                 savedDir = false;
 
-                portalSound.Play();
+                SoundManager.PlaySound(SoundType.PORTAL);
             }
         }
 
-        if(!other) Avanzar(newDir);
+        if (!other) Avanzar(newDir);
     }
     void OnSpike(Vector3Int newDir)
     {
@@ -232,7 +224,7 @@ public class PlayerScript : MonoBehaviour
         Camera.main.GetComponent<CameraMovement>().ApplyShake();
 
         dead = true;
-        dieSound.Play();
+        SoundManager.PlaySound(SoundType.MUERTE);
         legAnim.SetInteger("State", 3);
         anim.SetInteger("State", 4);
     }
@@ -262,7 +254,8 @@ public class PlayerScript : MonoBehaviour
 
         if (positions.Count < 2) yield break;
 
-        walkSound.Play();
+        var pitch = Random.Range(0.7f, 1.3f);
+        SoundManager.PlaySound(SoundType.UNDO);
 
         var lastPos = positions.Count - 1;
         var lastDir = directions.Count - 1;
@@ -402,7 +395,7 @@ public class PlayerScript : MonoBehaviour
         {
             return false;
         }
-        else if(buildManager.grid.GetTile(tile))
+        else if (buildManager.grid.GetTile(tile))
         {
             var gridTile = buildManager.grid.GetTile(tile);
             if (!gridTile.name.Contains("box")) return false;
@@ -460,7 +453,7 @@ public class PlayerScript : MonoBehaviour
     }
     void Avanzar(Vector3 pos)
     {
-        if (multiplier != 1) boing.Play();
+        if (multiplier != 1) SoundManager.PlaySound(SoundType.REBOTE);
 
         SavePos();
         CreateSpike(Vector3Int.RoundToInt(transform.position));
