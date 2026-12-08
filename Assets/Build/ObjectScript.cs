@@ -6,12 +6,10 @@ public class ObjectScript : MonoBehaviour
     public Vector3Int pos;
     public bool constructed;
     public Vector3 dir;
-    public ScriptableObj scriptableObj;
     private void Start()
     {
         pos = Vector3Int.RoundToInt(transform.position);
-        if (constructed) BuildManager.instance.gameobjConstructionGrid.Add(pos, gameObject);
-        else BuildManager.instance.gameobjBaseGrid.Add(pos, gameObject);
+        BuildManager.instance.gameobjGrid.Add(pos, gameObject);
 
         if (dir.x < -5) return;
 

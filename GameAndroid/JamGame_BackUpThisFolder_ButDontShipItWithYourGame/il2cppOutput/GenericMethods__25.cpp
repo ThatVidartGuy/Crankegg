@@ -8084,13 +8084,13 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m2379B61902CFDAAAE7E5BE25FDA4BBBBF7E54273_inline (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_m483305F08D432A8FC41A6E11289383D1E2C3E8AE_inline (const RuntimeMethod* method) ;
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisHitEntry_tB5C47A91F398525506E16A47748007BC0EF8FD4C_m032B3649911FCB2A639A294F25E20D943BDB0B28_inline (const RuntimeMethod* method) ;
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m28BB0D48547AE7FA146E50EEFC61673CA9694DBD (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** ___0_array, int32_t ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_0 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = *(L_0);
 		if (L_1)
@@ -8099,52 +8099,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisInt32_t680FF22
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_2 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_3 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_4 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_5 = *(L_4);
 		int32_t L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_7 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6BAA7BD6F22421B894347B1476C37052FAC6C916(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_12 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		int32_t L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (int32_t)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_m3879DE59CD79E5AD3776AB6E8840C81A14073B46 (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** ___0_array, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_0 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = *(L_0);
 		if (L_1)
@@ -8153,52 +8153,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisInternedString
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_2 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_3 = (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)(InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_4 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_5 = *(L_4);
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_7 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mAC482135C7E46772373C284F8F46C4AE930D2D17(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_12 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_mA5858F11A337989656D8E979F1262C06642475A4 (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** ___0_array, Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_0 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_1 = *(L_0);
 		if (L_1)
@@ -8207,52 +8207,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisVector2_t1FD6F
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_2 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_3 = (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)(Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_4 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_5 = *(L_4);
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_7 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m751F4C823AF1914F352A814D57BDEB5713089049(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_12 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7 L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (Vector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppSharedGenericObject_mC6DB42393AFFBD677FF6D40495B732B81CE4EC7E_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		if (L_1)
@@ -8261,46 +8261,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppSharedGe
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_2 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_3 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_4 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = *(L_4);
 		Il2CppSharedGenericObject* L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (Il2CppSharedGenericObject*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_7 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_12 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		Il2CppSharedGenericObject* L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (Il2CppSharedGenericObject*)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySharedGenericAny_m74071BDA5A66F0EAF5D19635A126FC30D8D33E0A_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -8309,7 +8309,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySha
 	const Il2CppFullySharedGenericAny L_15 = L_6;
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -8318,35 +8318,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySha
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_4 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = *(L_4);
 		il2cpp_codegen_memcpy(L_6, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 1)) ? ___1_value : &___1_value), SizeOf_TValue_tB5E84E341B90832381E3E69BDD263A6DA94871C8);
 		NullCheck(L_5);
 		il2cpp_codegen_memcpy((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), L_6, SizeOf_TValue_tB5E84E341B90832381E3E69BDD263A6DA94871C8);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_7 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_12 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_13 = *(L_12);
 		int32_t L_14 = V_0;
@@ -8354,12 +8354,12 @@ IL_0017:
 		NullCheck(L_13);
 		il2cpp_codegen_memcpy((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)), L_15, SizeOf_TValue_tB5E84E341B90832381E3E69BDD263A6DA94871C8);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_14)), (void*)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30951
+// Method Definition Index: 30956
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySharedGenericAny_m045AB997172138AC6A7D3C5BC33D76C7A0E602BB_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, RuntimeObject* ___1_values, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -8378,7 +8378,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySha
 	Il2CppFullySharedGenericAny V_4 = alloca(SizeOf_TValue_t0622476585ED130623AA322FB7F4C1DCCA5C0FF7);
 	memset(V_4, 0, SizeOf_TValue_t0622476585ED130623AA322FB7F4C1DCCA5C0FF7);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:275>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:275>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -8387,39 +8387,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisIl2CppFullySha
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:277>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:277>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		RuntimeObject* L_3 = ___1_values;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4;
 		L_4 = ((  __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* (*) (RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_3, il2cpp_rgctx_method(method->rgctx_data, 0));
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:278>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:278>
 		return 0;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:281>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:281>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = *(L_5);
 		NullCheck(L_6);
 		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
 		V_0 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:282>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:282>
 		RuntimeObject* L_8 = ___1_values;
 		int32_t L_9;
 		L_9 = ((  int32_t (*) (RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_8, il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_1 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:284>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:284>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		int32_t L_12 = V_1;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_10, ((int32_t)il2cpp_codegen_add(L_11, L_12)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:286>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:286>
 		int32_t L_13 = V_0;
 		V_2 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
 		RuntimeObject* L_14 = ___1_values;
 		NullCheck(L_14);
 		RuntimeObject* L_15;
@@ -8459,12 +8459,12 @@ IL_0057:
 
 IL_002e_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
 				RuntimeObject* L_18 = V_3;
 				NullCheck(L_18);
 				InterfaceActionInvoker1Invoker< Il2CppFullySharedGenericAny* >::Invoke(0, il2cpp_rgctx_data_init(method->rgctx_data, 5), L_18, (Il2CppFullySharedGenericAny*)L_19);
 				il2cpp_codegen_memcpy(V_4, L_19, SizeOf_TValue_t0622476585ED130623AA322FB7F4C1DCCA5C0FF7);
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:288>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:288>
 				__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_20 = ___0_array;
 				__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_21 = *(L_20);
 				int32_t L_22 = V_2;
@@ -8478,7 +8478,7 @@ IL_002e_1:
 
 IL_0044_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:287>
 				RuntimeObject* L_25 = V_3;
 				NullCheck((RuntimeObject*)L_25);
 				bool L_26;
@@ -8504,18 +8504,18 @@ IL_0044_1:
 
 IL_0058:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:290>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:290>
 		int32_t L_27 = V_0;
 		return L_27;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisDeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056_mE100EC8CB72CA39DC9713CE06C23649C5B25B670 (DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** ___0_array, DeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056 ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_0 = ___0_array;
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE* L_1 = *(L_0);
 		if (L_1)
@@ -8524,52 +8524,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisDeviceRequirem
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_2 = ___0_array;
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE* L_3 = (DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE*)(DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_4 = ___0_array;
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE* L_5 = *(L_4);
 		DeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056 L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (DeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_7 = ___0_array;
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisDeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056_mC64360521479A1B5652F7E826E52FF8D4109CA47(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE** L_12 = ___0_array;
 		DeviceRequirementU5BU5D_t0496FAAB7554B7BFC270BA53BA6A5EFD5DE061CE* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		DeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056 L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (DeviceRequirement_t80E71C44DF1923C15D3AA025242B7348EBF8B056)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisDeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52_m12D0540A13D944AB6449C772B158A7FF8E39A538 (DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** ___0_array, DeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52 ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_0 = ___0_array;
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A* L_1 = *(L_0);
 		if (L_1)
@@ -8578,52 +8578,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisDeviceInfo_tAB
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_2 = ___0_array;
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A* L_3 = (DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A*)(DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_4 = ___0_array;
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A* L_5 = *(L_4);
 		DeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52 L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (DeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_7 = ___0_array;
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisDeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52_mB13431768D28CDA8ABB540A942D4A716C8878CF1(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A** L_12 = ___0_array;
 		DeviceInfoU5BU5D_t83A513EC4EB7BD3AA21A9352117520BC63C34E1A* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		DeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52 L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (DeviceInfo_tAB83FF3BB4996BA68DFDF5D6255C1FEBB452AE52)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisRemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE_m8557681588BE02C188A705DB06B4FBAC899A8CDB (RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** ___0_array, RemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_0 = ___0_array;
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5* L_1 = *(L_0);
 		if (L_1)
@@ -8632,52 +8632,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisRemoteInputDev
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_2 = ___0_array;
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5* L_3 = (RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5*)(RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_4 = ___0_array;
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5* L_5 = *(L_4);
 		RemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (RemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_7 = ___0_array;
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisRemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE_mF8E957638A84029B75469A32A76E094AE682C279(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5** L_12 = ___0_array;
 		RemoteInputDeviceU5BU5D_tB3C8B8C0AAE6347DB4E4D58D94254291C1FDD7F5* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		RemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (RemoteInputDevice_tF7E8C5EB795DA20F3EABAA259FE5A118C976C5AE)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisRemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736_mB01313D7E43FE28156CBB57C4B9A86A0B750A073 (RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** ___0_array, RemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736 ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_0 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_1 = *(L_0);
 		if (L_1)
@@ -8686,52 +8686,52 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisRemoteSender_t
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_2 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_3 = (RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA*)(RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_4 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_5 = *(L_4);
 		RemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736 L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (RemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_7 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisRemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736_mE0E868F76237C98B78575D7EADDB6E59ED96B5D1(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_12 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		RemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736 L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (RemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30950
+// Method Definition Index: 30955
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisCapability_t1A686C4F719B0408BCBB428021405F440196E16E_m8B8BD182B831DB71826EC682572E39B5C0E25C3D (CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** ___0_array, Capability_t1A686C4F719B0408BCBB428021405F440196E16E ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:260>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_0 = ___0_array;
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA* L_1 = *(L_0);
 		if (L_1)
@@ -8740,46 +8740,46 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_Append_TisCapability_t1A
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:262>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_2 = ___0_array;
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA* L_3 = (CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA*)(CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:263>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_4 = ___0_array;
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA* L_5 = *(L_4);
 		Capability_t1A686C4F719B0408BCBB428021405F440196E16E L_6 = ___1_value;
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(0), (Capability_t1A686C4F719B0408BCBB428021405F440196E16E)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:264>
 		return 0;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:267>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_7 = ___0_array;
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA* L_8 = *(L_7);
 		NullCheck(L_8);
 		int32_t L_9 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_8)->max_length),NULL));
 		V_0 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:268>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_10 = ___0_array;
 		int32_t L_11 = V_0;
 		Array_Resize_TisCapability_t1A686C4F719B0408BCBB428021405F440196E16E_m0750D7C8EF05BBD7CD705633D478D87B1CC253A9(L_10, ((int32_t)il2cpp_codegen_add(L_11, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:269>
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA** L_12 = ___0_array;
 		CapabilityU5BU5D_tAB21826273F0E3FC45A0E93F8F7B6368653124EA* L_13 = *(L_12);
 		int32_t L_14 = V_0;
 		Capability_t1A686C4F719B0408BCBB428021405F440196E16E L_15 = ___1_value;
 		NullCheck(L_13);
 		(L_13)->SetAt(static_cast<il2cpp_array_size_t>(L_14), (Capability_t1A686C4F719B0408BCBB428021405F440196E16E)L_15);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:270>
 		int32_t L_16 = V_0;
 		return L_16;
 	}
 }
-// Method Definition Index: 30954
+// Method Definition Index: 30959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_TisIl2CppSharedGenericObject_TisInputControlList_1_t84F2DA44C9BD66500A2844A168208BD391B51BF4_m8FC118CECC3E7CFF4A32102CAE4991F07B7BBFC5_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t* ___1_length, InputControlList_1_t84F2DA44C9BD66500A2844A168208BD391B51BF4 ___2_values, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -8795,11 +8795,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
 		int32_t L_0;
 		L_0 = InputControlList_1_get_Count_m19099CE7C73A2530550CFB9E2FCFD453915AFA88_inline((&___2_values), NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_1 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = *(L_1);
 		if (L_2)
@@ -8808,27 +8808,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
 		int32_t L_3 = V_0;
 		int32_t L_4 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_5;
 		L_5 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_3, L_4, NULL);
 		V_3 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_6 = ___0_array;
 		int32_t L_7 = V_3;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 3), (uint32_t)L_7);
 		*(((RuntimeObject**)L_6)) = ((RuntimeObject*)L_8);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_6), (void*)((RuntimeObject*)L_8));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		V_4 = 0;
 		goto IL_0045;
 	}
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_9 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_10 = *(L_9);
 		int32_t L_11 = V_4;
@@ -8837,14 +8837,14 @@ IL_0027:
 		L_13 = InputControlList_1_get_Item_m32281FBDE7E699572E48C84925EFBA9D731A5767((&___2_values), L_12, il2cpp_rgctx_method(method->rgctx_data, 4));
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (Il2CppSharedGenericObject*)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_14 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_15 = V_4;
 		int32_t L_16 = V_0;
 		if ((((int32_t)L_15) < ((int32_t)L_16)))
@@ -8853,25 +8853,25 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
 		int32_t* L_17 = ___1_length;
 		int32_t* L_18 = ___1_length;
 		int32_t L_19 = *(L_18);
 		int32_t L_20 = V_0;
 		*(L_17) = ((int32_t)il2cpp_codegen_add(L_19, L_20));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
 		return 0;
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_21 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_22 = *(L_21);
 		NullCheck(L_22);
 		int32_t L_23 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_22)->max_length),NULL));
 		V_1 = L_23;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
 		int32_t L_24 = V_1;
 		int32_t* L_25 = ___1_length;
 		int32_t L_26 = *(L_25);
@@ -8882,7 +8882,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
 		int32_t L_28 = V_1;
 		int32_t* L_29 = ___1_length;
 		int32_t L_30 = *(L_29);
@@ -8892,7 +8892,7 @@ IL_0052:
 		int32_t L_33;
 		L_33 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)il2cpp_codegen_add(L_30, L_31)), L_32, NULL);
 		V_1 = ((int32_t)il2cpp_codegen_add(L_28, L_33));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_34 = ___0_array;
 		int32_t L_35 = V_1;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_34, L_35, il2cpp_rgctx_method(method->rgctx_data, 7));
@@ -8900,18 +8900,18 @@ IL_0052:
 
 IL_0072:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
 		int32_t* L_36 = ___1_length;
 		int32_t L_37 = *(L_36);
 		V_2 = L_37;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		V_5 = 0;
 		goto IL_009a;
 	}
 
 IL_007a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_38 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_39 = *(L_38);
 		int32_t L_40 = V_2;
@@ -8921,14 +8921,14 @@ IL_007a:
 		L_43 = InputControlList_1_get_Item_m32281FBDE7E699572E48C84925EFBA9D731A5767((&___2_values), L_42, il2cpp_rgctx_method(method->rgctx_data, 4));
 		NullCheck(L_39);
 		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_40, L_41))), (Il2CppSharedGenericObject*)L_43);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_44 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 	}
 
 IL_009a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_45 = V_5;
 		int32_t L_46 = V_0;
 		if ((((int32_t)L_45) < ((int32_t)L_46)))
@@ -8937,18 +8937,18 @@ IL_009a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
 		int32_t* L_47 = ___1_length;
 		int32_t* L_48 = ___1_length;
 		int32_t L_49 = *(L_48);
 		int32_t L_50 = V_0;
 		*(L_47) = ((int32_t)il2cpp_codegen_add(L_49, L_50));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
 		int32_t L_51 = V_2;
 		return L_51;
 	}
 }
-// Method Definition Index: 30954
+// Method Definition Index: 30959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_TisIl2CppSharedGenericObject_TisReadOnlyArray_1_tCFF297E1CC8EA0C38E079233316CDB60E9FD1621_mC8D873DFFBA809E914A17433A7C7D95AD1F01B6B_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t* ___1_length, ReadOnlyArray_1_tCFF297E1CC8EA0C38E079233316CDB60E9FD1621 ___2_values, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -8964,11 +8964,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
 		int32_t L_0;
 		L_0 = ReadOnlyArray_1_get_Count_m133FFD040DAA6D2F91630AB6DA97CD36C74ECDEA_inline((&___2_values), NULL);
 		V_0 = L_0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_1 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = *(L_1);
 		if (L_2)
@@ -8977,27 +8977,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
 		int32_t L_3 = V_0;
 		int32_t L_4 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_5;
 		L_5 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_3, L_4, NULL);
 		V_3 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_6 = ___0_array;
 		int32_t L_7 = V_3;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 3), (uint32_t)L_7);
 		*(((RuntimeObject**)L_6)) = ((RuntimeObject*)L_8);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_6), (void*)((RuntimeObject*)L_8));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		V_4 = 0;
 		goto IL_0045;
 	}
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_9 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_10 = *(L_9);
 		int32_t L_11 = V_4;
@@ -9006,14 +9006,14 @@ IL_0027:
 		L_13 = ReadOnlyArray_1_get_Item_m2A4378A69F83291D4208F4A6617C63102E636EA3((&___2_values), L_12, il2cpp_rgctx_method(method->rgctx_data, 4));
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(L_11), (Il2CppSharedGenericObject*)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_14 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_14, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_15 = V_4;
 		int32_t L_16 = V_0;
 		if ((((int32_t)L_15) < ((int32_t)L_16)))
@@ -9022,25 +9022,25 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
 		int32_t* L_17 = ___1_length;
 		int32_t* L_18 = ___1_length;
 		int32_t L_19 = *(L_18);
 		int32_t L_20 = V_0;
 		*(L_17) = ((int32_t)il2cpp_codegen_add(L_19, L_20));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
 		return 0;
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_21 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_22 = *(L_21);
 		NullCheck(L_22);
 		int32_t L_23 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_22)->max_length),NULL));
 		V_1 = L_23;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
 		int32_t L_24 = V_1;
 		int32_t* L_25 = ___1_length;
 		int32_t L_26 = *(L_25);
@@ -9051,7 +9051,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
 		int32_t L_28 = V_1;
 		int32_t* L_29 = ___1_length;
 		int32_t L_30 = *(L_29);
@@ -9061,7 +9061,7 @@ IL_0052:
 		int32_t L_33;
 		L_33 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)il2cpp_codegen_add(L_30, L_31)), L_32, NULL);
 		V_1 = ((int32_t)il2cpp_codegen_add(L_28, L_33));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_34 = ___0_array;
 		int32_t L_35 = V_1;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_34, L_35, il2cpp_rgctx_method(method->rgctx_data, 7));
@@ -9069,18 +9069,18 @@ IL_0052:
 
 IL_0072:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
 		int32_t* L_36 = ___1_length;
 		int32_t L_37 = *(L_36);
 		V_2 = L_37;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		V_5 = 0;
 		goto IL_009a;
 	}
 
 IL_007a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_38 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_39 = *(L_38);
 		int32_t L_40 = V_2;
@@ -9090,14 +9090,14 @@ IL_007a:
 		L_43 = ReadOnlyArray_1_get_Item_m2A4378A69F83291D4208F4A6617C63102E636EA3((&___2_values), L_42, il2cpp_rgctx_method(method->rgctx_data, 4));
 		NullCheck(L_39);
 		(L_39)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_40, L_41))), (Il2CppSharedGenericObject*)L_43);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_44 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_44, 1));
 	}
 
 IL_009a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_45 = V_5;
 		int32_t L_46 = V_0;
 		if ((((int32_t)L_45) < ((int32_t)L_46)))
@@ -9106,18 +9106,18 @@ IL_009a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
 		int32_t* L_47 = ___1_length;
 		int32_t* L_48 = ___1_length;
 		int32_t L_49 = *(L_48);
 		int32_t L_50 = V_0;
 		*(L_47) = ((int32_t)il2cpp_codegen_add(L_49, L_50));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
 		int32_t L_51 = V_2;
 		return L_51;
 	}
 }
-// Method Definition Index: 30954
+// Method Definition Index: 30959
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_m1CBB5582C50CB34DDEE37258F6C470B7B18046E4_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t* ___1_length, Il2CppFullySharedGenericAny ___2_values, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -9139,13 +9139,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 	int32_t V_4 = 0;
 	int32_t V_5 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:343>
 		Il2CppConstrainedCallData L_1;
 		Il2CppMethodPointer L_2 = il2cpp_codegen_get_runtime_constrained_call_data(il2cpp_rgctx_data(method->rgctx_data, 0), il2cpp_rgctx_method(method->rgctx_data, 1), (void*)(Il2CppFullySharedGenericAny*)(il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 0)) ? ___2_values : &___2_values), &L_1, L_0);
 		typedef int32_t ( *func_L_3)(void*,const RuntimeMethod*);
 		int32_t L_4 = ((func_L_3)L_2)(L_1.thisPtr,L_1.method);
 		V_0 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:344>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = *(L_5);
 		if (L_6)
@@ -9154,27 +9154,27 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendListWithCapacity_T
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:346>
 		int32_t L_7 = V_0;
 		int32_t L_8 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_9;
 		L_9 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_7, L_8, NULL);
 		V_3 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:347>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_10 = ___0_array;
 		int32_t L_11 = V_3;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_12 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 3), (uint32_t)L_11);
 		*(((RuntimeObject**)L_10)) = ((RuntimeObject*)L_12);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_10), (void*)((RuntimeObject*)L_12));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		V_4 = 0;
 		goto IL_0045;
 	}
 
 IL_0027:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:349>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_13 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_14 = *(L_13);
 		int32_t L_15 = V_4;
@@ -9185,14 +9185,14 @@ IL_0027:
 		NullCheck(L_14);
 		il2cpp_codegen_memcpy((L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_15)), L_20, SizeOf_TValue_tB5631509E96AF7BE84071B21AF51F9E9E4C71205);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 6), (void**)(L_14)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_15)), (void*)L_20);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_21 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_21, 1));
 	}
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:348>
 		int32_t L_22 = V_4;
 		int32_t L_23 = V_0;
 		if ((((int32_t)L_22) < ((int32_t)L_23)))
@@ -9201,25 +9201,25 @@ IL_0045:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:350>
 		int32_t* L_24 = ___1_length;
 		int32_t* L_25 = ___1_length;
 		int32_t L_26 = *(L_25);
 		int32_t L_27 = V_0;
 		*(L_24) = ((int32_t)il2cpp_codegen_add(L_26, L_27));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:351>
 		return 0;
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:354>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_28 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_29 = *(L_28);
 		NullCheck(L_29);
 		int32_t L_30 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_29)->max_length),NULL));
 		V_1 = L_30;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:355>
 		int32_t L_31 = V_1;
 		int32_t* L_32 = ___1_length;
 		int32_t L_33 = *(L_32);
@@ -9230,7 +9230,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:357>
 		int32_t L_35 = V_1;
 		int32_t* L_36 = ___1_length;
 		int32_t L_37 = *(L_36);
@@ -9240,7 +9240,7 @@ IL_0052:
 		int32_t L_40;
 		L_40 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(((int32_t)il2cpp_codegen_add(L_37, L_38)), L_39, NULL);
 		V_1 = ((int32_t)il2cpp_codegen_add(L_35, L_40));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:358>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_41 = ___0_array;
 		int32_t L_42 = V_1;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 7)))(L_41, L_42, il2cpp_rgctx_method(method->rgctx_data, 7));
@@ -9248,18 +9248,18 @@ IL_0052:
 
 IL_0072:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:361>
 		int32_t* L_43 = ___1_length;
 		int32_t L_44 = *(L_43);
 		V_2 = L_44;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		V_5 = 0;
 		goto IL_009a;
 	}
 
 IL_007a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:363>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_45 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_46 = *(L_45);
 		int32_t L_47 = V_2;
@@ -9271,14 +9271,14 @@ IL_007a:
 		NullCheck(L_46);
 		il2cpp_codegen_memcpy((L_46)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_47, L_48)))), L_53, SizeOf_TValue_tB5631509E96AF7BE84071B21AF51F9E9E4C71205);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 6), (void**)(L_46)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_47, L_48)))), (void*)L_53);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_54 = V_5;
 		V_5 = ((int32_t)il2cpp_codegen_add(L_54, 1));
 	}
 
 IL_009a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:362>
 		int32_t L_55 = V_5;
 		int32_t L_56 = V_0;
 		if ((((int32_t)L_55) < ((int32_t)L_56)))
@@ -9287,25 +9287,25 @@ IL_009a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:364>
 		int32_t* L_57 = ___1_length;
 		int32_t* L_58 = ___1_length;
 		int32_t L_59 = *(L_58);
 		int32_t L_60 = V_0;
 		*(L_57) = ((int32_t)il2cpp_codegen_add(L_59, L_60));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:366>
 		int32_t L_61 = V_2;
 		return L_61;
 	}
 }
-// Method Definition Index: 30952
+// Method Definition Index: 30957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendToImmutable_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mC66F232253963A8A6EBC6AD2658EE0EC9348548D (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** ___0_array, InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:298>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:298>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_0 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = *(L_0);
 		if (L_1)
@@ -9314,18 +9314,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendToImmutable_TisInt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:300>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:300>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_2 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_3 = ___1_values;
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:301>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:301>
 		return 0;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:304>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:304>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_4 = ___1_values;
 		if (!L_4)
 		{
@@ -9341,37 +9341,37 @@ IL_0009:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:306>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:306>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_6 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_7 = *(L_6);
 		NullCheck(L_7);
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_7)->max_length),NULL));
 		V_0 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:307>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:307>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_9 = ___1_values;
 		NullCheck(L_9);
 		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
 		V_1 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:308>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:308>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_11 = ___0_array;
 		int32_t L_12 = V_0;
 		int32_t L_13 = V_1;
 		Array_Resize_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mAC482135C7E46772373C284F8F46C4AE930D2D17(L_11, ((int32_t)il2cpp_codegen_add(L_12, L_13)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:309>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:309>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_14 = ___1_values;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_15 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_16 = *(L_15);
 		int32_t L_17 = V_0;
 		int32_t L_18 = V_1;
 		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_14, 0, (RuntimeArray*)L_16, L_17, L_18, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:310>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:310>
 		int32_t L_19 = V_0;
 		return L_19;
 	}
 
 IL_002f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:313>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:313>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_20 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_21 = *(L_20);
 		NullCheck(L_21);
@@ -9379,14 +9379,14 @@ IL_002f:
 		return L_22;
 	}
 }
-// Method Definition Index: 30952
+// Method Definition Index: 30957
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendToImmutable_TisIl2CppFullySharedGenericAny_m375667A970431E381B0E7BE7293D1B350E147A5A_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:298>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:298>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -9395,18 +9395,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendToImmutable_TisIl2
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:300>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:300>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___1_values;
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_3);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:301>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:301>
 		return 0;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:304>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:304>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = ___1_values;
 		if (!L_4)
 		{
@@ -9422,37 +9422,37 @@ IL_0009:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:306>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:306>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_6 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_7 = *(L_6);
 		NullCheck(L_7);
 		int32_t L_8 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_7)->max_length),NULL));
 		V_0 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:307>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:307>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = ___1_values;
 		NullCheck(L_9);
 		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
 		V_1 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:308>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:308>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_11 = ___0_array;
 		int32_t L_12 = V_0;
 		int32_t L_13 = V_1;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_11, ((int32_t)il2cpp_codegen_add(L_12, L_13)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:309>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:309>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_14 = ___1_values;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_15 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_16 = *(L_15);
 		int32_t L_17 = V_0;
 		int32_t L_18 = V_1;
 		Array_Copy_mB4904E17BD92E320613A3251C0205E0786B3BF41((RuntimeArray*)L_14, 0, (RuntimeArray*)L_16, L_17, L_18, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:310>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:310>
 		int32_t L_19 = V_0;
 		return L_19;
 	}
 
 IL_002f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:313>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:313>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_20 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_21 = *(L_20);
 		NullCheck(L_21);
@@ -9460,14 +9460,14 @@ IL_002f:
 		return L_22;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_m1DBD04E2194897FFFF0B64EF2CE88A5F02A43C9D (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** ___0_array, int32_t* ___1_count, KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_0 = ___0_array;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_1 = *(L_0);
 		if (L_1)
@@ -9476,36 +9476,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisKe
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_4 = (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)(KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_5 = ___0_array;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_6 = *(L_5);
 		KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_11 = ___0_array;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9515,11 +9515,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_m42C4FDF0DB1AA937B579ABBE1D3FFC2A91B11F0C(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9527,35 +9527,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C** L_23 = ___0_array;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m846DB6065B85BB74F3928E8390CED0A628630876 (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** ___0_array, int32_t* ___1_count, GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_0 = ___0_array;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_1 = *(L_0);
 		if (L_1)
@@ -9564,36 +9564,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisGC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_4 = (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)(GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_5 = ___0_array;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_6 = *(L_5);
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_11 = ___0_array;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9603,11 +9603,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m9B01D69C20953331BF620CB8239D3CF197D3895A(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9615,35 +9615,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785** L_23 = ___0_array;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisInputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E_mAE060DBD394318712167BC7A2C0122E208DF1469 (InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** ___0_array, int32_t* ___1_count, InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_0 = ___0_array;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_1 = *(L_0);
 		if (L_1)
@@ -9652,36 +9652,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIn
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_4 = (InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD*)(InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_5 = ___0_array;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_6 = *(L_5);
 		InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_11 = ___0_array;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9691,11 +9691,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisInputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E_m7E5256085C34A22C0B5F986149DB7921107063A0(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9703,35 +9703,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD** L_23 = ___0_array;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mD0EAA692983A4AEC2E18A8C501254A8F5FCBF840 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** ___0_array, int32_t* ___1_count, int32_t ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_0 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = *(L_0);
 		if (L_1)
@@ -9740,36 +9740,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIn
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_5 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_6 = *(L_5);
 		int32_t L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (int32_t)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_11 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9779,11 +9779,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6BAA7BD6F22421B894347B1476C37052FAC6C916(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9791,35 +9791,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_23 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		int32_t L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (int32_t)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mC4FAE105ED7FFB8A07306972030D3C5F1181D0AE (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** ___0_array, int32_t* ___1_count, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_0 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = *(L_0);
 		if (L_1)
@@ -9828,36 +9828,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIn
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_4 = (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)(InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_5 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_6 = *(L_5);
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_11 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9867,11 +9867,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mAC482135C7E46772373C284F8F46C4AE930D2D17(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9879,35 +9879,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5** L_23 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_mBF57508C9F5C360647C8FFE94B3C31D83BF9D4C8 (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** ___0_array, int32_t* ___1_count, PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_0 = ___0_array;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_1 = *(L_0);
 		if (L_1)
@@ -9916,36 +9916,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisPo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_4 = (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)(PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_5 = ___0_array;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_6 = *(L_5);
 		PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_11 = ___0_array;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -9955,11 +9955,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_mE6027D12ABF9025CFF20B23663AF43F2C259A8D0(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -9967,35 +9967,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81** L_23 = ___0_array;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m4AB5D7766BAD45E03929DF54506F9E3D98545967 (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** ___0_array, int32_t* ___1_count, float ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_0 = ___0_array;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_1 = *(L_0);
 		if (L_1)
@@ -10004,36 +10004,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSi
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_4 = (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)(SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_5 = ___0_array;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_6 = *(L_5);
 		float L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (float)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_11 = ___0_array;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10043,11 +10043,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m879C2A54DAFE78F46D1185B50ED527EE182BFB04(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10055,35 +10055,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C** L_23 = ___0_array;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		float L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (float)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_m296317691CFEC2B88FE4A0224E29E208C54BEBCD (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** ___0_array, int32_t* ___1_count, Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_0 = ___0_array;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_1 = *(L_0);
 		if (L_1)
@@ -10092,36 +10092,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSu
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_4 = (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)(SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_5 = ___0_array;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_6 = *(L_5);
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (Substring_t2E16755269E6716C22074D6BC0A9099915E67849)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_11 = ___0_array;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10131,11 +10131,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_m79880E1597702F6DD1567D023C4AE15011C8C1C2(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10143,35 +10143,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77** L_23 = ___0_array;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (Substring_t2E16755269E6716C22074D6BC0A9099915E67849)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m3E22AF2C2BBA04EB890D0C863461D1ADAD58DEFB (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** ___0_array, int32_t* ___1_count, uint64_t ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_0 = ___0_array;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_1 = *(L_0);
 		if (L_1)
@@ -10180,36 +10180,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUI
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_4 = (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)(UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_5 = ___0_array;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_6 = *(L_5);
 		uint64_t L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint64_t)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_11 = ___0_array;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10219,11 +10219,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m83C404807EEA587AAFEBC130A331EDA51BD6AF01(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10231,35 +10231,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299** L_23 = ___0_array;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		uint64_t L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (uint64_t)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl2CppSharedGenericObject_mA8071871C71EB89DDF53669DC9021222656DF1AD_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t* ___1_count, Il2CppSharedGenericObject* ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		if (L_1)
@@ -10268,36 +10268,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_5 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_6 = *(L_5);
 		Il2CppSharedGenericObject* L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (Il2CppSharedGenericObject*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_11 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10307,11 +10307,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10319,28 +10319,28 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_23 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		Il2CppSharedGenericObject* L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (Il2CppSharedGenericObject*)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl2CppFullySharedGenericAny_m9F7345A47A2A570DC1D4E1EB2FB6EE86F5323295_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t* ___1_count, Il2CppFullySharedGenericAny ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -10350,7 +10350,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -10359,37 +10359,37 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = *(L_5);
 		il2cpp_codegen_memcpy(L_7, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 1)) ? ___2_value : &___2_value), SizeOf_TValue_t7AF967B9C4841147C2CE4DFE5FFFC150FC708DAB);
 		NullCheck(L_6);
 		il2cpp_codegen_memcpy((L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), L_7, SizeOf_TValue_t7AF967B9C4841147C2CE4DFE5FFFC150FC708DAB);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), (void*)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_11 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10399,11 +10399,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10411,11 +10411,11 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_23 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_24 = *(L_23);
 		int32_t L_25 = V_1;
@@ -10423,24 +10423,24 @@ IL_0032:
 		NullCheck(L_24);
 		il2cpp_codegen_memcpy((L_24)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_25)), L_26, SizeOf_TValue_t7AF967B9C4841147C2CE4DFE5FFFC150FC708DAB);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_24)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_25)), (void*)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA_m040FFE4E418832699EB7DF51CD874B958DD5117D (ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** ___0_array, int32_t* ___1_count, ParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_0 = ___0_array;
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* L_1 = *(L_0);
 		if (L_1)
@@ -10449,36 +10449,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisPa
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* L_4 = (ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE*)(ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_5 = ___0_array;
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* L_6 = *(L_5);
 		ParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (ParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_11 = ___0_array;
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10488,11 +10488,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA_m55F60DB8E16A9E7891B3CAEA36EA0B4AB0454187(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10500,35 +10500,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE** L_23 = ___0_array;
 		ParameterOverrideU5BU5D_tC408277D7E98D32E4B0AEFA1E2EDDB74790897EE* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		ParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (ParameterOverride_tC0D5877125AE0F07C6A1EF2110FB799B3DCB89BA)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD_m5A9B524D2CA04A1565899243E642C4B839856336 (ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** ___0_array, int32_t* ___1_count, ControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_0 = ___0_array;
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104* L_1 = *(L_0);
 		if (L_1)
@@ -10537,36 +10537,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisCo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104* L_4 = (ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104*)(ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_5 = ___0_array;
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104* L_6 = *(L_5);
 		ControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (ControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_11 = ___0_array;
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10576,11 +10576,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD_mCE05E9A0D3A2A5E9A529C170967A2E5E64B89A5A(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10588,35 +10588,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104** L_23 = ___0_array;
 		ControlItemU5BU5D_t7798E8B7C7F58B8F6D13B567539CD82E962C7104* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		ControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (ControlItem_t25B2C46F52E78ADC5F54903F9E769364B02CD4AD)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisAvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6_m13EDCF524DB4BEF98E0BCDBFA96E7C789AAC65A0 (AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** ___0_array, int32_t* ___1_count, AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_0 = ___0_array;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_1 = *(L_0);
 		if (L_1)
@@ -10625,36 +10625,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisAv
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_4 = (AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5*)(AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_5 = ___0_array;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_6 = *(L_5);
 		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_11 = ___0_array;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10664,11 +10664,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisAvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6_m9E133A7954ED0AEF486FA7D879DF5199B81472CD(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10676,35 +10676,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5** L_23 = ___0_array;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisStateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_m6C4ADE3E79395F1BE58F98CCFA566B5247D754B0 (StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** ___0_array, int32_t* ___1_count, StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_0 = ___0_array;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_1 = *(L_0);
 		if (L_1)
@@ -10713,36 +10713,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_4 = (StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5*)(StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_5 = ___0_array;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_6 = *(L_5);
 		StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_11 = ___0_array;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10752,11 +10752,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisStateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_m06BA47970330A3752D375B09F3A59DDA38CC8A44(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10764,35 +10764,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5** L_23 = ___0_array;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_mE06B05A9E2C5080EF1846D5E3FE7E5D52BC9E598 (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** ___0_array, int32_t* ___1_count, StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_0 = ___0_array;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_1 = *(L_0);
 		if (L_1)
@@ -10801,36 +10801,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisSt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_4 = (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)(StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_5 = ___0_array;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_6 = *(L_5);
 		StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_11 = ___0_array;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10840,11 +10840,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_m4FBD1F851089C34244F75D46CD1D770179D57CD7(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10852,35 +10852,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77** L_23 = ___0_array;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_m90A3C0D096A63A821DBE6A83DDAF7C863995A11E (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** ___0_array, int32_t* ___1_count, OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_0 = ___0_array;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_1 = *(L_0);
 		if (L_1)
@@ -10889,36 +10889,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisOn
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_4 = (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)(OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_5 = ___0_array;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_6 = *(L_5);
 		OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_11 = ___0_array;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -10928,11 +10928,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_mEEFF6E5AD78E06C19EE8640E03CA3EEA807A95AA(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -10940,35 +10940,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8** L_23 = ___0_array;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C_m3A6EFE773909261D5006E459A67201B04BA7D5DF (UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** ___0_array, int32_t* ___1_count, UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_0 = ___0_array;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_1 = *(L_0);
 		if (L_1)
@@ -10977,36 +10977,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUs
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_4 = (UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E*)(UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_5 = ___0_array;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_6 = *(L_5);
 		UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_11 = ___0_array;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -11016,11 +11016,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisUserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C_mC97A1B095E0CA519A4DB454DE32EFE54E70B0D8A(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -11028,35 +11028,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E** L_23 = ___0_array;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisBitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C_mA80CD854AE544EEBD44327B6F8DFE3B92B6F310A (BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** ___0_array, int32_t* ___1_count, BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_0 = ___0_array;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_1 = *(L_0);
 		if (L_1)
@@ -11065,36 +11065,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisBi
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_4 = (BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39*)(BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_5 = ___0_array;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_6 = *(L_5);
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_11 = ___0_array;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -11104,11 +11104,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisBitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C_mC67EB6D80065A1BFB87D94A74722B74706400586(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -11116,35 +11116,35 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39** L_23 = ___0_array;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30953
+// Method Definition Index: 30958
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_m9304876D911D4350CE20A3F7FD37501D2FD324DA (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** ___0_array, int32_t* ___1_count, OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC ___2_value, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:318>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_0 = ___0_array;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_1 = *(L_0);
 		if (L_1)
@@ -11153,36 +11153,36 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisOn
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:320>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_2 = ___0_array;
 		int32_t L_3 = ___3_capacityIncrement;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_4 = (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)(OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:321>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_5 = ___0_array;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_6 = *(L_5);
 		OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC L_7 = ___2_value;
 		NullCheck(L_6);
 		(L_6)->SetAt(static_cast<il2cpp_array_size_t>(0), (OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC)L_7);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:322>
 		int32_t* L_8 = ___1_count;
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		*(L_8) = ((int32_t)il2cpp_codegen_add(L_10, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:323>
 		return 0;
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:326>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_11 = ___0_array;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_12 = *(L_11);
 		NullCheck(L_12);
 		int32_t L_13 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_12)->max_length),NULL));
 		V_0 = L_13;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:327>
 		int32_t L_14 = V_0;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
@@ -11192,11 +11192,11 @@ IL_001d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:329>
 		int32_t L_17 = V_0;
 		int32_t L_18 = ___3_capacityIncrement;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_17, L_18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:330>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_19 = ___0_array;
 		int32_t L_20 = V_0;
 		Array_Resize_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_mACD7EE58AB784B61B692ABC369F932598EB84DB8(L_19, L_20, il2cpp_rgctx_method(method->rgctx_data, 2));
@@ -11204,28 +11204,28 @@ IL_001d:
 
 IL_0032:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:333>
 		int32_t* L_21 = ___1_count;
 		int32_t L_22 = *(L_21);
 		V_1 = L_22;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:334>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30** L_23 = ___0_array;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_24 = *(L_23);
 		int32_t L_25 = V_1;
 		OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC L_26 = ___2_value;
 		NullCheck(L_24);
 		(L_24)->SetAt(static_cast<il2cpp_array_size_t>(L_25), (OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC)L_26);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:335>
 		int32_t* L_27 = ___1_count;
 		int32_t* L_28 = ___1_count;
 		int32_t L_29 = *(L_28);
 		*(L_27) = ((int32_t)il2cpp_codegen_add(L_29, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:337>
 		int32_t L_30 = V_1;
 		return L_30;
 	}
 }
-// Method Definition Index: 30955
+// Method Definition Index: 30960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_mAB527E70D2DFE8C564E67D6328A077D642EA9E25 (NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* ___0_array, int32_t* ___1_count, uint64_t ___2_value, int32_t ___3_capacityIncrement, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -11235,11 +11235,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUI
 	int32_t G_B4_0 = 0;
 	NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* G_B4_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:373>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:373>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:374>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:374>
 		int32_t* L_2 = ___1_count;
 		int32_t L_3 = *(L_2);
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_3))))
@@ -11248,7 +11248,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisUI
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:375>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:375>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_4 = ___0_array;
 		int32_t L_5 = ___3_capacityIncrement;
 		if ((((int32_t)L_5) > ((int32_t)1)))
@@ -11280,26 +11280,26 @@ IL_0013:
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:377>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:377>
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		V_0 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:378>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:378>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_11 = ___0_array;
 		int32_t L_12 = V_0;
 		uint64_t L_13 = ___2_value;
 		IL2CPP_NATIVEARRAY_SET_ITEM(uint64_t, (L_11)->___m_Buffer, L_12, (L_13));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:379>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:379>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_add(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:381>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:381>
 		int32_t L_17 = V_0;
 		return L_17;
 	}
 }
-// Method Definition Index: 30955
+// Method Definition Index: 30960
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl2CppFullySharedGenericStruct_m3CE052066E241AAEA49347EE03362D788D2C4AB9_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* ___0_array, int32_t* ___1_count, Il2CppFullySharedGenericStruct ___2_value, int32_t ___3_capacityIncrement, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -11311,11 +11311,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl
 	int32_t G_B4_0 = 0;
 	NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* G_B4_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:373>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:373>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = ((  int32_t (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:374>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:374>
 		int32_t* L_2 = ___1_count;
 		int32_t L_3 = *(L_2);
 		if ((!(((uint32_t)L_1) == ((uint32_t)L_3))))
@@ -11324,7 +11324,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_AppendWithCapacity_TisIl
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:375>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:375>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_4 = ___0_array;
 		int32_t L_5 = ___3_capacityIncrement;
 		if ((((int32_t)L_5) > ((int32_t)1)))
@@ -11356,31 +11356,31 @@ IL_0013:
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:377>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:377>
 		int32_t* L_9 = ___1_count;
 		int32_t L_10 = *(L_9);
 		V_0 = L_10;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:378>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:378>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_11 = ___0_array;
 		int32_t L_12 = V_0;
 		il2cpp_codegen_memcpy(L_13, ___2_value, SizeOf_TValue_tCAC4A327282A169606A0AE13B9148994A3D89E0F);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 3)), il2cpp_rgctx_method(method->rgctx_data, 3), L_11, L_12, L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:379>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:379>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_add(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:381>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:381>
 		int32_t L_17 = V_0;
 		return L_17;
 	}
 }
-// Method Definition Index: 30932
-// Method Definition Index: 30932
+// Method Definition Index: 30937
+// Method Definition Index: 30937
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedGenericAny_mDA6E66CD9C546C5DA0D4FA723AFC9DFAC98A2C8F_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:27>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:27>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11388,29 +11388,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedG
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:28>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:28>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:30>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:30>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
 		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_1, 0, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:31>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:31>
 		return;
 	}
 }
-// Method Definition Index: 30934
-// Method Definition Index: 30933
-// Method Definition Index: 30934
+// Method Definition Index: 30939
+// Method Definition Index: 30938
+// Method Definition Index: 30939
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedGenericAny_mC1E55A958C784C58A9AE19B6B44EDCCF352B721D_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t* ___1_count, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:42>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:42>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11418,29 +11418,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedG
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:43>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:43>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:45>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:45>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		int32_t* L_2 = ___1_count;
 		int32_t L_3 = *(L_2);
 		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_1, 0, L_3, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:46>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:46>
 		int32_t* L_4 = ___1_count;
 		*(L_4) = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:47>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:47>
 		return;
 	}
 }
-// Method Definition Index: 30933
+// Method Definition Index: 30938
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedGenericAny_mE9C1C3D5BC54AB4710B0F74FEF64EEAE839BD8C7_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:35>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:35>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11448,22 +11448,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Clear_TisIl2CppFullySharedG
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:36>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:36>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:37>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:37>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		int32_t L_2 = ___1_count;
 		Array_Clear_m50BAA3751899858B097D3FF2ED31F284703FE5CB((RuntimeArray*)L_1, 0, L_2, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:38>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:38>
 		return;
 	}
 }
-// Method Definition Index: 30933
-// Method Definition Index: 30972
+// Method Definition Index: 30938
+// Method Definition Index: 30977
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Clone_TisIl2CppFullySharedGenericAny_m80EBB3D969F52B3357D325636834E5535503D374_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -11474,7 +11474,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:681>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:681>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11482,29 +11482,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:682>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:682>
 		return (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:684>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:684>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:685>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:685>
 		int32_t L_3 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
 		V_2 = 0;
 		goto IL_0038;
 	}
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:688>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:688>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = V_1;
 		int32_t L_6 = V_2;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_7 = ___0_array;
@@ -11518,14 +11518,14 @@ IL_0014:
 		NullCheck(L_5);
 		il2cpp_codegen_memcpy((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)), (((Il2CppFullySharedGenericAny)(Il2CppFullySharedGenericAny*)L_15)), SizeOf_TValue_tF57DE14787C0C68EFD323EE3734435355FCF770C);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)), (void*)(((Il2CppFullySharedGenericAny)(Il2CppFullySharedGenericAny*)L_15)));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
 		int32_t L_16 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_16, 1));
 	}
 
 IL_0038:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:687>
 		int32_t L_17 = V_2;
 		int32_t L_18 = V_0;
 		if ((((int32_t)L_17) < ((int32_t)L_18)))
@@ -11534,19 +11534,19 @@ IL_0038:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:690>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:690>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_19 = V_1;
 		return L_19;
 	}
 }
-// Method Definition Index: 30937
+// Method Definition Index: 30942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m3703C8FF0B7384BC0C9B95EF39CAE0637EF72646 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, int32_t ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11554,24 +11554,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisInt32_t680FF22E
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
 		EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* L_1;
 		L_1 = EqualityComparer_1_get_Default_mF70F6C11A35B420DFA4628EE316B087F2DCB280C_inline(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		V_1 = 0;
 		goto IL_0025;
 	}
 
 IL_000f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
 		EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* L_2 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_3 = ___0_array;
 		int32_t L_4 = V_1;
@@ -11588,20 +11588,20 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
 		return (bool)1;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_10 = V_1;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_11 = ___0_array;
 		NullCheck(L_11);
@@ -11612,18 +11612,18 @@ IL_0025:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30937
+// Method Definition Index: 30942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisIl2CppSharedGenericObject_mE78CB4998A69E11F74B7A0F96383C983320BA2C3_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11631,24 +11631,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisIl2CppSharedGen
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
 		EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* L_1;
 		L_1 = EqualityComparer_1_get_Default_mB451453B7B5B4B570A9347E090AB0FAC75C0C628_inline(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		V_1 = 0;
 		goto IL_0025;
 	}
 
 IL_000f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
 		EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* L_2 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_3 = ___0_array;
 		int32_t L_4 = V_1;
@@ -11665,20 +11665,20 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
 		return (bool)1;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_10 = V_1;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_11 = ___0_array;
 		NullCheck(L_11);
@@ -11689,11 +11689,11 @@ IL_0025:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30937
+// Method Definition Index: 30942
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisIl2CppFullySharedGenericAny_mA89DDF88A042F73DC9EC069A84D326CD062820FE_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -11703,7 +11703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisIl2CppFullyShar
 	EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:83>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11711,24 +11711,24 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Contains_TisIl2CppFullyShar
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:84>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:86>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_1;
 		L_1 = ((  EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		V_1 = 0;
 		goto IL_0025;
 	}
 
 IL_000f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:88>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_2 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_array;
 		int32_t L_4 = V_1;
@@ -11745,20 +11745,20 @@ IL_000f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:89>
 		return (bool)1;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_9 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_9, 1));
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:87>
 		int32_t L_10 = V_1;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_11 = ___0_array;
 		NullCheck(L_11);
@@ -11769,15 +11769,15 @@ IL_0025:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:91>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30938
+// Method Definition Index: 30943
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2CppSharedGenericObject_m1BE5049CCBA2A9B3143293082C4202BBF5F6D1A3_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:97>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:97>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11785,13 +11785,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2Cpp
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:98>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:98>
 		return (bool)0;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:100>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:100>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = ___0_array;
 		NullCheck(L_2);
@@ -11802,11 +11802,11 @@ IL_0005:
 		return L_5;
 	}
 }
-// Method Definition Index: 30939
+// Method Definition Index: 30944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_mDBD10B5D02BDEC69E575A2C75EFB3546AF92CC78_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t ___1_count, Il2CppSharedGenericObject* ___2_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:107>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:107>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___2_value;
 		int32_t L_2 = ___1_count;
@@ -11815,12 +11815,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2Cpp
 		return (bool)((((int32_t)((((int32_t)L_3) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 30939
+// Method Definition Index: 30944
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2CppFullySharedGenericAny_TisIl2CppSharedGenericObject_m59D107BB44B8288769823B89C364E56B40A38C38_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_count, Il2CppSharedGenericObject* ___2_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:107>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:107>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___2_value;
 		int32_t L_2 = ___1_count;
@@ -11829,11 +11829,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2Cpp
 		return (bool)((((int32_t)((((int32_t)L_3) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 30940
+// Method Definition Index: 30945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_mBA9647ACD08AF55DFA227BF0E4D769B0993B9C31_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t ___1_startIndex, int32_t ___2_count, Il2CppSharedGenericObject* ___3_value, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:114>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___3_value;
 		int32_t L_2 = ___1_startIndex;
@@ -11843,12 +11843,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2Cpp
 		return (bool)((((int32_t)((((int32_t)L_4) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 30940
+// Method Definition Index: 30945
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2CppFullySharedGenericAny_TisIl2CppSharedGenericObject_mB0F6455D7B14D5C3C04474462BA6956A6307603C_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_startIndex, int32_t ___2_count, Il2CppSharedGenericObject* ___3_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:114>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:114>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___3_value;
 		int32_t L_2 = ___1_startIndex;
@@ -11858,14 +11858,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_ContainsReference_TisIl2Cpp
 		return (bool)((((int32_t)((((int32_t)L_4) == ((int32_t)(-1)))? 1 : 0)) == ((int32_t)0))? 1 : 0);
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ArrayHelpers_Copy_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_mA0471E1B9ADBE8434F160079562515B249A48758 (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11873,39 +11873,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_4 = (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)(KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_5 = ___0_array;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ArrayHelpers_Copy_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mEF81DBBCBFD2C8AF47223CA0708A24AF700A2EB2 (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11913,39 +11913,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D3
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_4 = (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)(GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_5 = ___0_array;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ArrayHelpers_Copy_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m24DA7DA1192A80634FCEAC4A9E81FBE70A568B44 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11953,39 +11953,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_5 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ArrayHelpers_Copy_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_m666AB0C7DF12D9F01D4A7498C555C69EAC89D452 (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -11993,39 +11993,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_4 = (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)(InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_5 = ___0_array;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ArrayHelpers_Copy_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_mB7ECEEEE2F2430F3AEDC1C1693526E2EBA749C1B (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12033,39 +12033,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerModelU5BU5D_tE7B1CA281F392BD0840E1A817
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_4 = (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)(PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_5 = ___0_array;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ArrayHelpers_Copy_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_mAD0D5CFFC0135874F8CE9D5BB45C3B15AE08D6ED (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12073,39 +12073,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_4 = (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)(SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_5 = ___0_array;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ArrayHelpers_Copy_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m9DFDC4D4FFB80D4318F5E1F1C507136E3FBE1395 (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12113,39 +12113,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_4 = (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)(UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_5 = ___0_array;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ArrayHelpers_Copy_TisIl2CppSharedGenericObject_m5EA1AB9EB5C5E0D3070EF43F863C99FC8922EE42_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12153,39 +12153,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Copy_TisIl2CppFullySharedGenericAny_mCBAFE4FAA00288B66F1CCF0385F38023009DFF0F_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12193,39 +12193,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ArrayHelpers_Copy_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_mBECAF1347FC6E61137BB63A3C6971F20A7D1B863 (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12233,39 +12233,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_4 = (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)(StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_5 = ___0_array;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ArrayHelpers_Copy_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_mF229EBD93642118CDDC8C3AD9E46040E45A849EF (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12273,39 +12273,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B4
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_4 = (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)(OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_5 = ___0_array;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30971
+// Method Definition Index: 30976
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ArrayHelpers_Copy_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_m3D0FD4BFE8863DEB1461BA5C449EB77FA05C5956 (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:669>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -12313,32 +12313,32 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD1
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:670>
 		return (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:672>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:673>
 		int32_t L_3 = V_0;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_4 = (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)(OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:674>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_5 = ___0_array;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_6 = V_1;
 		int32_t L_7 = V_0;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_5, (RuntimeArray*)L_6, L_7, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:675>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_8 = V_1;
 		return L_8;
 	}
 }
-// Method Definition Index: 30936
+// Method Definition Index: 30941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisTouch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_m5E4E2DF311EF093A37CBDAEE2CDAB01C86AC4FC7 (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12349,7 +12349,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisTo
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_0 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_1 = *(L_0);
 		if (L_1)
@@ -12358,7 +12358,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisTo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_2 = ___0_array;
 		int32_t L_3 = ___2_capacity;
 		int32_t L_4 = ___3_capacityIncrement;
@@ -12368,38 +12368,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisTo
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_6 = (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)(TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_5);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_6);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_6));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
 		return;
 	}
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
 		int32_t L_7 = ___1_count;
 		int32_t L_8 = ___2_capacity;
 		int32_t L_9 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_10;
 		L_10 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_8, L_9, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_11 = (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)(TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)((int32_t)il2cpp_codegen_add(L_7, L_10)));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_12 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_13 = *(L_12);
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_14 = V_0;
 		int32_t L_15 = ___1_count;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_13, (RuntimeArray*)L_14, L_15, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_16 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_17 = V_0;
 		*(((RuntimeObject**)L_16)) = ((RuntimeObject*)L_17);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_16), (void*)((RuntimeObject*)L_17));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 30936
+// Method Definition Index: 30941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl2CppSharedGenericObject_m69F107787FF3DA0273CF6D68EBEB1195B3779F98_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12410,7 +12410,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		if (L_1)
@@ -12419,7 +12419,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_2 = ___0_array;
 		int32_t L_3 = ___2_capacity;
 		int32_t L_4 = ___3_capacityIncrement;
@@ -12429,38 +12429,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_6 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_5);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_6);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_6));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
 		return;
 	}
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
 		int32_t L_7 = ___1_count;
 		int32_t L_8 = ___2_capacity;
 		int32_t L_9 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_10;
 		L_10 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_8, L_9, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_11 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)((int32_t)il2cpp_codegen_add(L_7, L_10)));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_12 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_13 = *(L_12);
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_14 = V_0;
 		int32_t L_15 = ___1_count;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_13, (RuntimeArray*)L_14, L_15, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_16 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_17 = V_0;
 		*(((RuntimeObject**)L_16)) = ((RuntimeObject*)L_17);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_16), (void*)((RuntimeObject*)L_17));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 30936
+// Method Definition Index: 30941
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl2CppFullySharedGenericAny_m999C8490A8E2CEECDAD14B7C1D14306C87780B69_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12471,7 +12471,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:69>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -12480,7 +12480,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:71>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		int32_t L_3 = ___2_capacity;
 		int32_t L_4 = ___3_capacityIncrement;
@@ -12490,38 +12490,38 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_DuplicateWithCapacity_TisIl
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_5);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_6);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_6));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:72>
 		return;
 	}
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:75>
 		int32_t L_7 = ___1_count;
 		int32_t L_8 = ___2_capacity;
 		int32_t L_9 = ___3_capacityIncrement;
 		CHECKED_LOCAL_INIT(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit,(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_il2cpp_TypeInfo_var),il2cpp_codegen_runtime_class_init_inline);
 		int32_t L_10;
 		L_10 = Math_Max_m530EBA549AFD98CFC2BD29FE86C6376E67DF11CF(L_8, L_9, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:76>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_11 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)((int32_t)il2cpp_codegen_add(L_7, L_10)));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:77>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_12 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_13 = *(L_12);
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_14 = V_0;
 		int32_t L_15 = ___1_count;
 		Array_Copy_m4233828B4E6288B6D815F539AAA38575DE627900((RuntimeArray*)L_13, (RuntimeArray*)L_14, L_15, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:78>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_16 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_17 = V_0;
 		*(((RuntimeObject**)L_16)) = ((RuntimeObject*)L_17);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_16), (void*)((RuntimeObject*)L_17));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:79>
 		return;
 	}
 }
-// Method Definition Index: 30935
+// Method Definition Index: 30940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisTouch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_mD31C1C80FD387DA40D1A7BC438D33230C4EF1AF6 (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12531,7 +12531,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisTouch_t07
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
 		int32_t L_0 = ___2_capacity;
 		if (L_0)
 		{
@@ -12539,13 +12539,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisTouch_t07
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_1 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_2 = *(L_1);
 		if (L_2)
@@ -12554,7 +12554,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_3 = ___0_array;
 		int32_t L_4 = ___2_capacity;
 		int32_t L_5 = ___3_capacityIncrement;
@@ -12564,19 +12564,19 @@ IL_0004:
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_7 = (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)(TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_6);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_7);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_7));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_8 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_9 = *(L_8);
 		NullCheck(L_9);
 		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
 		int32_t L_11 = ___1_count;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
 		int32_t L_12 = ___2_capacity;
 		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_10, L_11))) < ((int32_t)L_12)))
 		{
@@ -12584,23 +12584,23 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
 		return;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_13 = ___0_array;
 		int32_t L_14 = ___1_count;
 		int32_t L_15 = ___2_capacity;
 		int32_t L_16 = ___3_capacityIncrement;
 		ArrayHelpers_DuplicateWithCapacity_TisTouch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_m5E4E2DF311EF093A37CBDAEE2CDAB01C86AC4FC7(L_13, L_14, L_15, L_16, il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 30935
+// Method Definition Index: 30940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppSharedGenericObject_mECA89DB05CAEC83CF48E8409AA5A2318F0EFCA7F_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12610,7 +12610,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppSha
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
 		int32_t L_0 = ___2_capacity;
 		if (L_0)
 		{
@@ -12618,13 +12618,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppSha
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_1 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = *(L_1);
 		if (L_2)
@@ -12633,7 +12633,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_3 = ___0_array;
 		int32_t L_4 = ___2_capacity;
 		int32_t L_5 = ___3_capacityIncrement;
@@ -12643,19 +12643,19 @@ IL_0004:
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_6);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_7);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_7));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_8 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_9 = *(L_8);
 		NullCheck(L_9);
 		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
 		int32_t L_11 = ___1_count;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
 		int32_t L_12 = ___2_capacity;
 		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_10, L_11))) < ((int32_t)L_12)))
 		{
@@ -12663,23 +12663,23 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
 		return;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_13 = ___0_array;
 		int32_t L_14 = ___1_count;
 		int32_t L_15 = ___2_capacity;
 		int32_t L_16 = ___3_capacityIncrement;
 		ArrayHelpers_DuplicateWithCapacity_TisIl2CppSharedGenericObject_m69F107787FF3DA0273CF6D68EBEB1195B3779F98(L_13, L_14, L_15, L_16, il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 30935
+// Method Definition Index: 30940
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppFullySharedGenericAny_m6E67B3033A66A334BFE5A7E0B9D2C07CE296646E_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_count, int32_t ___2_capacity, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -12689,7 +12689,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppFul
 	}
 	CHECKED_LOCAL(Math_tEB65DE7CA8B083C412C969C92981C030865486CE_StaticInit);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:51>
 		int32_t L_0 = ___2_capacity;
 		if (L_0)
 		{
@@ -12697,13 +12697,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EnsureCapacity_TisIl2CppFul
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:52>
 		return;
 	}
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:54>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_1 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = *(L_1);
 		if (L_2)
@@ -12712,7 +12712,7 @@ IL_0004:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:56>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_3 = ___0_array;
 		int32_t L_4 = ___2_capacity;
 		int32_t L_5 = ___3_capacityIncrement;
@@ -12722,19 +12722,19 @@ IL_0004:
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_7 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_6);
 		*(((RuntimeObject**)L_3)) = ((RuntimeObject*)L_7);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_3), (void*)((RuntimeObject*)L_7));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:57>
 		return;
 	}
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:60>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_8 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = *(L_8);
 		NullCheck(L_9);
 		int32_t L_10 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_9)->max_length),NULL));
 		int32_t L_11 = ___1_count;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:61>
 		int32_t L_12 = ___2_capacity;
 		if ((((int32_t)((int32_t)il2cpp_codegen_subtract(L_10, L_11))) < ((int32_t)L_12)))
 		{
@@ -12742,36 +12742,36 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:62>
 		return;
 	}
 
 IL_0021:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:64>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_13 = ___0_array;
 		int32_t L_14 = ___1_count;
 		int32_t L_15 = ___2_capacity;
 		int32_t L_16 = ___3_capacityIncrement;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, int32_t, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_13, L_14, L_15, L_16, il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:65>
 		return;
 	}
 }
-// Method Definition Index: 30969
+// Method Definition Index: 30974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m04029F660761C87676CCC9E2C9951CE4B0211895 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** ___0_array, int32_t ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_0 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = *(L_0);
 		int32_t L_2 = ___1_value;
 		int32_t L_3;
 		L_3 = ArrayHelpers_IndexOf_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m79D41E8D0F2589E3B36C2E419D7FC212101CF227(L_1, L_2, 0, (-1), il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) == ((int32_t)(-1))))
 		{
@@ -12779,34 +12779,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisInt32_t680FF22E76F
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_5 = ___0_array;
 		int32_t L_6 = V_0;
 		ArrayHelpers_EraseAt_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6B80DBFF93497B94276E989C8357A7A72C454144(L_5, L_6, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
 		return (bool)1;
 	}
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30969
+// Method Definition Index: 30974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisIl2CppSharedGenericObject_m7FC6A8988052982B5D5E6F934E8D50DF23804BEC_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, Il2CppSharedGenericObject* ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		Il2CppSharedGenericObject* L_2 = ___1_value;
 		int32_t L_3;
 		L_3 = ArrayHelpers_IndexOf_TisIl2CppSharedGenericObject_m67C7A99066ADFF19421D699C943CF3F111BC9EC6(L_1, L_2, 0, (-1), il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) == ((int32_t)(-1))))
 		{
@@ -12814,21 +12814,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisIl2CppSharedGeneri
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_5 = ___0_array;
 		int32_t L_6 = V_0;
 		ArrayHelpers_EraseAt_TisIl2CppSharedGenericObject_mD6B6BF41A3C3951CA268D8D62243EB8461854E39(L_5, L_6, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
 		return (bool)1;
 	}
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30969
+// Method Definition Index: 30974
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisIl2CppFullySharedGenericAny_m38A0CF397A3D61CE43AA04317DFC9380FDAFFB90_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, Il2CppFullySharedGenericAny ___1_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -12836,14 +12836,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisIl2CppFullySharedG
 	const Il2CppFullySharedGenericAny L_2 = alloca(SizeOf_TValue_t08BF9978BD85DA97D8C39D83FB777D1706C5865F);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:630>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		il2cpp_codegen_memcpy(L_2, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 0)) ? ___1_value : &___1_value), SizeOf_TValue_t08BF9978BD85DA97D8C39D83FB777D1706C5865F);
 		int32_t L_3;
 		L_3 = InvokerFuncInvoker4< int32_t, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*, Il2CppFullySharedGenericAny, int32_t, int32_t >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)), il2cpp_rgctx_method(method->rgctx_data, 1), NULL, L_1, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 0)) ? L_2: *(void**)L_2), 0, (-1));
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:631>
 		int32_t L_4 = V_0;
 		if ((((int32_t)L_4) == ((int32_t)(-1))))
 		{
@@ -12851,33 +12851,33 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_Erase_TisIl2CppFullySharedG
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:633>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		int32_t L_6 = V_0;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_5, L_6, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:634>
 		return (bool)1;
 	}
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:636>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_m757B63C01B56E8B6E9B92C2BAC27AE32AF0F9CE8 (InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_0 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -12892,17 +12892,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInputBinding_t0D
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -12911,7 +12911,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_8 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -12925,27 +12925,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisInputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_m4D6F90649C08AC8D3A30DB0CD6ADBDE8ED6657EA(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInputControlScheme_tB60FB32F414727140B32E1A0447679DC7ABC8434_m1E89C17875F8B90951E360F40E8CE8CC1DB71A0E (InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86** L_0 = ___0_array;
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -12960,17 +12960,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInputControlSche
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -12979,7 +12979,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86** L_8 = ___0_array;
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -12993,27 +12993,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		InputControlSchemeU5BU5D_tAE603126FBD4D6B8F67EA6F8CFA531A646C63D86** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisInputControlScheme_tB60FB32F414727140B32E1A0447679DC7ABC8434_mD27F8F6FEF58C1F11077CE7F2EBFA4AB65888E19(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6B80DBFF93497B94276E989C8357A7A72C454144 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_0 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -13028,17 +13028,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisInt32_t680FF22E7
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -13047,7 +13047,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_8 = ___0_array;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -13061,27 +13061,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m6BAA7BD6F22421B894347B1476C37052FAC6C916(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_mB1BC8BA75E0736148AAEC3C83444128EE5BA0049 (Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_0 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -13096,17 +13096,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisVector2_t1FD6F48
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -13115,7 +13115,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_8 = ___0_array;
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -13129,27 +13129,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		Vector2U5BU5D_tFEBBC94BCC6C9C88277BA04047D2B3FDB6ED7FDA** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisVector2_t1FD6F485C871E832B347AB2DC8CBA08B739D8DF7_m751F4C823AF1914F352A814D57BDEB5713089049(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisIl2CppSharedGenericObject_mD6B6BF41A3C3951CA268D8D62243EB8461854E39_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -13164,17 +13164,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisIl2CppSharedGene
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -13183,7 +13183,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_8 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -13197,27 +13197,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisIl2CppFullySharedGenericAny_m825F0F2B3908C7DAA2F2B1BEB69DE9D2708BC23E_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -13232,17 +13232,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisIl2CppFullyShare
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -13251,7 +13251,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_8 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -13265,27 +13265,27 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30966
+// Method Definition Index: 30971
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisRemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736_mD276A194CA9B87D641421A21E8984433DD00FA2F (RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** ___0_array, int32_t ___1_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:577>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_0 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_1 = *(L_0);
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:578>
 		int32_t L_3 = ___1_index;
 		if (L_3)
 		{
@@ -13300,17 +13300,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAt_TisRemoteSender_tDE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:580>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_5 = ___0_array;
 		*(((RuntimeObject**)L_5)) = NULL;
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_5), (void*)NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:581>
 		return;
 	}
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:584>
 		int32_t L_6 = ___1_index;
 		int32_t L_7 = V_0;
 		if ((((int32_t)L_6) >= ((int32_t)((int32_t)il2cpp_codegen_subtract(L_7, 1)))))
@@ -13319,7 +13319,7 @@ IL_0010:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:585>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_8 = ___0_array;
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA* L_9 = *(L_8);
 		int32_t L_10 = ___1_index;
@@ -13333,21 +13333,21 @@ IL_0010:
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:587>
 		RemoteSenderU5BU5D_t1922213A574223D2FDD72B1D937A6B26AA31CEBA** L_16 = ___0_array;
 		int32_t L_17 = V_0;
 		Array_Resize_TisRemoteSender_tDE9BD8E2CF827F718C3C22D9A38F8E84AC188736_mE0E868F76237C98B78575D7EADDB6E59ED96B5D1(L_16, ((int32_t)il2cpp_codegen_subtract(L_17, 1)), il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:588>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_mD6F4A04E521C7D8B774B3EADE6146846328FCD3E (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13357,7 +13357,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisKeyV
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_5 = ___0_array;
@@ -13372,7 +13372,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisKeyV
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13381,7 +13381,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13393,22 +13393,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m5463CBB9BBECD8C9A4D63A30861B0E05D2DDC243 (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13418,7 +13418,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisGCHa
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_5 = ___0_array;
@@ -13433,7 +13433,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisGCHa
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13442,7 +13442,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13454,21 +13454,21 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mBAD5D04390EFA9B4E520B0C3A7DB0B520E936554 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13478,7 +13478,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInt3
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_5 = ___0_array;
@@ -13493,7 +13493,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInt3
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13502,7 +13502,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13514,22 +13514,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mEA4A847243CD9543CC9316F0D97211DD5078E130 (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13539,7 +13539,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInte
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_5 = ___0_array;
@@ -13554,7 +13554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisInte
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13563,7 +13563,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13575,22 +13575,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_mAFA48F9E753CD828965D3913867FB6952507DB7C (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13600,7 +13600,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisPoin
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_5 = ___0_array;
@@ -13615,7 +13615,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisPoin
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13624,7 +13624,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13636,22 +13636,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_m03B949F5EFD85C53D7AE85034D182CB0DD4F80C4 (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	Substring_t2E16755269E6716C22074D6BC0A9099915E67849 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13661,7 +13661,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisSubs
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_5 = ___0_array;
@@ -13676,7 +13676,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisSubs
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13685,7 +13685,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13697,21 +13697,21 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_mFAC69C2557889F52A4B266E34EFAF9A698375F10 (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	uint64_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13721,7 +13721,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisUInt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_5 = ___0_array;
@@ -13736,7 +13736,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisUInt
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13745,7 +13745,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13757,21 +13757,21 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2CppSharedGenericObject_m1917446578A0931EA2EE85F68C2FD96360D56AED_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	Il2CppSharedGenericObject* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13781,7 +13781,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = ___0_array;
@@ -13796,7 +13796,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2C
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13805,7 +13805,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13817,16 +13817,16 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2CppFullySharedGenericAny_m8DD3D84F1C2708D1A4E4DE97376266B0131F9302_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -13836,7 +13836,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2C
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_tE959E0B453B8A0B35569B48F1E8916F5141760E6);
 	memset(V_0, 0, SizeOf_TValue_tE959E0B453B8A0B35569B48F1E8916F5141760E6);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13846,7 +13846,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_array;
@@ -13862,7 +13862,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisIl2C
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13871,7 +13871,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13884,22 +13884,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_m6B1DED05BA9BA1456E89820ACD5F285A95E82D31 (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13909,7 +13909,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisStat
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_5 = ___0_array;
@@ -13924,7 +13924,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisStat
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13933,7 +13933,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -13945,22 +13945,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_mB87A90A14236640146E8915543FD12422F58BF6F (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -13970,7 +13970,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOngo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_5 = ___0_array;
@@ -13985,7 +13985,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOngo
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -13994,7 +13994,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -14006,22 +14006,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30970
+// Method Definition Index: 30975
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_mB2BECD72B598CA801681C36FEF632ED868C064A3 (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:658>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14031,7 +14031,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOnSc
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:659>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_5 = ___0_array;
@@ -14046,7 +14046,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtByMovingTail_TisOnSc
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:662>
 		int32_t* L_10 = ___1_count;
 		int32_t L_11 = *(L_10);
 		if ((((int32_t)L_11) < ((int32_t)1)))
@@ -14055,7 +14055,7 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:663>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_12 = ___0_array;
 		int32_t* L_13 = ___1_count;
 		int32_t L_14 = *(L_13);
@@ -14067,22 +14067,22 @@ IL_0018:
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:664>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		*(L_16) = ((int32_t)il2cpp_codegen_subtract(L_18, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:665>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_m663E72DA710B5DAD73C9F0C19470E610896C5165 (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14092,7 +14092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisKeyV
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_5 = ___0_array;
@@ -14105,7 +14105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisKeyV
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14113,22 +14113,22 @@ IL_0018:
 		KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_mB30261CFC69A4FD78CF28916FFF8C39129B21162 (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14138,7 +14138,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisGCHa
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_5 = ___0_array;
@@ -14151,7 +14151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisGCHa
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14159,22 +14159,22 @@ IL_0018:
 		GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E_mBD5031AC5F7BE78F26E88318E1D78B5E71BA7A72 (InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14184,7 +14184,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInpu
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_5 = ___0_array;
@@ -14197,7 +14197,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInpu
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		InputUserU5BU5D_t4B71AE3CDE5BB252EADB6494FEE05EE141C2B1FD* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14205,21 +14205,21 @@ IL_0018:
 		InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (InputUser_tD938B6FAC4D79FB2BA7040DE247549A4F832000E)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mA8597E96EE9018FD929DE29D5D7EC63FC364E1C3 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14229,7 +14229,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInt3
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_5 = ___0_array;
@@ -14242,7 +14242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInt3
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14250,22 +14250,22 @@ IL_0018:
 		int32_t L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (int32_t)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mE7B0D6EAEA23D10D9A964A84F746D2D59248B10E (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14275,7 +14275,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInte
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_5 = ___0_array;
@@ -14288,7 +14288,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisInte
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14296,22 +14296,22 @@ IL_0018:
 		InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_m1021949F2478A5971EC9250F8D72AAE53D87BE6D (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14321,7 +14321,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisPoin
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_5 = ___0_array;
@@ -14334,7 +14334,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisPoin
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14342,21 +14342,21 @@ IL_0018:
 		PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mAAF8111CF1E001FA0E00858EE1A84D4D748E6BA6 (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	float V_0 = 0.0f;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14366,7 +14366,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSing
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_5 = ___0_array;
@@ -14379,7 +14379,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSing
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14387,22 +14387,22 @@ IL_0018:
 		float L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (float)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_m88DA0EC2E68825B3E9C07A1F28F45EF9816A121B (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	Substring_t2E16755269E6716C22074D6BC0A9099915E67849 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14412,7 +14412,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSubs
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_5 = ___0_array;
@@ -14425,7 +14425,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisSubs
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14433,22 +14433,22 @@ IL_0018:
 		Substring_t2E16755269E6716C22074D6BC0A9099915E67849 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (Substring_t2E16755269E6716C22074D6BC0A9099915E67849)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30968
+// Method Definition Index: 30973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m08E195F444F3FD889662E62194E060EB295E0037 (NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	uint8_t* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:616>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:616>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14458,17 +14458,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:618>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:618>
 		int32_t L_3;
 		L_3 = UnsafeUtility_SizeOf_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m6C198B51ACD7B8EC62D5E0E75433C12BE9D65A58_inline(NULL);
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:619>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:619>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B L_4 = ___0_array;
 		void* L_5;
 		L_5 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m136921F8DC97C45707B27ABA238A7FBE80AFEBD0_inline(L_4, NULL);
 		V_1 = (uint8_t*)L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:621>
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:622>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:621>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:622>
 		uint8_t* L_6 = V_1;
 		int32_t L_7 = V_0;
 		int32_t L_8 = ___2_index;
@@ -14485,21 +14485,21 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt
 
 IL_002e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:625>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:625>
 		int32_t* L_17 = ___1_count;
 		int32_t* L_18 = ___1_count;
 		int32_t L_19 = *(L_18);
 		*(L_17) = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:626>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:626>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m34C184858C47E358E0F6AE7201F84B98A51C11CD (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	uint64_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14509,7 +14509,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_5 = ___0_array;
@@ -14522,7 +14522,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUInt
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14530,21 +14530,21 @@ IL_0018:
 		uint64_t L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (uint64_t)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2CppSharedGenericObject_m6C398B73ACE7A86A28D0F5B33836C9A44DE3B655_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	Il2CppSharedGenericObject* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14554,7 +14554,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = ___0_array;
@@ -14567,7 +14567,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14575,23 +14575,23 @@ IL_0018:
 		Il2CppSharedGenericObject* L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (Il2CppSharedGenericObject*)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30968
+// Method Definition Index: 30973
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2CppFullySharedGenericStruct_m5A97B43CBBF791242EAC04B5E8CC3D9701690DD7_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	uint8_t* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:616>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:616>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14601,17 +14601,17 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:618>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:618>
 		int32_t L_3;
 		L_3 = ((  int32_t (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:619>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:619>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_4 = ___0_array;
 		void* L_5;
 		L_5 = ((  void* (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_4, NULL);
 		V_1 = (uint8_t*)L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:621>
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:622>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:621>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:622>
 		uint8_t* L_6 = V_1;
 		int32_t L_7 = V_0;
 		int32_t L_8 = ___2_index;
@@ -14628,16 +14628,16 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 
 IL_002e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:625>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:625>
 		int32_t* L_17 = ___1_count;
 		int32_t* L_18 = ___1_count;
 		int32_t L_19 = *(L_18);
 		*(L_17) = ((int32_t)il2cpp_codegen_subtract(L_19, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:626>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:626>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2CppFullySharedGenericAny_m9459CCF36C0A36FDBD1E4C86B7C9E1F891EB6DA1_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -14646,7 +14646,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_t82DA9A372DD280D4054C5316102A420AFCA2C382);
 	memset(V_0, 0, SizeOf_TValue_t82DA9A372DD280D4054C5316102A420AFCA2C382);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14656,7 +14656,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_array;
@@ -14669,7 +14669,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisIl2C
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14678,22 +14678,22 @@ IL_0018:
 		NullCheck(L_10);
 		il2cpp_codegen_memcpy((L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1)))), L_13, SizeOf_TValue_t82DA9A372DD280D4054C5316102A420AFCA2C382);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 0), (void**)(L_10)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1)))), (void*)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisAvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6_m75097A67D1603D24DA0E4246F6FAEFEC646DC24B (AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14703,7 +14703,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisAvai
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_5 = ___0_array;
@@ -14716,7 +14716,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisAvai
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		AvailableDeviceU5BU5D_t47A5F4F158146E9E9066D29DB4494D96AF8F1DB5* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14724,22 +14724,22 @@ IL_0018:
 		AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (AvailableDevice_tEA24B4A4D9BF644F85FECF7EEACF2D02369940B6)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_mCB10CAC1603170FCC49582FD5B83B195744080D0 (StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14749,7 +14749,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_5 = ___0_array;
@@ -14762,7 +14762,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14770,22 +14770,22 @@ IL_0018:
 		StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (StateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_mCE711A215C5CAADDD112BFD67E5B4BD75800F36C (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14795,7 +14795,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_5 = ___0_array;
@@ -14808,7 +14808,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14816,22 +14816,22 @@ IL_0018:
 		StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStateChangeMonitorsForDevice_t01B119DF01CB6E7CA6D6161BA4B7EBB967E9D570_m91812163737C1513C2D623A03B0541B43F58A7AE (StateChangeMonitorsForDeviceU5BU5D_t30319D55FA1493F7BBCDB6585FE3BABCCC5AC163* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	StateChangeMonitorsForDevice_t01B119DF01CB6E7CA6D6161BA4B7EBB967E9D570 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14841,7 +14841,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		StateChangeMonitorsForDeviceU5BU5D_t30319D55FA1493F7BBCDB6585FE3BABCCC5AC163* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		StateChangeMonitorsForDeviceU5BU5D_t30319D55FA1493F7BBCDB6585FE3BABCCC5AC163* L_5 = ___0_array;
@@ -14854,7 +14854,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisStat
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		StateChangeMonitorsForDeviceU5BU5D_t30319D55FA1493F7BBCDB6585FE3BABCCC5AC163* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14862,22 +14862,22 @@ IL_0018:
 		StateChangeMonitorsForDevice_t01B119DF01CB6E7CA6D6161BA4B7EBB967E9D570 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (StateChangeMonitorsForDevice_t01B119DF01CB6E7CA6D6161BA4B7EBB967E9D570)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_m822BF639172E6DAB1AD04F47652F9FF5FBCF9950 (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14887,7 +14887,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOngo
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_5 = ___0_array;
@@ -14900,7 +14900,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOngo
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14908,22 +14908,22 @@ IL_0018:
 		OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C_mC7765F6F20A8041B16FB64254EA46C81262332CD (UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14933,7 +14933,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUser
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_5 = ___0_array;
@@ -14946,7 +14946,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisUser
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		UserDataU5BU5D_t5CB4987877C71E61FA131704B58CA6D8E5272C7E* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -14954,22 +14954,22 @@ IL_0018:
 		UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (UserData_t0F7AA24AC638FDFB7CF552415A75CAE057C2D42C)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisBitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C_m39E1D2E5B22C033EC7F1AFBA9F60B70C33901B2B (BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -14979,7 +14979,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisBitR
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_5 = ___0_array;
@@ -14992,7 +14992,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisBitR
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -15000,22 +15000,22 @@ IL_0018:
 		BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (BitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30967
+// Method Definition Index: 30972
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_mE6AE62A71DE44874CD0886D6D9DC911D7B6FDB44 (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ___0_array, int32_t* ___1_count, int32_t ___2_index, const RuntimeMethod* method) 
 {
 	OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC V_0;
 	memset((&V_0), 0, sizeof(V_0));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:598>
 		int32_t L_0 = ___2_index;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -15025,7 +15025,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOnSc
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:600>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_3 = ___0_array;
 		int32_t L_4 = ___2_index;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_5 = ___0_array;
@@ -15038,7 +15038,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseAtWithCapacity_TisOnSc
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:603>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_10 = ___0_array;
 		int32_t* L_11 = ___1_count;
 		int32_t L_12 = *(L_11);
@@ -15046,22 +15046,22 @@ IL_0018:
 		OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC L_13 = V_0;
 		NullCheck(L_10);
 		(L_10)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(L_12, 1))), (OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC)L_13);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:604>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		*(L_14) = ((int32_t)il2cpp_codegen_subtract(L_16, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:605>
 		return;
 	}
 }
-// Method Definition Index: 30976
+// Method Definition Index: 30981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisIl2CppSharedGenericObject_m46DB87CBBC071B75AD4864C9A2D4AE7C9BDD5250_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t* ___1_length, int32_t ___2_index, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	Il2CppSharedGenericObject* V_1 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:798>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:798>
 		int32_t L_0 = ___3_count;
 		int32_t* L_1 = ___1_length;
 		int32_t L_2 = *(L_1);
@@ -15071,7 +15071,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisI
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:799>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:799>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_3 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = *(L_3);
 		int32_t L_5 = ___2_index;
@@ -15088,14 +15088,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisI
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		V_0 = 0;
 		goto IL_0036;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:803>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:803>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_14 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_15 = *(L_14);
 		int32_t* L_16 = ___1_length;
@@ -15105,14 +15105,14 @@ IL_001c:
 		Il2CppSharedGenericObject* L_19 = V_1;
 		NullCheck(L_15);
 		(L_15)->SetAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_17, L_18)), 1))), (Il2CppSharedGenericObject*)L_19);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		int32_t L_20 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		int32_t L_21 = V_0;
 		int32_t L_22 = ___3_count;
 		if ((((int32_t)L_21) < ((int32_t)L_22)))
@@ -15121,17 +15121,17 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:805>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:805>
 		int32_t* L_23 = ___1_length;
 		int32_t* L_24 = ___1_length;
 		int32_t L_25 = *(L_24);
 		int32_t L_26 = ___3_count;
 		*(L_23) = ((int32_t)il2cpp_codegen_subtract(L_25, L_26));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:806>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:806>
 		return;
 	}
 }
-// Method Definition Index: 30976
+// Method Definition Index: 30981
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisIl2CppFullySharedGenericAny_mCB8AF95CD3863A90BB23649525C8436F4D347AB6_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t* ___1_length, int32_t ___2_index, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -15141,7 +15141,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisI
 	Il2CppFullySharedGenericAny V_1 = alloca(SizeOf_TValue_t2C9FCA3B0B5C4A2AF1EA356C754966CC1770F0F2);
 	memset(V_1, 0, SizeOf_TValue_t2C9FCA3B0B5C4A2AF1EA356C754966CC1770F0F2);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:798>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:798>
 		int32_t L_0 = ___3_count;
 		int32_t* L_1 = ___1_length;
 		int32_t L_2 = *(L_1);
@@ -15151,7 +15151,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisI
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:799>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:799>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_3 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = *(L_3);
 		int32_t L_5 = ___2_index;
@@ -15168,14 +15168,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_EraseSliceWithCapacity_TisI
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		V_0 = 0;
 		goto IL_0036;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:803>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:803>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_14 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_15 = *(L_14);
 		int32_t* L_16 = ___1_length;
@@ -15186,14 +15186,14 @@ IL_001c:
 		NullCheck(L_15);
 		il2cpp_codegen_memcpy((L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_17, L_18)), 1)))), L_19, SizeOf_TValue_t2C9FCA3B0B5C4A2AF1EA356C754966CC1770F0F2);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 0), (void**)(L_15)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_subtract(((int32_t)il2cpp_codegen_subtract(L_17, L_18)), 1)))), (void*)L_19);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		int32_t L_20 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:802>
 		int32_t L_21 = V_0;
 		int32_t L_22 = ___3_count;
 		if ((((int32_t)L_21) < ((int32_t)L_22)))
@@ -15202,23 +15202,23 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:805>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:805>
 		int32_t* L_23 = ___1_length;
 		int32_t* L_24 = ___1_length;
 		int32_t L_25 = *(L_24);
 		int32_t L_26 = ___3_count;
 		*(L_23) = ((int32_t)il2cpp_codegen_subtract(L_25, L_26));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:806>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:806>
 		return;
 	}
 }
-// Method Definition Index: 30959
+// Method Definition Index: 30964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppSharedGenericObject_m9BBCB7B31121ABA41D275AFA9DB7DB409D04AD08_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:431>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:431>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		if (L_1)
@@ -15227,41 +15227,41 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppSharedGe
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:433>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:433>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_2 = ___0_array;
 		int32_t L_3 = ___1_count;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:434>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:434>
 		return 0;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:437>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:437>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_5 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_6 = *(L_5);
 		NullCheck(L_6);
 		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
 		V_0 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:438>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:438>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_8 = ___0_array;
 		int32_t L_9 = V_0;
 		int32_t L_10 = ___1_count;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_8, ((int32_t)il2cpp_codegen_add(L_9, L_10)), il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:439>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:439>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 }
-// Method Definition Index: 30959
+// Method Definition Index: 30964
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySharedGenericAny_m66D71A6A77985EC6147CE145D53655DDE0D6B96E_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:431>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:431>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -15270,35 +15270,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySha
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:433>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:433>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_2 = ___0_array;
 		int32_t L_3 = ___1_count;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		*(((RuntimeObject**)L_2)) = ((RuntimeObject*)L_4);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_2), (void*)((RuntimeObject*)L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:434>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:434>
 		return 0;
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:437>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:437>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_5 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = *(L_5);
 		NullCheck(L_6);
 		int32_t L_7 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_6)->max_length),NULL));
 		V_0 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:438>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:438>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_8 = ___0_array;
 		int32_t L_9 = V_0;
 		int32_t L_10 = ___1_count;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_8, ((int32_t)il2cpp_codegen_add(L_9, L_10)), il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:439>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:439>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 }
-// Method Definition Index: 30960
+// Method Definition Index: 30965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_mB0A74CEFF583827A6AF5BB63C32EFB6A07F1D8FB (NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* ___0_array, int32_t ___1_count, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -15306,12 +15306,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisUInt64_t8F1253
 	NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:445>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:445>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:446>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:446>
 		int32_t L_2 = V_0;
 		if (L_2)
 		{
@@ -15319,7 +15319,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisUInt64_t8F1253
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:448>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:448>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_3 = ___0_array;
 		int32_t L_4 = ___1_count;
 		int32_t L_5 = ___2_allocator;
@@ -15327,18 +15327,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisUInt64_t8F1253
 		memset((&L_6), 0, sizeof(L_6));
 		NativeArray_1__ctor_mA8531DC1B7696C5771660F84BEFAAD1B126030D1((&L_6), L_4, L_5, 1, NULL);
 		*(NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B*)L_3 = L_6;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:449>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:449>
 		return 0;
 	}
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:452>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:452>
 		int32_t L_7 = V_0;
 		int32_t L_8 = ___1_count;
 		int32_t L_9 = ___2_allocator;
 		NativeArray_1__ctor_mA8531DC1B7696C5771660F84BEFAAD1B126030D1((&V_1), ((int32_t)il2cpp_codegen_add(L_7, L_8)), L_9, 1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:454>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:454>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B L_10 = V_1;
 		void* L_11;
 		L_11 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m136921F8DC97C45707B27ABA238A7FBE80AFEBD0_inline(L_10, NULL);
@@ -15352,19 +15352,19 @@ IL_001a:
 		L_17 = UnsafeUtility_SizeOf_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m6C198B51ACD7B8EC62D5E0E75433C12BE9D65A58_inline(NULL);
 		int64_t L_18 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_17,NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_11, L_14, ((int64_t)il2cpp_codegen_multiply(L_16, L_18)), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:455>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:455>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_19 = ___0_array;
 		NativeArray_1_Dispose_m5CBF60E97954A416106547EF28316741B674D253(L_19, il2cpp_rgctx_method(method->rgctx_data, 5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:456>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:456>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_20 = ___0_array;
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B L_21 = V_1;
 		*(NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B*)L_20 = L_21;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:458>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:458>
 		int32_t L_22 = V_0;
 		return L_22;
 	}
 }
-// Method Definition Index: 30960
+// Method Definition Index: 30965
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySharedGenericStruct_m3207ED244F78F91CC60669ABCD40E0A771259A83_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* ___0_array, int32_t ___1_count, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -15372,12 +15372,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySha
 	NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 V_1;
 	memset((&V_1), 0, sizeof(V_1));
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:445>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:445>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = ((  int32_t (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:446>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:446>
 		int32_t L_2 = V_0;
 		if (L_2)
 		{
@@ -15385,7 +15385,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySha
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:448>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:448>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_3 = ___0_array;
 		int32_t L_4 = ___1_count;
 		int32_t L_5 = ___2_allocator;
@@ -15393,18 +15393,18 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowBy_TisIl2CppFullySha
 		memset((&L_6), 0, sizeof(L_6));
 		NativeArray_1__ctor_m788DE0F85C4051DDF092DDF96484DE655ACFB6F1((&L_6), L_4, L_5, 1, il2cpp_rgctx_method(method->rgctx_data, 1));
 		*(NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*)L_3 = L_6;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:449>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:449>
 		return 0;
 	}
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:452>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:452>
 		int32_t L_7 = V_0;
 		int32_t L_8 = ___1_count;
 		int32_t L_9 = ___2_allocator;
 		((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, int32_t, int32_t, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))((&V_1), ((int32_t)il2cpp_codegen_add(L_7, L_8)), L_9, 1, il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:454>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:454>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_10 = V_1;
 		void* L_11;
 		L_11 = ((  void* (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_10, NULL);
@@ -15418,25 +15418,25 @@ IL_001a:
 		L_17 = ((  int32_t (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 4)))(il2cpp_rgctx_method(method->rgctx_data, 4));
 		int64_t L_18 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(L_17,NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(L_11, L_14, ((int64_t)il2cpp_codegen_multiply(L_16, L_18)), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:455>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:455>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_19 = ___0_array;
 		((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 5)))(L_19, il2cpp_rgctx_method(method->rgctx_data, 5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:456>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:456>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_20 = ___0_array;
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_21 = V_1;
 		*(NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*)L_20 = L_21;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:458>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:458>
 		int32_t L_22 = V_0;
 		return L_22;
 	}
 }
-// Method Definition Index: 30961
+// Method Definition Index: 30966
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowWithCapacity_TisIl2CppFullySharedGenericAny_m869F7F86C46BC29ABC74C20B11F88CF5E2D8C1C2_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t* ___1_count, int32_t ___2_growBy, int32_t ___3_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t G_B3_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:463>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:463>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -15460,7 +15460,7 @@ IL_0007:
 
 IL_000b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:464>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:464>
 		int32_t* L_5 = ___1_count;
 		int32_t L_6 = *(L_5);
 		int32_t L_7 = ___2_growBy;
@@ -15470,7 +15470,7 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:466>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:466>
 		int32_t L_8 = ___3_capacityIncrement;
 		int32_t L_9 = ___2_growBy;
 		if ((((int32_t)L_8) >= ((int32_t)L_9)))
@@ -15479,14 +15479,14 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:467>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:467>
 		int32_t L_10 = ___2_growBy;
 		___3_capacityIncrement = L_10;
 	}
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:468>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:468>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_11 = ___0_array;
 		int32_t L_12 = ___3_capacityIncrement;
 		int32_t L_13;
@@ -15495,29 +15495,29 @@ IL_0018:
 
 IL_0020:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:471>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:471>
 		int32_t* L_14 = ___1_count;
 		int32_t L_15 = *(L_14);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:472>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:472>
 		int32_t* L_16 = ___1_count;
 		int32_t* L_17 = ___1_count;
 		int32_t L_18 = *(L_17);
 		int32_t L_19 = ___2_growBy;
 		*(L_16) = ((int32_t)il2cpp_codegen_add(L_18, L_19));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:473>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:473>
 		return L_15;
 	}
 }
-// Method Definition Index: 30962
+// Method Definition Index: 30967
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowWithCapacity_TisIl2CppFullySharedGenericStruct_m1A0EBAC641E36FA8CB41214602DD2DD1F7A98C1C_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* ___0_array, int32_t* ___1_count, int32_t ___2_growBy, int32_t ___3_capacityIncrement, int32_t ___4_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:480>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:480>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = ((  int32_t (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_0, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:481>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:481>
 		int32_t* L_2 = ___1_count;
 		int32_t L_3 = *(L_2);
 		int32_t L_4 = ___2_growBy;
@@ -15527,7 +15527,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowWithCapacity_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:483>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:483>
 		int32_t L_5 = ___3_capacityIncrement;
 		int32_t L_6 = ___2_growBy;
 		if ((((int32_t)L_5) >= ((int32_t)L_6)))
@@ -15536,14 +15536,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_GrowWithCapacity_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:484>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:484>
 		int32_t L_7 = ___2_growBy;
 		___3_capacityIncrement = L_7;
 	}
 
 IL_0013:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:485>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:485>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_8 = ___0_array;
 		int32_t L_9 = ___3_capacityIncrement;
 		int32_t L_10 = ___4_allocator;
@@ -15553,27 +15553,27 @@ IL_0013:
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:488>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:488>
 		int32_t* L_12 = ___1_count;
 		int32_t L_13 = *(L_12);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:489>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:489>
 		int32_t* L_14 = ___1_count;
 		int32_t* L_15 = ___1_count;
 		int32_t L_16 = *(L_15);
 		int32_t L_17 = ___2_growBy;
 		*(L_14) = ((int32_t)il2cpp_codegen_add(L_16, L_17));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:490>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:490>
 		return L_13;
 	}
 }
-// Method Definition Index: 30941
+// Method Definition Index: 30946
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_HaveDuplicateReferences_TisIl2CppSharedGenericObject_m06388DC72E845AD44F5E2C9185125398AD872B36_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_first, int32_t ___1_index, int32_t ___2_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	Il2CppSharedGenericObject* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
 		int32_t L_0 = ___1_index;
 		V_0 = L_0;
 		goto IL_0036;
@@ -15581,14 +15581,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_HaveDuplicateReferences_Tis
 
 IL_0004:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:121>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:121>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = ___0_first;
 		int32_t L_2 = V_0;
 		NullCheck(L_1);
 		int32_t L_3 = L_2;
 		Il2CppSharedGenericObject* L_4 = (L_1)->GetAt(static_cast<il2cpp_array_size_t>(L_3));
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
 		int32_t L_5 = V_0;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_5, 1));
 		goto IL_002c;
@@ -15596,7 +15596,7 @@ IL_0004:
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:124>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:124>
 		Il2CppSharedGenericObject* L_6 = V_1;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = ___0_first;
 		int32_t L_8 = V_2;
@@ -15609,20 +15609,20 @@ IL_0012:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:125>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:125>
 		return (bool)1;
 	}
 
 IL_0028:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
 		int32_t L_11 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_11, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:122>
 		int32_t L_12 = V_2;
 		int32_t L_13 = ___1_index;
 		int32_t L_14 = ___2_count;
@@ -15632,14 +15632,14 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
 		int32_t L_15 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0036:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:119>
 		int32_t L_16 = V_0;
 		int32_t L_17 = ___1_index;
 		int32_t L_18 = ___2_count;
@@ -15649,11 +15649,11 @@ IL_0036:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:128>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:128>
 		return (bool)0;
 	}
 }
-// Method Definition Index: 30942
+// Method Definition Index: 30947
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_HaveEqualElements_TisIl2CppFullySharedGenericAny_mC2F3CF468BBB8EB771FA2F07B8A68AA8BFB0C578_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_first, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___1_second, int32_t ___2_count, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -15670,7 +15670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_HaveEqualElements_TisIl2Cpp
 	EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* V_2 = NULL;
 	int32_t V_3 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:133>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:133>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_first;
 		if (!L_0)
 		{
@@ -15687,7 +15687,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR bool ArrayHelpers_HaveEqualElements_TisIl2Cpp
 
 IL_0006:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:134>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___1_second;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_first;
 		return (bool)((((RuntimeObject*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)L_2) == ((RuntimeObject*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)L_3))? 1 : 0);
@@ -15695,7 +15695,7 @@ IL_0006:
 
 IL_000b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:136>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:136>
 		int32_t L_4 = ___2_count;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_first;
 		NullCheck(L_5);
@@ -15704,7 +15704,7 @@ IL_000b:
 		int32_t L_7;
 		L_7 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_4, L_6, NULL);
 		V_0 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:137>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:137>
 		int32_t L_8 = ___2_count;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = ___1_second;
 		NullCheck(L_9);
@@ -15712,7 +15712,7 @@ IL_000b:
 		int32_t L_11;
 		L_11 = Math_Min_m53C488772A34D53917BCA2A491E79A0A5356ED52(L_8, L_10, NULL);
 		V_1 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:139>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:139>
 		int32_t L_12 = V_0;
 		int32_t L_13 = V_1;
 		if ((((int32_t)L_12) == ((int32_t)L_13)))
@@ -15721,24 +15721,24 @@ IL_000b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:140>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:140>
 		return (bool)0;
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:142>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:142>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_14;
 		L_14 = ((  EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_2 = L_14;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
 		V_3 = 0;
 		goto IL_004b;
 	}
 
 IL_002f:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:144>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:144>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_15 = V_2;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_16 = ___0_first;
 		int32_t L_17 = V_3;
@@ -15759,20 +15759,20 @@ IL_002f:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:145>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:145>
 		return (bool)0;
 	}
 
 IL_0047:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
 		int32_t L_25 = V_3;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_004b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:143>
 		int32_t L_26 = V_3;
 		int32_t L_27 = V_0;
 		if ((((int32_t)L_26) < ((int32_t)L_27)))
@@ -15781,17 +15781,17 @@ IL_004b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:147>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:147>
 		return (bool)1;
 	}
 }
-// Method Definition Index: 30944
+// Method Definition Index: 30949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisInputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_m00F9E786676AB334D1E4D83AD70B9D93F42132D9 (InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* ___0_array, Predicate_1_t80FB7E5C66BEF660F7A73B065A0027BEB853ED76* ___1_predicate, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:168>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:168>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -15799,25 +15799,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisInputBinding_
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:169>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:169>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:171>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		V_1 = 0;
 		goto IL_0022;
 	}
 
 IL_000d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:173>
 		Predicate_1_t80FB7E5C66BEF660F7A73B065A0027BEB853ED76* L_3 = ___1_predicate;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_4 = ___0_array;
 		int32_t L_5 = V_1;
@@ -15833,21 +15833,21 @@ IL_000d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:174>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:174>
 		int32_t L_9 = V_1;
 		return L_9;
 	}
 
 IL_001e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0022:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		int32_t L_11 = V_1;
 		int32_t L_12 = V_0;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -15856,11 +15856,11 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:176>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:176>
 		return (-1);
 	}
 }
-// Method Definition Index: 30944
+// Method Definition Index: 30949
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySharedGenericAny_m96704E2F360C2548EBEACBA3AE7A7BBE31CB98AB_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107* ___1_predicate, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -15869,7 +15869,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 	int32_t V_0 = 0;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:168>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:168>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -15877,25 +15877,25 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:169>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:169>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:171>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:171>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		V_1 = 0;
 		goto IL_0022;
 	}
 
 IL_000d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:173>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:173>
 		Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107* L_3 = ___1_predicate;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = ___0_array;
 		int32_t L_5 = V_1;
@@ -15911,21 +15911,21 @@ IL_000d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:174>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:174>
 		int32_t L_9 = V_1;
 		return L_9;
 	}
 
 IL_001e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		int32_t L_10 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_10, 1));
 	}
 
 IL_0022:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:172>
 		int32_t L_11 = V_1;
 		int32_t L_12 = V_0;
 		if ((((int32_t)L_11) < ((int32_t)L_12)))
@@ -15934,18 +15934,18 @@ IL_0022:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:176>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:176>
 		return (-1);
 	}
 }
-// Method Definition Index: 30943
+// Method Definition Index: 30948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m79D41E8D0F2589E3B36C2E419D7FC212101CF227 (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___0_array, int32_t ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -15953,13 +15953,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisInt32_t680FF2
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -15967,7 +15967,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -15977,11 +15977,11 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
 		EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* L_5;
 		L_5 = EqualityComparer_1_get_Default_mF70F6C11A35B420DFA4628EE316B087F2DCB280C_inline(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_6 = ___2_startIndex;
 		V_1 = L_6;
 		goto IL_0030;
@@ -15989,7 +15989,7 @@ IL_0010:
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
 		EqualityComparer_1_t8576A23859AAB111A218EAE239E10E5E9E2D66FC* L_7 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = ___0_array;
 		int32_t L_9 = V_1;
@@ -16006,21 +16006,21 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
 		int32_t L_14 = V_1;
 		return L_14;
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_16 = V_1;
 		int32_t L_17 = ___2_startIndex;
 		int32_t L_18 = ___3_count;
@@ -16030,18 +16030,18 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
 		return (-1);
 	}
 }
-// Method Definition Index: 30943
+// Method Definition Index: 30948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppSharedGenericObject_m67C7A99066ADFF19421D699C943CF3F111BC9EC6_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16049,13 +16049,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppSharedG
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16063,7 +16063,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16073,11 +16073,11 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
 		EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* L_5;
 		L_5 = EqualityComparer_1_get_Default_mB451453B7B5B4B570A9347E090AB0FAC75C0C628_inline(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_6 = ___2_startIndex;
 		V_1 = L_6;
 		goto IL_0030;
@@ -16085,7 +16085,7 @@ IL_0010:
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
 		EqualityComparer_1_t483FA2A5A974208961219D26E3DCCEBF150EF081* L_7 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = ___0_array;
 		int32_t L_9 = V_1;
@@ -16102,21 +16102,21 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
 		int32_t L_14 = V_1;
 		return L_14;
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_16 = V_1;
 		int32_t L_17 = ___2_startIndex;
 		int32_t L_18 = ___3_count;
@@ -16126,11 +16126,11 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
 		return (-1);
 	}
 }
-// Method Definition Index: 30943
+// Method Definition Index: 30948
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySharedGenericAny_mA69C0EC67C2CED022FC1E530F4CEDD66405578E4_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Il2CppFullySharedGenericAny ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -16140,7 +16140,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 	EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* V_0 = NULL;
 	int32_t V_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:153>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16148,13 +16148,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:154>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:156>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16162,7 +16162,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:157>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16172,11 +16172,11 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:158>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_5;
 		L_5 = ((  EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(il2cpp_rgctx_method(method->rgctx_data, 0));
 		V_0 = L_5;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_6 = ___2_startIndex;
 		V_1 = L_6;
 		goto IL_0030;
@@ -16184,7 +16184,7 @@ IL_0010:
 
 IL_001a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:160>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_7 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_8 = ___0_array;
 		int32_t L_9 = V_1;
@@ -16201,21 +16201,21 @@ IL_001a:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:161>
 		int32_t L_14 = V_1;
 		return L_14;
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:159>
 		int32_t L_16 = V_1;
 		int32_t L_17 = ___2_startIndex;
 		int32_t L_18 = ___3_count;
@@ -16225,11 +16225,11 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:163>
 		return (-1);
 	}
 }
-// Method Definition Index: 30945
+// Method Definition Index: 30950
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySharedGenericAny_m520565C91C971DF1D11D7CF7F773CD0EDCA48E21_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107* ___1_predicate, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -16242,7 +16242,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 	int32_t G_B5_0 = 0;
 	int32_t G_B5_1 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:181>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:181>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16250,13 +16250,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOf_TisIl2CppFullySh
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:182>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:182>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:184>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:184>
 		int32_t L_1 = ___2_startIndex;
 		int32_t L_2 = ___3_count;
 		if ((((int32_t)L_2) < ((int32_t)0)))
@@ -16286,7 +16286,7 @@ IL_000d:
 IL_0012:
 	{
 		V_0 = ((int32_t)il2cpp_codegen_add(G_B5_1, G_B5_0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
 		int32_t L_7 = ___2_startIndex;
 		V_1 = L_7;
 		goto IL_002d;
@@ -16294,7 +16294,7 @@ IL_0012:
 
 IL_0018:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:187>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:187>
 		Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107* L_8 = ___1_predicate;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = ___0_array;
 		int32_t L_10 = V_1;
@@ -16310,21 +16310,21 @@ IL_0018:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:188>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:188>
 		int32_t L_14 = V_1;
 		return L_14;
 	}
 
 IL_0029:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
 		int32_t L_15 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_002d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:185>
 		int32_t L_16 = V_1;
 		int32_t L_17 = V_0;
 		if ((((int32_t)L_16) < ((int32_t)L_17)))
@@ -16333,15 +16333,15 @@ IL_002d:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:191>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:191>
 		return (-1);
 	}
 }
-// Method Definition Index: 30946
+// Method Definition Index: 30951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_m033C4AEC93E2544EF091B87A6EC24AB040CA2266_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, int32_t ___2_count, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:198>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:198>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___1_value;
 		int32_t L_2 = ___2_count;
@@ -16350,12 +16350,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2C
 		return L_3;
 	}
 }
-// Method Definition Index: 30946
+// Method Definition Index: 30951
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2CppFullySharedGenericAny_TisIl2CppSharedGenericObject_m60416BEF0E8CE7F477DCE5190C46FE653FBF073F_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Il2CppSharedGenericObject* ___1_value, int32_t ___2_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:198>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:198>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		Il2CppSharedGenericObject* L_1 = ___1_value;
 		int32_t L_2 = ___2_count;
@@ -16364,12 +16364,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2C
 		return L_3;
 	}
 }
-// Method Definition Index: 30947
+// Method Definition Index: 30952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2CppSharedGenericObject_TisIl2CppSharedGenericObject_m5D2E66E609550F5150BBC78CFDCD84AC5A71A971_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Il2CppSharedGenericObject* ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:205>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:205>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16377,13 +16377,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:206>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:208>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:208>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16391,7 +16391,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:209>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:209>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16401,7 +16401,7 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_5 = ___2_startIndex;
 		V_0 = L_5;
 		goto IL_002e;
@@ -16409,7 +16409,7 @@ IL_0010:
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:211>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:211>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_6 = ___0_array;
 		int32_t L_7 = V_0;
 		NullCheck(L_6);
@@ -16422,21 +16422,21 @@ IL_0014:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:212>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:212>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_12 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_002e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_13 = V_0;
 		int32_t L_14 = ___2_startIndex;
 		int32_t L_15 = ___3_count;
@@ -16446,11 +16446,11 @@ IL_002e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:214>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:214>
 		return (-1);
 	}
 }
-// Method Definition Index: 30947
+// Method Definition Index: 30952
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2CppFullySharedGenericAny_TisIl2CppSharedGenericObject_mCABB5666122B3A1059EE927F255C7CE0D63A2DD8_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Il2CppSharedGenericObject* ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -16458,7 +16458,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2C
 	const Il2CppFullySharedGenericAny L_9 = alloca(SizeOf_TFirst_tCAC9DAA5E28F4F04B33EB1D830057704704E0E8D);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:205>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:205>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16466,13 +16466,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfReference_TisIl2C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:206>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:206>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:208>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:208>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16480,7 +16480,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:209>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:209>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16490,7 +16490,7 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_5 = ___2_startIndex;
 		V_0 = L_5;
 		goto IL_002e;
@@ -16498,7 +16498,7 @@ IL_0010:
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:211>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:211>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = ___0_array;
 		int32_t L_7 = V_0;
 		NullCheck(L_6);
@@ -16512,21 +16512,21 @@ IL_0014:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:212>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:212>
 		int32_t L_12 = V_0;
 		return L_12;
 	}
 
 IL_002a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_13 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_002e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:210>
 		int32_t L_14 = V_0;
 		int32_t L_15 = ___2_startIndex;
 		int32_t L_16 = ___3_count;
@@ -16536,16 +16536,16 @@ IL_002e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:214>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:214>
 		return (-1);
 	}
 }
-// Method Definition Index: 30948
+// Method Definition Index: 30953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfValue_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mA0C2B7120BB2468E4C0F05B0E38A1C3EB9C97771 (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_array, InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:220>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:220>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16553,13 +16553,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfValue_TisInterned
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:221>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:221>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:223>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16567,7 +16567,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:224>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:224>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16577,7 +16577,7 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_5 = ___2_startIndex;
 		V_0 = L_5;
 		goto IL_0030;
@@ -16585,7 +16585,7 @@ IL_0010:
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:226>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:226>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_6 = ___0_array;
 		int32_t L_7 = V_0;
 		NullCheck(L_6);
@@ -16599,21 +16599,21 @@ IL_0014:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:227>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:227>
 		int32_t L_11 = V_0;
 		return L_11;
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_12 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_12, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_13 = V_0;
 		int32_t L_14 = ___2_startIndex;
 		int32_t L_15 = ___3_count;
@@ -16623,11 +16623,11 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:229>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:229>
 		return (-1);
 	}
 }
-// Method Definition Index: 30948
+// Method Definition Index: 30953
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfValue_TisIl2CppFullySharedGenericStruct_mEADB0244218E23B857D18463DC2B66D167209222_fshared (__Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1* ___0_array, Il2CppFullySharedGenericStruct ___1_value, int32_t ___2_startIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -16636,7 +16636,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfValue_TisIl2CppFu
 	const Il2CppFullySharedGenericStruct L_9 = alloca(SizeOf_TValue_t6676DA175FD912E3F0D1651F217AF54BB4E8E427);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:220>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:220>
 		__Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -16644,13 +16644,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_IndexOfValue_TisIl2CppFu
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:221>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:221>
 		return (-1);
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:223>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:223>
 		int32_t L_1 = ___3_count;
 		if ((((int32_t)L_1) >= ((int32_t)0)))
 		{
@@ -16658,7 +16658,7 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:224>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:224>
 		__Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1* L_2 = ___0_array;
 		NullCheck(L_2);
 		int32_t L_3 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_2)->max_length),NULL));
@@ -16668,7 +16668,7 @@ IL_0005:
 
 IL_0010:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_5 = ___2_startIndex;
 		V_0 = L_5;
 		goto IL_0030;
@@ -16676,7 +16676,7 @@ IL_0010:
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:226>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:226>
 		__Il2CppFullySharedGenericStructTypeU5BU5D_tF3B929B6E80D0A8C109178E11CE8FF9957B014C1* L_6 = ___0_array;
 		int32_t L_7 = V_0;
 		NullCheck(L_6);
@@ -16691,21 +16691,21 @@ IL_0014:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:227>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:227>
 		int32_t L_14 = V_0;
 		return L_14;
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_15 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_15, 1));
 	}
 
 IL_0030:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:225>
 		int32_t L_16 = V_0;
 		int32_t L_17 = ___2_startIndex;
 		int32_t L_18 = ___3_count;
@@ -16715,17 +16715,17 @@ IL_0030:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:229>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:229>
 		return (-1);
 	}
 }
-// Method Definition Index: 30956
+// Method Definition Index: 30961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisInputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_m036C272003ED36284DD0D4EAE689143ED75E4B9F (InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** ___0_array, int32_t ___1_index, InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5 ___2_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_0 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_1 = *(L_0);
 		if (L_1)
@@ -16734,7 +16734,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisInputBinding_t0
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
 		int32_t L_2 = ___1_index;
 		if (!L_2)
 		{
@@ -16742,7 +16742,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisInputBinding_t0
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, method);
@@ -16750,34 +16750,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisInputBinding_t0
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_4 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_5 = (InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57*)(InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_4)) = ((RuntimeObject*)L_5);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_4), (void*)((RuntimeObject*)L_5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_6 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_7 = *(L_6);
 		InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5 L_8 = ___2_value;
 		NullCheck(L_7);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5)L_8);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
 		return;
 	}
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_9 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_10 = *(L_9);
 		NullCheck(L_10);
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_10)->max_length),NULL));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_12 = ___0_array;
 		int32_t L_13 = V_0;
 		Array_Resize_TisInputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5_m4D6F90649C08AC8D3A30DB0CD6ADBDE8ED6657EA(L_12, ((int32_t)il2cpp_codegen_add(L_13, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
 		int32_t L_14 = ___1_index;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) == ((int32_t)L_15)))
@@ -16786,7 +16786,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_16 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_17 = *(L_16);
 		int32_t L_18 = ___1_index;
@@ -16800,24 +16800,24 @@ IL_0024:
 
 IL_0046:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57** L_24 = ___0_array;
 		InputBindingU5BU5D_t7E47E87B9CAE12B6F6A0659008B425C58D84BB57* L_25 = *(L_24);
 		int32_t L_26 = ___1_index;
 		InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5 L_27 = ___2_value;
 		NullCheck(L_25);
 		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (InputBinding_t0D75BD1538CF81D29450D568D5C938E111633EC5)L_27);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 30956
+// Method Definition Index: 30961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m38725B84434D33200F6FD17801F4CB7B34D02478 (UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** ___0_array, int32_t ___1_index, uint16_t ___2_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_0 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_1 = *(L_0);
 		if (L_1)
@@ -16826,7 +16826,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisUInt16_tF4C148C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
 		int32_t L_2 = ___1_index;
 		if (!L_2)
 		{
@@ -16834,7 +16834,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisUInt16_tF4C148C
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, method);
@@ -16842,34 +16842,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisUInt16_tF4C148C
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_4 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_5 = (UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83*)(UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_4)) = ((RuntimeObject*)L_5);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_4), (void*)((RuntimeObject*)L_5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_6 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_7 = *(L_6);
 		uint16_t L_8 = ___2_value;
 		NullCheck(L_7);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (uint16_t)L_8);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
 		return;
 	}
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_9 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_10 = *(L_9);
 		NullCheck(L_10);
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_10)->max_length),NULL));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_12 = ___0_array;
 		int32_t L_13 = V_0;
 		Array_Resize_TisUInt16_tF4C148C876015C212FD72652D0B6ED8CC247A455_m64746FD25EF68E98C2AE157EEA1F480143EC862F(L_12, ((int32_t)il2cpp_codegen_add(L_13, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
 		int32_t L_14 = ___1_index;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) == ((int32_t)L_15)))
@@ -16878,7 +16878,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_16 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_17 = *(L_16);
 		int32_t L_18 = ___1_index;
@@ -16892,24 +16892,24 @@ IL_0024:
 
 IL_0046:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83** L_24 = ___0_array;
 		UInt16U5BU5D_tEB7C42D811D999D2AA815BADC3FCCDD9C67B3F83* L_25 = *(L_24);
 		int32_t L_26 = ___1_index;
 		uint16_t L_27 = ___2_value;
 		NullCheck(L_25);
 		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (uint16_t)L_27);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 30956
+// Method Definition Index: 30961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppSharedGenericObject_mAFD2D08E8B4C6383A39BF180A670C7D17CCBC998_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** ___0_array, int32_t ___1_index, Il2CppSharedGenericObject* ___2_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_0 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = *(L_0);
 		if (L_1)
@@ -16918,7 +16918,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppSharedGen
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
 		int32_t L_2 = ___1_index;
 		if (!L_2)
 		{
@@ -16926,7 +16926,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppSharedGen
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, method);
@@ -16934,34 +16934,34 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppSharedGen
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_4 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_4)) = ((RuntimeObject*)L_5);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_4), (void*)((RuntimeObject*)L_5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_6 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_7 = *(L_6);
 		Il2CppSharedGenericObject* L_8 = ___2_value;
 		NullCheck(L_7);
 		(L_7)->SetAt(static_cast<il2cpp_array_size_t>(0), (Il2CppSharedGenericObject*)L_8);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
 		return;
 	}
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_9 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_10 = *(L_9);
 		NullCheck(L_10);
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_10)->max_length),NULL));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_12 = ___0_array;
 		int32_t L_13 = V_0;
 		Array_Resize_TisIl2CppSharedGenericObject_m2368EE7266665D349010E73D8C23E09C635C3038(L_12, ((int32_t)il2cpp_codegen_add(L_13, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
 		int32_t L_14 = ___1_index;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) == ((int32_t)L_15)))
@@ -16970,7 +16970,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_16 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_17 = *(L_16);
 		int32_t L_18 = ___1_index;
@@ -16984,18 +16984,18 @@ IL_0024:
 
 IL_0046:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979** L_24 = ___0_array;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_25 = *(L_24);
 		int32_t L_26 = ___1_index;
 		Il2CppSharedGenericObject* L_27 = ___2_value;
 		NullCheck(L_25);
 		(L_25)->SetAt(static_cast<il2cpp_array_size_t>(L_26), (Il2CppSharedGenericObject*)L_27);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 30956
+// Method Definition Index: 30961
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppFullySharedGenericAny_m3F9D5D9B8CF3750F4C6A5BA4C8664EFB24F3DB40_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_index, Il2CppFullySharedGenericAny ___2_value, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17004,7 +17004,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppFullyShar
 	const Il2CppFullySharedGenericAny L_27 = L_8;
 	int32_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:386>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		if (L_1)
@@ -17013,7 +17013,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppFullyShar
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:389>
 		int32_t L_2 = ___1_index;
 		if (!L_2)
 		{
@@ -17021,7 +17021,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppFullyShar
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:390>
 		ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F* L_3 = (ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F*)il2cpp_codegen_object_new(((RuntimeClass*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&ArgumentOutOfRangeException_tEA2822DAF62B10EEED00E0E3A341D4BAF78CF85F_il2cpp_TypeInfo_var)));
 		ArgumentOutOfRangeException__ctor_mBC1D5DEEA1BA41DE77228CB27D6BAFEB6DCCBF4A(L_3, ((String_t*)il2cpp_codegen_initialize_runtime_metadata_inline((uintptr_t*)&_stringLiteral2B6D6F48C27C60C3B55391AB377D9DC8F5639AA1)), NULL);
 		IL2CPP_RAISE_MANAGED_EXCEPTION(L_3, method);
@@ -17029,35 +17029,35 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAt_TisIl2CppFullyShar
 
 IL_0012:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:392>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_4 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)1);
 		*(((RuntimeObject**)L_4)) = ((RuntimeObject*)L_5);
 		Il2CppCodeGenWriteBarrier((void**)((RuntimeObject**)L_4), (void*)((RuntimeObject*)L_5));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:393>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_6 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_7 = *(L_6);
 		il2cpp_codegen_memcpy(L_8, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 1)) ? ___2_value : &___2_value), SizeOf_TValue_tF84232ECAD2F4DC9CB5F2BB2EA88CD44F84598E2);
 		NullCheck(L_7);
 		il2cpp_codegen_memcpy((L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), L_8, SizeOf_TValue_tF84232ECAD2F4DC9CB5F2BB2EA88CD44F84598E2);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_7)->GetAddressAt(static_cast<il2cpp_array_size_t>(0)), (void*)L_8);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:394>
 		return;
 	}
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:398>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_9 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_10 = *(L_9);
 		NullCheck(L_10);
 		int32_t L_11 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_10)->max_length),NULL));
 		V_0 = L_11;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:399>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_12 = ___0_array;
 		int32_t L_13 = V_0;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_12, ((int32_t)il2cpp_codegen_add(L_13, 1)), il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:402>
 		int32_t L_14 = ___1_index;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) == ((int32_t)L_15)))
@@ -17066,7 +17066,7 @@ IL_0024:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:403>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_16 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_17 = *(L_16);
 		int32_t L_18 = ___1_index;
@@ -17080,7 +17080,7 @@ IL_0024:
 
 IL_0046:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:405>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_24 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_25 = *(L_24);
 		int32_t L_26 = ___1_index;
@@ -17088,16 +17088,16 @@ IL_0046:
 		NullCheck(L_25);
 		il2cpp_codegen_memcpy((L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_26)), L_27, SizeOf_TValue_tF84232ECAD2F4DC9CB5F2BB2EA88CD44F84598E2);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_25)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_26)), (void*)L_27);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:406>
 		return;
 	}
 }
-// Method Definition Index: 30957
+// Method Definition Index: 30962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisTouch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_m98321242121000D55966FF534E3B042044932B60 (TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** ___0_array, int32_t* ___1_count, int32_t ___2_index, Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 ___3_value, int32_t ___4_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:410>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:410>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_0 = ___0_array;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -17105,7 +17105,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisTou
 		int32_t L_4 = *(L_3);
 		int32_t L_5 = ___4_capacityIncrement;
 		ArrayHelpers_EnsureCapacity_TisTouch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70_mD31C1C80FD387DA40D1A7BC438D33230C4EF1AF6(L_0, L_2, ((int32_t)il2cpp_codegen_add(L_4, 1)), L_5, il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:412>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:412>
 		int32_t L_6 = ___2_index;
 		int32_t* L_7 = ___1_count;
 		int32_t L_8 = *(L_7);
@@ -17115,7 +17115,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisTou
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:413>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:413>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_9 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_10 = *(L_9);
 		int32_t L_11 = ___2_index;
@@ -17130,30 +17130,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisTou
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:415>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:415>
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354** L_18 = ___0_array;
 		TouchU5BU5D_t32B2235E604E83356406C886C1A817C01F7C6354* L_19 = *(L_18);
 		int32_t L_20 = ___2_index;
 		Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70 L_21 = ___3_value;
 		NullCheck(L_19);
 		(L_19)->SetAt(static_cast<il2cpp_array_size_t>(L_20), (Touch_t07A55E11962F143607E917F0B6FEFB36EE2DDA70)L_21);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:416>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:416>
 		int32_t* L_22 = ___1_count;
 		int32_t* L_23 = ___1_count;
 		int32_t L_24 = *(L_23);
 		*(L_22) = ((int32_t)il2cpp_codegen_add(L_24, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:417>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:417>
 		return;
 	}
 }
-// Method Definition Index: 30957
+// Method Definition Index: 30962
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisIl2CppFullySharedGenericAny_m2847116CF44E3F9E7C6D3E73A6C174EC9F3A1F66_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t* ___1_count, int32_t ___2_index, Il2CppFullySharedGenericAny ___3_value, int32_t ___4_capacityIncrement, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	const uint32_t SizeOf_TValue_tC291FFFEC56A1B09FC1DBE45DB181CC4D43F38AF = il2cpp_codegen_sizeof(il2cpp_rgctx_data(method->rgctx_data, 1));
 	const Il2CppFullySharedGenericAny L_21 = alloca(SizeOf_TValue_tC291FFFEC56A1B09FC1DBE45DB181CC4D43F38AF);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:410>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:410>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		int32_t* L_1 = ___1_count;
 		int32_t L_2 = *(L_1);
@@ -17161,7 +17161,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisIl2
 		int32_t L_4 = *(L_3);
 		int32_t L_5 = ___4_capacityIncrement;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, int32_t, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_0, L_2, ((int32_t)il2cpp_codegen_add(L_4, 1)), L_5, il2cpp_rgctx_method(method->rgctx_data, 0));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:412>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:412>
 		int32_t L_6 = ___2_index;
 		int32_t* L_7 = ___1_count;
 		int32_t L_8 = *(L_7);
@@ -17171,7 +17171,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisIl2
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:413>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:413>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_9 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_10 = *(L_9);
 		int32_t L_11 = ___2_index;
@@ -17186,7 +17186,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_InsertAtWithCapacity_TisIl2
 
 IL_0024:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:415>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:415>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_18 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_19 = *(L_18);
 		int32_t L_20 = ___2_index;
@@ -17194,16 +17194,16 @@ IL_0024:
 		NullCheck(L_19);
 		il2cpp_codegen_memcpy((L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_20)), L_21, SizeOf_TValue_tC291FFFEC56A1B09FC1DBE45DB181CC4D43F38AF);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 1), (void**)(L_19)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_20)), (void*)L_21);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:416>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:416>
 		int32_t* L_22 = ___1_count;
 		int32_t* L_23 = ___1_count;
 		int32_t L_24 = *(L_23);
 		*(L_22) = ((int32_t)il2cpp_codegen_add(L_24, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:417>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:417>
 		return;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ArrayHelpers_Join_TisKeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189_m7A456F11FDFF5530490C12825839BFF8A5699876 (KeyValuePair_2_tA6BE5EEAC56CB97CB7383FCC3CC6C84FAF129189 ___0_value, KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17211,19 +17211,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275
 	KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17231,7 +17231,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17241,7 +17241,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17249,22 +17249,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_8 = (KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)(KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17276,7 +17276,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17284,7 +17284,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_15 = ___1_values;
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17296,12 +17296,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		KeyValuePair_2U5BU5D_t45BAFB41C049BDC49B00275E5A255BB6DEB1396C* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ArrayHelpers_Join_TisGCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC_m1BC120060C047BF82898E597BFCB6E6742C04248 (GCHandle_tC44F6F72EE68BD4CFABA24309DA7A179D41127DC ___0_value, GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17309,19 +17309,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D3
 	GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17329,7 +17329,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17339,7 +17339,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17347,22 +17347,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_8 = (GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)(GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17374,7 +17374,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17382,7 +17382,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_15 = ___1_values;
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17394,12 +17394,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		GCHandleU5BU5D_t7EA6F2FA83CDF86871001174CF7D30033AC4A785* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ArrayHelpers_Join_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m81E04BD9687367828775C9FDC4C9FC029B4CBCE7 (int32_t ___0_value, Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17407,19 +17407,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Int32U5BU5D_t19C97395396A72ECAF310612F0760F16
 	Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17427,7 +17427,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17437,7 +17437,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17445,22 +17445,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_8 = (Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)(Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17472,7 +17472,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17480,7 +17480,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_15 = ___1_values;
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17492,12 +17492,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		Int32U5BU5D_t19C97395396A72ECAF310612F0760F165060314C* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ArrayHelpers_Join_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_m8014ED0433B664CF07EA5FC1846BD951D3F76964 (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735 ___0_value, InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17505,19 +17505,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 	InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17525,7 +17525,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17535,7 +17535,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17543,22 +17543,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_8 = (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)(InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17570,7 +17570,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17578,7 +17578,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_15 = ___1_values;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17590,12 +17590,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ArrayHelpers_Join_TisPointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42_mAC2DF18E7522424813B6091FCF60C8A7CC078C97 (PointerModel_t6E979AA49D01ACA529A68AF8F48624E73484CD42 ___0_value, PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17603,19 +17603,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR PointerModelU5BU5D_tE7B1CA281F392BD0840E1A817
 	PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17623,7 +17623,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17633,7 +17633,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17641,22 +17641,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_8 = (PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)(PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17668,7 +17668,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17676,7 +17676,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_15 = ___1_values;
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17688,12 +17688,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		PointerModelU5BU5D_tE7B1CA281F392BD0840E1A81754AC94AF44FEE81* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ArrayHelpers_Join_TisSubstring_t2E16755269E6716C22074D6BC0A9099915E67849_mB51FA3F8BBB8CB17993CDA25372C336F5B6DC802 (Substring_t2E16755269E6716C22074D6BC0A9099915E67849 ___0_value, SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17701,19 +17701,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC
 	SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17721,7 +17721,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17731,7 +17731,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17739,22 +17739,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_8 = (SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)(SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17766,7 +17766,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17774,7 +17774,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_15 = ___1_values;
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17786,12 +17786,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		SubstringU5BU5D_t9973080FDB519ED771E9FB3E6FDC90DF45211B77* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ArrayHelpers_Join_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_mA06FE3E056D4399265345FEA53E572DAB3132548 (uint64_t ___0_value, UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17799,19 +17799,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B
 	UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17819,7 +17819,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17829,7 +17829,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17837,22 +17837,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_8 = (UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)(UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17864,7 +17864,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17872,7 +17872,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_15 = ___1_values;
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17884,12 +17884,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		UInt64U5BU5D_tAB1A62450AC0899188486EDB9FC066B8BEED9299* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ArrayHelpers_Join_TisIl2CppSharedGenericObject_mBADD4E989B5A4051C196A32E341A6C474405B29E_gshared (Il2CppSharedGenericObject* ___0_value, __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -17897,9 +17897,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED
 	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 		Il2CppSharedGenericObject* L_0 = ___0_value;
 		if (!L_0)
 		{
@@ -17907,14 +17907,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -17922,7 +17922,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -17932,7 +17932,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -17940,19 +17940,19 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_8 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 		Il2CppSharedGenericObject* L_9 = ___0_value;
 		if (!L_9)
 		{
@@ -17960,7 +17960,7 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -17972,7 +17972,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -17980,7 +17980,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_15 = ___1_values;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -17992,12 +17992,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Join_TisIl2CppFullySharedGenericAny_mBD7E08FAE557F56197D2EFEFF4F91E6EC8D256BC_fshared (Il2CppFullySharedGenericAny ___0_value, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18009,9 +18009,9 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 		il2cpp_codegen_memcpy(L_0, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 0)) ? ___0_value : &___0_value), SizeOf_TValue_t165F29F804579DB4785B29C41B0E41C819E68EAD);
 		bool L_1 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data(method->rgctx_data, 0), L_0);
 		if (!L_1)
@@ -18020,14 +18020,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_2 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_2, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___1_values;
 		if (!L_3)
 		{
@@ -18035,7 +18035,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_4 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___1_values;
 		NullCheck(L_5);
@@ -18045,7 +18045,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_7 = V_0;
 		if (L_7)
 		{
@@ -18053,19 +18053,19 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_8 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_8);
 		V_1 = L_9;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 		il2cpp_codegen_memcpy(L_10, (il2cpp_codegen_class_is_value_type(il2cpp_rgctx_data(method->rgctx_data, 0)) ? ___0_value : &___0_value), SizeOf_TValue_t165F29F804579DB4785B29C41B0E41C819E68EAD);
 		bool L_11 = il2cpp_codegen_would_box_to_non_null(il2cpp_rgctx_data(method->rgctx_data, 0), L_10);
 		if (!L_11)
@@ -18074,7 +18074,7 @@ IL_001c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_12 = V_1;
 		int32_t L_13 = V_2;
 		int32_t L_14 = L_13;
@@ -18087,7 +18087,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_16 = ___1_values;
 		if (!L_16)
 		{
@@ -18095,7 +18095,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_17 = ___1_values;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_18 = V_1;
 		int32_t L_19 = V_2;
@@ -18107,12 +18107,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_22 = V_1;
 		return L_22;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ArrayHelpers_Join_TisStateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049_m478A34EC3F21A6CC7FB182C85F44FC1D85426220 (StateChangeMonitorTimeout_t155BA6A9DDCDB6474629D31735C037134B0C3049 ___0_value, StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18120,19 +18120,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5
 	StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -18140,7 +18140,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -18150,7 +18150,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -18158,22 +18158,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_8 = (StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)(StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -18185,7 +18185,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -18193,7 +18193,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_15 = ___1_values;
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -18205,12 +18205,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		StateChangeMonitorTimeoutU5BU5D_tC50E6F92A1C5CE6397F411E0967B3A428FFF1C77* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ArrayHelpers_Join_TisOngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956_mBB7065B073CBCCADB6E3FEFD3A850834995A11EF (OngoingAccountSelection_t8471F20105109B19CE04657B1C72EB8D23976956 ___0_value, OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18218,19 +18218,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B4
 	OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -18238,7 +18238,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -18248,7 +18248,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -18256,22 +18256,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_8 = (OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)(OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -18283,7 +18283,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -18291,7 +18291,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_15 = ___1_values;
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -18303,12 +18303,12 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		OngoingAccountSelectionU5BU5D_t0CC84AB78BA7B45022C3D6E08B0DADA7A61BCBD8* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30963
+// Method Definition Index: 30968
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ArrayHelpers_Join_TisOnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC_m9F52256FBE5520D1F619655B58C2F6B69B9544FA (OnScreenDeviceInfo_t2C7BB082C4486C5F8F0FE55F0BFA772B454AD0AC ___0_value, OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* ___1_values, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18316,19 +18316,19 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD1
 	OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:496>
 		V_0 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:497>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:498>
 		int32_t L_1 = V_0;
 		V_0 = ((int32_t)il2cpp_codegen_add(L_1, 1));
 	}
 
 IL_000e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:499>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_2 = ___1_values;
 		if (!L_2)
 		{
@@ -18336,7 +18336,7 @@ IL_000e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:500>
 		int32_t L_3 = V_0;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_4 = ___1_values;
 		NullCheck(L_4);
@@ -18346,7 +18346,7 @@ IL_000e:
 
 IL_0017:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:502>
 		int32_t L_6 = V_0;
 		if (L_6)
 		{
@@ -18354,22 +18354,22 @@ IL_0017:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:503>
 		return (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)NULL;
 	}
 
 IL_001c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:505>
 		int32_t L_7 = V_0;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_8 = (OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)(OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 1), (uint32_t)L_7);
 		V_1 = L_8;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:508>
 		V_2 = 0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:509>
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:510>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_10 = V_1;
 		int32_t L_11 = V_2;
 		int32_t L_12 = L_11;
@@ -18381,7 +18381,7 @@ IL_001c:
 
 IL_0039:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:512>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_14 = ___1_values;
 		if (!L_14)
 		{
@@ -18389,7 +18389,7 @@ IL_0039:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:513>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_15 = ___1_values;
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_16 = V_1;
 		int32_t L_17 = V_2;
@@ -18401,20 +18401,20 @@ IL_0039:
 
 IL_0048:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:515>
 		OnScreenDeviceInfoU5BU5D_t0C70881971941DEFDD18CFFD3E4133B5CA0B7F30* L_20 = V_1;
 		return L_20;
 	}
 }
-// Method Definition Index: 30931
-// Method Definition Index: 30931
-// Method Definition Index: 30931
-// Method Definition Index: 30931
-// Method Definition Index: 30931
+// Method Definition Index: 30936
+// Method Definition Index: 30936
+// Method Definition Index: 30936
+// Method Definition Index: 30936
+// Method Definition Index: 30936
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_LengthSafe_TisIl2CppFullySharedGenericAny_mC6EB691A32F53AF8E73702B746EF72A5256E43C0_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:20>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:20>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -18422,22 +18422,22 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR int32_t ArrayHelpers_LengthSafe_TisIl2CppFull
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:21>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:21>
 		return 0;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:22>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:22>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		return L_2;
 	}
 }
-// Method Definition Index: 30931
-// Method Definition Index: 30931
-// Method Definition Index: 30964
+// Method Definition Index: 30936
+// Method Definition Index: 30936
+// Method Definition Index: 30969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ArrayHelpers_Merge_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_mCC79BA1038C37616EE10663DC2AB82AA7ADB8105 (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_first, InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___1_second, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18445,7 +18445,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 	int32_t V_1 = 0;
 	U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:521>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:521>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_0 = ___0_first;
 		if (L_0)
 		{
@@ -18453,14 +18453,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:522>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:522>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = ___1_second;
 		return L_1;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:523>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:523>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_2 = ___1_second;
 		if (L_2)
 		{
@@ -18468,23 +18468,23 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:524>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:524>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_3 = ___0_first;
 		return L_3;
 	}
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:526>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:526>
 		List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6* L_4 = (List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 0));
 		List_1__ctor_mD154995DEE31F4592C3AC47776B5D01420782B28(L_4, il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_0 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:527>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:527>
 		List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6* L_5 = V_0;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_6 = ___0_first;
 		NullCheck(L_5);
 		List_1_AddRange_m1014987EE94A425649DA946B727DE8627CAA839F(L_5, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		V_1 = 0;
 		goto IL_0052;
 	}
@@ -18494,7 +18494,7 @@ IL_001b:
 		U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55* L_7 = (U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 3));
 		U3CU3Ec__DisplayClass33_0_1__ctor_mDCAA4AD69BF1CB28F5C2E485A2C16810EB07B07E(L_7, NULL);
 		V_2 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:531>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:531>
 		U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55* L_8 = V_2;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_9 = ___1_second;
 		int32_t L_10 = V_1;
@@ -18507,7 +18507,7 @@ IL_001b:
 		#if IL2CPP_ENABLE_STRICT_WRITE_BARRIERS
 		Il2CppCodeGenWriteBarrier((void**)&(((&L_8->___secondValue))->___m_StringLowerCase), (void*)NULL);
 		#endif
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:532>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:532>
 		List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6* L_13 = V_0;
 		U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55* L_14 = V_2;
 		Predicate_1_t2EB8AC06BBCD4AE7BBA9CACDDC3C1B9F611618FD* L_15 = (Predicate_1_t2EB8AC06BBCD4AE7BBA9CACDDC3C1B9F611618FD*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 8));
@@ -18521,7 +18521,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:534>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:534>
 		List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6* L_17 = V_0;
 		U3CU3Ec__DisplayClass33_0_1_tB56474CDD9B2697672082F9EF3314F281FC21C55* L_18 = V_2;
 		NullCheck(L_18);
@@ -18532,14 +18532,14 @@ IL_001b:
 
 IL_004e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		int32_t L_20 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		int32_t L_21 = V_1;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_22 = ___1_second;
 		NullCheck(L_22);
@@ -18550,7 +18550,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:538>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:538>
 		List_1_t5F075F07C02D0CCF50D7FB6C844DE693B2851FC6* L_24 = V_0;
 		NullCheck(L_24);
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_25;
@@ -18558,7 +18558,7 @@ IL_0052:
 		return L_25;
 	}
 }
-// Method Definition Index: 30964
+// Method Definition Index: 30969
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Merge_TisIl2CppFullySharedGenericAny_mA7996B376EA913DA40AE0CB4B78A197149A3C39D_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_first, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___1_second, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18569,7 +18569,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 	int32_t V_1 = 0;
 	U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3* V_2 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:521>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:521>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_first;
 		if (L_0)
 		{
@@ -18577,14 +18577,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:522>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:522>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___1_second;
 		return L_1;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:523>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:523>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___1_second;
 		if (L_2)
 		{
@@ -18592,23 +18592,23 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:524>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:524>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_3 = ___0_first;
 		return L_3;
 	}
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:526>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:526>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_4 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 0));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_4, il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_0 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:527>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:527>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_5 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = ___0_first;
 		NullCheck(L_5);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_5, (RuntimeObject*)L_6, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		V_1 = 0;
 		goto IL_0052;
 	}
@@ -18618,7 +18618,7 @@ IL_001b:
 		U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3* L_7 = (U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 3));
 		((  void (*) (U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 4)))(L_7, NULL);
 		V_2 = L_7;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:531>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:531>
 		U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3* L_8 = V_2;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_9 = ___1_second;
 		int32_t L_10 = V_1;
@@ -18627,7 +18627,7 @@ IL_001b:
 		il2cpp_codegen_memcpy(L_12, (L_9)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_11)), SizeOf_TValue_t061C8A8C6A2C52CBE242842B1815D06D0B88B7FA);
 		NullCheck(L_8);
 		il2cpp_codegen_write_field_data<true>(L_8, il2cpp_rgctx_field(il2cpp_rgctx_data(method->rgctx_data, 3),0), il2cpp_rgctx_offset(method->rgctx_data, 6), L_12, SizeOf_TValue_t061C8A8C6A2C52CBE242842B1815D06D0B88B7FA);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:532>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:532>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_13 = V_0;
 		U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3* L_14 = V_2;
 		Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107* L_15 = (Predicate_1_t81499D2838AC2641B3FA14CD4DBF7E1594A9E107*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 8));
@@ -18641,7 +18641,7 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:534>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:534>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_17 = V_0;
 		U3CU3Ec__DisplayClass33_0_1_tB6CF9727F3704623A7C8D43E9FEB20554021BFB3* L_18 = V_2;
 		il2cpp_codegen_memcpy(L_19, il2cpp_codegen_get_field_data_pointer(L_18, il2cpp_rgctx_offset(method->rgctx_data, 6)), SizeOf_TValue_t061C8A8C6A2C52CBE242842B1815D06D0B88B7FA);
@@ -18651,14 +18651,14 @@ IL_001b:
 
 IL_004e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		int32_t L_20 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_20, 1));
 	}
 
 IL_0052:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:529>
 		int32_t L_21 = V_1;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_22 = ___1_second;
 		NullCheck(L_22);
@@ -18669,7 +18669,7 @@ IL_0052:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:538>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:538>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_24 = V_0;
 		NullCheck(L_24);
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_25;
@@ -18677,7 +18677,7 @@ IL_0052:
 		return L_25;
 	}
 }
-// Method Definition Index: 30965
+// Method Definition Index: 30970
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Merge_TisIl2CppFullySharedGenericAny_m1CE8205BDD302FB9D56A17817C5BC845149195AE_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_first, __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___1_second, RuntimeObject* ___2_comparer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -18700,7 +18700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 	Il2CppFullySharedGenericAny V_5 = alloca(SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
 	memset(V_5, 0, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:543>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:543>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_first;
 		if (L_0)
 		{
@@ -18708,14 +18708,14 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:544>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:544>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___1_second;
 		return L_1;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:545>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:545>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_2 = ___1_second;
 		if (L_2)
 		{
@@ -18723,38 +18723,38 @@ IL_0005:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:546>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:546>
 		return (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 	}
 
 IL_000a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:548>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:548>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_3 = (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*)il2cpp_codegen_object_new(il2cpp_rgctx_data(method->rgctx_data, 0));
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_3, il2cpp_rgctx_method(method->rgctx_data, 1));
 		V_0 = L_3;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:549>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:549>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_4 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = ___0_first;
 		NullCheck(L_4);
 		((  void (*) (List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A*, RuntimeObject*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_4, (RuntimeObject*)L_5, il2cpp_rgctx_method(method->rgctx_data, 2));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
 		V_1 = 0;
 		goto IL_006e;
 	}
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:553>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:553>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_6 = ___1_second;
 		int32_t L_7 = V_1;
 		NullCheck(L_6);
 		int32_t L_8 = L_7;
 		il2cpp_codegen_memcpy(L_9, (L_6)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_8)), SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
 		il2cpp_codegen_memcpy(V_2, L_9, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:554>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:554>
 		V_3 = (bool)0;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_10 = V_0;
 		NullCheck(L_10);
 		InvokerActionInvoker1< Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 4)), il2cpp_rgctx_method(method->rgctx_data, 4), L_10, (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)L_11);
@@ -18781,10 +18781,10 @@ FINALLY_0052:
 
 IL_002f_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
 				InvokerActionInvoker1< Il2CppFullySharedGenericAny* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 6)), il2cpp_rgctx_method(method->rgctx_data, 6), (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)V_4, (Il2CppFullySharedGenericAny*)L_16);
 				il2cpp_codegen_memcpy(V_5, L_16, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:557>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:557>
 				RuntimeObject* L_17 = ___2_comparer;
 				il2cpp_codegen_memcpy(L_18, V_5, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
 				il2cpp_codegen_memcpy(L_19, V_2, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
@@ -18797,15 +18797,15 @@ IL_002f_1:
 				}
 			}
 			{
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:559>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:559>
 				V_3 = (bool)1;
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:560>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:560>
 				goto IL_0060;
 			}
 
 IL_0047_1:
 			{
-				//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
+				//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:555>
 				bool L_21;
 				L_21 = ((  bool (*) (Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 9)))((Enumerator_tF5AC6CD19D283FBD724440520CEE68FE2602F7AF*)V_4, il2cpp_rgctx_method(method->rgctx_data, 9));
 				if (L_21)
@@ -18829,7 +18829,7 @@ IL_0047_1:
 
 IL_0060:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:563>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:563>
 		bool L_22 = V_3;
 		if (L_22)
 		{
@@ -18837,7 +18837,7 @@ IL_0060:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:565>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:565>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_23 = V_0;
 		il2cpp_codegen_memcpy(L_24, V_2, SizeOf_TValue_tF2D5054255D3ECEDE5BB3ECE3D39532AB4A49819);
 		NullCheck(L_23);
@@ -18846,14 +18846,14 @@ IL_0060:
 
 IL_006a:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
 		int32_t L_25 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_25, 1));
 	}
 
 IL_006e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:551>
 		int32_t L_26 = V_1;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_27 = ___1_second;
 		NullCheck(L_27);
@@ -18864,7 +18864,7 @@ IL_006e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:569>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:569>
 		List_1_tDBA89B0E21BAC58CFBD3C1F76E4668E3B562761A* L_29 = V_0;
 		NullCheck(L_29);
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_30;
@@ -18872,7 +18872,7 @@ IL_006e:
 		return L_30;
 	}
 }
-// Method Definition Index: 30975
+// Method Definition Index: 30980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppSharedGenericObject_mDEB14221DAE13A5514E5F5192B4A301B158EB806_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t ___1_sourceIndex, int32_t ___2_destinationIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	static bool s_Il2CppMethodInitialized;
@@ -18888,7 +18888,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppSharedGe
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:729>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:729>
 		int32_t L_0 = ___3_count;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -18906,13 +18906,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppSharedGe
 
 IL_0008:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:730>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:730>
 		return;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:734>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:734>
 		int32_t L_3 = ___2_destinationIndex;
 		int32_t L_4 = ___1_sourceIndex;
 		if ((((int32_t)L_3) <= ((int32_t)L_4)))
@@ -18921,7 +18921,7 @@ IL_0009:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:735>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:735>
 		int32_t L_5 = ___2_destinationIndex;
 		int32_t L_6 = ___3_count;
 		int32_t L_7 = ___1_sourceIndex;
@@ -18931,7 +18931,7 @@ IL_0009:
 
 IL_0015:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:737>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:737>
 		int32_t L_8 = ___1_sourceIndex;
 		int32_t L_9 = ___3_count;
 		int32_t L_10 = ___2_destinationIndex;
@@ -18940,7 +18940,7 @@ IL_0015:
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:741>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:741>
 		int32_t L_11 = V_0;
 		int32_t L_12 = ___3_count;
 		if ((!(((uint32_t)L_11) == ((uint32_t)((int32_t)il2cpp_codegen_multiply(L_12, 2))))))
@@ -18949,14 +18949,14 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		V_1 = 0;
 		goto IL_0040;
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:744>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:744>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_13 = ___0_array;
 		int32_t L_14 = ___1_sourceIndex;
 		int32_t L_15 = V_1;
@@ -18966,14 +18966,14 @@ IL_0025:
 		int32_t L_18 = V_1;
 		NullCheck(L_16);
 		ArrayHelpers_Swap_TisIl2CppSharedGenericObject_m69390B10A044256D7D2BD4CC8E4C962BED3A1420(((L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_14, L_15))))), ((L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_17, L_18))))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0040:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		int32_t L_20 = V_1;
 		int32_t L_21 = ___3_count;
 		if ((((int32_t)L_20) < ((int32_t)L_21)))
@@ -18987,20 +18987,20 @@ IL_0040:
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:763>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:763>
 		int32_t L_22 = V_0;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_22, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:768>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:768>
 		int32_t L_23 = ___2_destinationIndex;
 		V_3 = L_23;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		V_4 = 0;
 		goto IL_0096;
 	}
 
 IL_0050:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:773>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:773>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_24 = ___0_array;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
@@ -19008,7 +19008,7 @@ IL_0050:
 		int32_t L_27 = ___1_sourceIndex;
 		NullCheck(L_26);
 		ArrayHelpers_Swap_TisIl2CppSharedGenericObject_m69390B10A044256D7D2BD4CC8E4C962BED3A1420(((L_24)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_25))), ((L_26)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_27))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:777>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:777>
 		int32_t L_28 = ___2_destinationIndex;
 		int32_t L_29 = ___1_sourceIndex;
 		if ((((int32_t)L_28) <= ((int32_t)L_29)))
@@ -19017,11 +19017,11 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:780>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:780>
 		int32_t L_30 = V_3;
 		int32_t L_31 = ___3_count;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_30, L_31));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:781>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:781>
 		int32_t L_32 = V_3;
 		int32_t L_33 = ___1_sourceIndex;
 		if ((((int32_t)L_32) >= ((int32_t)L_33)))
@@ -19030,7 +19030,7 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:782>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:782>
 		int32_t L_34 = ___2_destinationIndex;
 		int32_t L_35 = ___3_count;
 		int32_t L_36 = ___1_sourceIndex;
@@ -19044,11 +19044,11 @@ IL_0050:
 
 IL_007e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:787>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:787>
 		int32_t L_39 = V_3;
 		int32_t L_40 = ___3_count;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_39, L_40));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:788>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:788>
 		int32_t L_41 = V_3;
 		int32_t L_42 = ___1_sourceIndex;
 		int32_t L_43 = ___3_count;
@@ -19058,7 +19058,7 @@ IL_007e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:789>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:789>
 		int32_t L_44 = ___2_destinationIndex;
 		int32_t L_45 = V_3;
 		int32_t L_46 = ___1_sourceIndex;
@@ -19068,14 +19068,14 @@ IL_007e:
 
 IL_0090:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		int32_t L_48 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_0096:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		int32_t L_49 = V_4;
 		int32_t L_50 = V_2;
 		if ((((int32_t)L_49) < ((int32_t)L_50)))
@@ -19084,11 +19084,11 @@ IL_0096:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:793>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:793>
 		return;
 	}
 }
-// Method Definition Index: 30975
+// Method Definition Index: 30980
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppFullySharedGenericAny_m73FB15C6DD7AEBED65AB7C3D0B45377438CA5A16_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_sourceIndex, int32_t ___2_destinationIndex, int32_t ___3_count, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -19103,7 +19103,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppFullySha
 	int32_t V_3 = 0;
 	int32_t V_4 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:729>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:729>
 		int32_t L_0 = ___3_count;
 		if ((((int32_t)L_0) <= ((int32_t)0)))
 		{
@@ -19121,13 +19121,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_MoveSlice_TisIl2CppFullySha
 
 IL_0008:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:730>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:730>
 		return;
 	}
 
 IL_0009:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:734>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:734>
 		int32_t L_3 = ___2_destinationIndex;
 		int32_t L_4 = ___1_sourceIndex;
 		if ((((int32_t)L_3) <= ((int32_t)L_4)))
@@ -19136,7 +19136,7 @@ IL_0009:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:735>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:735>
 		int32_t L_5 = ___2_destinationIndex;
 		int32_t L_6 = ___3_count;
 		int32_t L_7 = ___1_sourceIndex;
@@ -19146,7 +19146,7 @@ IL_0009:
 
 IL_0015:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:737>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:737>
 		int32_t L_8 = ___1_sourceIndex;
 		int32_t L_9 = ___3_count;
 		int32_t L_10 = ___2_destinationIndex;
@@ -19155,7 +19155,7 @@ IL_0015:
 
 IL_001b:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:741>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:741>
 		int32_t L_11 = V_0;
 		int32_t L_12 = ___3_count;
 		if ((!(((uint32_t)L_11) == ((uint32_t)((int32_t)il2cpp_codegen_multiply(L_12, 2))))))
@@ -19164,14 +19164,14 @@ IL_001b:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		V_1 = 0;
 		goto IL_0040;
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:744>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:744>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_13 = ___0_array;
 		int32_t L_14 = ___1_sourceIndex;
 		int32_t L_15 = V_1;
@@ -19181,14 +19181,14 @@ IL_0025:
 		int32_t L_18 = V_1;
 		NullCheck(L_16);
 		((  void (*) (Il2CppFullySharedGenericAny*, Il2CppFullySharedGenericAny*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(((Il2CppFullySharedGenericAny*)(L_13)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_14, L_15))))), ((Il2CppFullySharedGenericAny*)(L_16)->GetAddressAt(static_cast<il2cpp_array_size_t>(((int32_t)il2cpp_codegen_add(L_17, L_18))))), il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		int32_t L_19 = V_1;
 		V_1 = ((int32_t)il2cpp_codegen_add(L_19, 1));
 	}
 
 IL_0040:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:743>
 		int32_t L_20 = V_1;
 		int32_t L_21 = ___3_count;
 		if ((((int32_t)L_20) < ((int32_t)L_21)))
@@ -19202,20 +19202,20 @@ IL_0040:
 
 IL_0045:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:763>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:763>
 		int32_t L_22 = V_0;
 		V_2 = ((int32_t)il2cpp_codegen_subtract(L_22, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:768>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:768>
 		int32_t L_23 = ___2_destinationIndex;
 		V_3 = L_23;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		V_4 = 0;
 		goto IL_0096;
 	}
 
 IL_0050:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:773>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:773>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_24 = ___0_array;
 		int32_t L_25 = V_3;
 		NullCheck(L_24);
@@ -19223,7 +19223,7 @@ IL_0050:
 		int32_t L_27 = ___1_sourceIndex;
 		NullCheck(L_26);
 		((  void (*) (Il2CppFullySharedGenericAny*, Il2CppFullySharedGenericAny*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(((Il2CppFullySharedGenericAny*)(L_24)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_25))), ((Il2CppFullySharedGenericAny*)(L_26)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_27))), il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:777>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:777>
 		int32_t L_28 = ___2_destinationIndex;
 		int32_t L_29 = ___1_sourceIndex;
 		if ((((int32_t)L_28) <= ((int32_t)L_29)))
@@ -19232,11 +19232,11 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:780>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:780>
 		int32_t L_30 = V_3;
 		int32_t L_31 = ___3_count;
 		V_3 = ((int32_t)il2cpp_codegen_subtract(L_30, L_31));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:781>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:781>
 		int32_t L_32 = V_3;
 		int32_t L_33 = ___1_sourceIndex;
 		if ((((int32_t)L_32) >= ((int32_t)L_33)))
@@ -19245,7 +19245,7 @@ IL_0050:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:782>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:782>
 		int32_t L_34 = ___2_destinationIndex;
 		int32_t L_35 = ___3_count;
 		int32_t L_36 = ___1_sourceIndex;
@@ -19259,11 +19259,11 @@ IL_0050:
 
 IL_007e:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:787>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:787>
 		int32_t L_39 = V_3;
 		int32_t L_40 = ___3_count;
 		V_3 = ((int32_t)il2cpp_codegen_add(L_39, L_40));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:788>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:788>
 		int32_t L_41 = V_3;
 		int32_t L_42 = ___1_sourceIndex;
 		int32_t L_43 = ___3_count;
@@ -19273,7 +19273,7 @@ IL_007e:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:789>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:789>
 		int32_t L_44 = ___2_destinationIndex;
 		int32_t L_45 = V_3;
 		int32_t L_46 = ___1_sourceIndex;
@@ -19283,14 +19283,14 @@ IL_007e:
 
 IL_0090:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		int32_t L_48 = V_4;
 		V_4 = ((int32_t)il2cpp_codegen_add(L_48, 1));
 	}
 
 IL_0096:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:769>
 		int32_t L_49 = V_4;
 		int32_t L_50 = V_2;
 		if ((((int32_t)L_49) < ((int32_t)L_50)))
@@ -19299,11 +19299,11 @@ IL_0096:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:793>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:793>
 		return;
 	}
 }
-// Method Definition Index: 30958
+// Method Definition Index: 30963
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_PutAtIfNotSet_TisIl2CppFullySharedGenericAny_m9CA0B149F2A0CEE8AF1993EF155837D36898919D_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** ___0_array, int32_t ___1_index, Func_1_tBB8824FA8746333BFFF3AB3CE4A41B58450AF431* ___2_valueFn, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19314,7 +19314,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_PutAtIfNotSet_TisIl2CppFull
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_t80E2FFBDEA5223E1DBD4630108646FEADA581176);
 	memset(V_0, 0, SizeOf_TValue_t80E2FFBDEA5223E1DBD4630108646FEADA581176);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:421>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:421>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_0 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = *(L_0);
 		int32_t L_2;
@@ -19326,7 +19326,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_PutAtIfNotSet_TisIl2CppFull
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:422>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:422>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_4 = ___0_array;
 		int32_t L_5 = ___1_index;
 		((  void (*) (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC**, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_4, ((int32_t)il2cpp_codegen_add(L_5, 1)), il2cpp_rgctx_method(method->rgctx_data, 1));
@@ -19334,7 +19334,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_PutAtIfNotSet_TisIl2CppFull
 
 IL_0015:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:424>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:424>
 		EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* L_6;
 		L_6 = ((  EqualityComparer_1_t974B6EF56BCA01CA6AD3434C04A3F054C43783CC* (*) (const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(il2cpp_rgctx_method(method->rgctx_data, 2));
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_7 = ___0_array;
@@ -19354,7 +19354,7 @@ IL_0015:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:425>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:425>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC** L_14 = ___0_array;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_15 = *(L_14);
 		int32_t L_16 = ___1_index;
@@ -19368,11 +19368,11 @@ IL_0015:
 
 IL_0040:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:426>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:426>
 		return;
 	}
 }
-// Method Definition Index: 30949
+// Method Definition Index: 30954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m18F287528E2007346B9E9B721D3A51A2EE2B005B (NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* ___0_array, int32_t ___1_newSize, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19390,12 +19390,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisUInt64_t8F12534CC
 	void* G_B10_2 = NULL;
 	void* G_B10_3 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:235>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:235>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_LENGTH((L_0)->___m_Length);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:236>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:236>
 		int32_t L_2 = V_0;
 		int32_t L_3 = ___1_newSize;
 		if ((!(((uint32_t)L_2) == ((uint32_t)L_3))))
@@ -19404,13 +19404,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisUInt64_t8F12534CC
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:237>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:237>
 		return;
 	}
 
 IL_000c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:239>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:239>
 		int32_t L_4 = ___1_newSize;
 		if (L_4)
 		{
@@ -19418,7 +19418,7 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:241>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:241>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_5 = ___0_array;
 		bool L_6;
 		L_6 = NativeArray_1_get_IsCreated_mEB87E39B53D707EB3D802BD45DAA8C734FAB6AF2_inline(L_5, NULL);
@@ -19428,27 +19428,27 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:242>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:242>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_7 = ___0_array;
 		NativeArray_1_Dispose_m5CBF60E97954A416106547EF28316741B674D253(L_7, il2cpp_rgctx_method(method->rgctx_data, 2));
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:243>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:243>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_8 = ___0_array;
 		il2cpp_codegen_initobj(L_8, sizeof(NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:244>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:244>
 		return;
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:247>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:247>
 		int32_t L_9 = ___1_newSize;
 		int32_t L_10 = ___2_allocator;
 		NativeArray_1__ctor_mA8531DC1B7696C5771660F84BEFAAD1B126030D1((&V_1), L_9, L_10, 1, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:248>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:248>
 		int32_t L_11 = V_0;
 		if (!L_11)
 		{
@@ -19456,8 +19456,8 @@ IL_0025:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:251>
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:252>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:251>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:252>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B L_12 = V_1;
 		void* L_13;
 		L_13 = NativeArrayUnsafeUtility_GetUnsafePtr_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m136921F8DC97C45707B27ABA238A7FBE80AFEBD0_inline(L_12, NULL);
@@ -19502,22 +19502,22 @@ IL_0050:
 	{
 		int64_t L_22 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(G_B10_1, G_B10_0)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(G_B10_3, G_B10_2, L_22, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:253>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:253>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_23 = ___0_array;
 		NativeArray_1_Dispose_m5CBF60E97954A416106547EF28316741B674D253(L_23, il2cpp_rgctx_method(method->rgctx_data, 2));
 	}
 
 IL_005d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:255>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:255>
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B* L_24 = ___0_array;
 		NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B L_25 = V_1;
 		*(NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B*)L_24 = L_25;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:256>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:256>
 		return;
 	}
 }
-// Method Definition Index: 30949
+// Method Definition Index: 30954
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisIl2CppFullySharedGenericStruct_m8CBA4585E072FC19FA97B9185B76F96FB04CADC2_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* ___0_array, int32_t ___1_newSize, int32_t ___2_allocator, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19535,12 +19535,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisIl2CppFullyShared
 	void* G_B10_2 = NULL;
 	void* G_B10_3 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:235>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:235>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_0 = ___0_array;
 		int32_t L_1;
 		L_1 = ((  int32_t (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)))(L_0, NULL);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:236>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:236>
 		int32_t L_2 = V_0;
 		int32_t L_3 = ___1_newSize;
 		if ((!(((uint32_t)L_2) == ((uint32_t)L_3))))
@@ -19549,13 +19549,13 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Resize_TisIl2CppFullyShared
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:237>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:237>
 		return;
 	}
 
 IL_000c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:239>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:239>
 		int32_t L_4 = ___1_newSize;
 		if (L_4)
 		{
@@ -19563,7 +19563,7 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:241>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:241>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_5 = ___0_array;
 		bool L_6;
 		L_6 = ((  bool (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(L_5, NULL);
@@ -19573,27 +19573,27 @@ IL_000c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:242>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:242>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_7 = ___0_array;
 		((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_7, il2cpp_rgctx_method(method->rgctx_data, 2));
 	}
 
 IL_001d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:243>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:243>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_8 = ___0_array;
 		il2cpp_codegen_initobj(L_8, sizeof(NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:244>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:244>
 		return;
 	}
 
 IL_0025:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:247>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:247>
 		int32_t L_9 = ___1_newSize;
 		int32_t L_10 = ___2_allocator;
 		((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, int32_t, int32_t, int32_t, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 3)))((&V_1), L_9, L_10, 1, il2cpp_rgctx_method(method->rgctx_data, 3));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:248>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:248>
 		int32_t L_11 = V_0;
 		if (!L_11)
 		{
@@ -19601,8 +19601,8 @@ IL_0025:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:251>
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:252>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:251>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:252>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_12 = V_1;
 		void* L_13;
 		L_13 = ((  void* (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 4)))(L_12, NULL);
@@ -19647,22 +19647,22 @@ IL_0050:
 	{
 		int64_t L_22 = (il2cpp_codegen_conv<int64_t,int32_t,int32_t,false,false>(((int32_t)il2cpp_codegen_multiply(G_B10_1, G_B10_0)),NULL));
 		UnsafeUtility_MemCpy_m5CEA91ACDADC522E584AE3A2AB2B0B74393A9177(G_B10_3, G_B10_2, L_22, NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:253>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:253>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_23 = ___0_array;
 		((  void (*) (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)))(L_23, il2cpp_rgctx_method(method->rgctx_data, 2));
 	}
 
 IL_005d:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:255>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:255>
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* L_24 = ___0_array;
 		NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 L_25 = V_1;
 		*(NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18*)L_24 = L_25;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:256>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:256>
 		return;
 	}
 }
-// Method Definition Index: 30973
+// Method Definition Index: 30978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ArrayHelpers_Select_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_TisIl2CppSharedGenericObject_mB69DBE402DE0A4A65223BE5F1AD2C6F15FDE3365_gshared (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ___0_array, Func_2_tDAEC9671C704C3E23EF9651712FCCA0F3C1BDE3B* ___1_converter, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19670,7 +19670,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED
 	__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -19678,29 +19678,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
 		return (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
 		int32_t L_3 = V_0;
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_4 = (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)(__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		V_2 = 0;
 		goto IL_002c;
 	}
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_5 = V_1;
 		int32_t L_6 = V_2;
 		Func_2_tDAEC9671C704C3E23EF9651712FCCA0F3C1BDE3B* L_7 = ___1_converter;
@@ -19714,14 +19714,14 @@ IL_0014:
 		L_12 = Func_2_Invoke_m0B2454FA47AA37FEEC2DD61C2B5F00B6A14DB99A_inline(L_7, L_11, NULL);
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (Il2CppSharedGenericObject*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_13 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_14 = V_2;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) < ((int32_t)L_15)))
@@ -19730,12 +19730,12 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_16 = V_1;
 		return L_16;
 	}
 }
-// Method Definition Index: 30973
+// Method Definition Index: 30978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* ArrayHelpers_Select_TisIl2CppSharedGenericObject_TisInternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735_m311752EEB5BE8723D3EF74CBC861EF8126F2C865_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, Func_2_t4C195488A5D792CBE75E9F42017C517B156FB938* ___1_converter, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19743,7 +19743,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 	InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -19751,29 +19751,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR InternedStringU5BU5D_t0B851758733FC0B118D84BE
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
 		return (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
 		int32_t L_3 = V_0;
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_4 = (InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)(InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		V_2 = 0;
 		goto IL_002c;
 	}
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_5 = V_1;
 		int32_t L_6 = V_2;
 		Func_2_t4C195488A5D792CBE75E9F42017C517B156FB938* L_7 = ___1_converter;
@@ -19787,14 +19787,14 @@ IL_0014:
 		L_12 = Func_2_Invoke_m8B551097217DFF5F72DACB7AA2A8BD5C739B7539_inline(L_7, L_11, NULL);
 		NullCheck(L_5);
 		(L_5)->SetAt(static_cast<il2cpp_array_size_t>(L_6), (InternedString_t8D62A48CB7D85AAE9CFCCCFB0A77AC2844905735)L_12);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_13 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_14 = V_2;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) < ((int32_t)L_15)))
@@ -19803,12 +19803,12 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
 		InternedStringU5BU5D_t0B851758733FC0B118D84BE83AED10A0404C18D5* L_16 = V_1;
 		return L_16;
 	}
 }
-// Method Definition Index: 30973
+// Method Definition Index: 30978
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ArrayHelpers_Select_TisIl2CppFullySharedGenericAny_TisIl2CppFullySharedGenericAny_m31C87EB0D65B4CCB839C666E4559C64FAF3CA33D_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, Func_2_t7F5F5324CE2DDB7001B68FFE29A5D9F907139FB0* ___1_converter, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19820,7 +19820,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 	__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* V_1 = NULL;
 	int32_t V_2 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:695>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		if (L_0)
 		{
@@ -19828,29 +19828,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR __Il2CppFullySharedGenericTypeU5BU5D_tCAB6D06
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:696>
 		return (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)NULL;
 	}
 
 IL_0005:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:698>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_1 = ___0_array;
 		NullCheck(L_1);
 		int32_t L_2 = (il2cpp_codegen_conv<int32_t,int64_t,int64_t,false,false>((((RuntimeArray*)L_1)->max_length),NULL));
 		V_0 = L_2;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:699>
 		int32_t L_3 = V_0;
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_4 = (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)(__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC*)SZArrayNew(il2cpp_rgctx_data(method->rgctx_data, 0), (uint32_t)L_3);
 		V_1 = L_4;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		V_2 = 0;
 		goto IL_002c;
 	}
 
 IL_0014:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:702>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_5 = V_1;
 		int32_t L_6 = V_2;
 		Func_2_t7F5F5324CE2DDB7001B68FFE29A5D9F907139FB0* L_7 = ___1_converter;
@@ -19864,14 +19864,14 @@ IL_0014:
 		NullCheck(L_5);
 		il2cpp_codegen_memcpy((L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)), L_12, SizeOf_TNew_t0CE8CF259308EF7AA6D44FD07826A1540BA7555D);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 3), (void**)(L_5)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_6)), (void*)L_12);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_13 = V_2;
 		V_2 = ((int32_t)il2cpp_codegen_add(L_13, 1));
 	}
 
 IL_002c:
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:701>
 		int32_t L_14 = V_2;
 		int32_t L_15 = V_0;
 		if ((((int32_t)L_14) < ((int32_t)L_15)))
@@ -19880,36 +19880,36 @@ IL_002c:
 		}
 	}
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:704>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_16 = V_1;
 		return L_16;
 	}
 }
-// Method Definition Index: 30974
+// Method Definition Index: 30979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Swap_TisIl2CppSharedGenericObject_m69390B10A044256D7D2BD4CC8E4C962BED3A1420_gshared (Il2CppSharedGenericObject** ___0_first, Il2CppSharedGenericObject** ___1_second, const RuntimeMethod* method) 
 {
 	Il2CppSharedGenericObject* V_0 = NULL;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:709>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:709>
 		Il2CppSharedGenericObject** L_0 = ___0_first;
 		Il2CppSharedGenericObject* L_1 = (*(Il2CppSharedGenericObject**)L_0);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:710>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:710>
 		Il2CppSharedGenericObject** L_2 = ___0_first;
 		Il2CppSharedGenericObject** L_3 = ___1_second;
 		Il2CppSharedGenericObject* L_4 = (*(Il2CppSharedGenericObject**)L_3);
 		*(Il2CppSharedGenericObject**)L_2 = L_4;
 		Il2CppCodeGenWriteBarrier((void**)(Il2CppSharedGenericObject**)L_2, (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:711>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:711>
 		Il2CppSharedGenericObject** L_5 = ___1_second;
 		Il2CppSharedGenericObject* L_6 = V_0;
 		*(Il2CppSharedGenericObject**)L_5 = L_6;
 		Il2CppCodeGenWriteBarrier((void**)(Il2CppSharedGenericObject**)L_5, (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:712>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:712>
 		return;
 	}
 }
-// Method Definition Index: 30974
+// Method Definition Index: 30979
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Swap_TisIl2CppFullySharedGenericAny_mFD6379496AFF06FEA77AE92F9F19FB56F34C7B2F_fshared (Il2CppFullySharedGenericAny* ___0_first, Il2CppFullySharedGenericAny* ___1_second, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -19920,30 +19920,30 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_Swap_TisIl2CppFullySharedGe
 	Il2CppFullySharedGenericAny V_0 = alloca(SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 	memset(V_0, 0, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:709>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:709>
 		Il2CppFullySharedGenericAny* L_0 = ___0_first;
 		il2cpp_codegen_memcpy(L_1, L_0, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 		il2cpp_codegen_memcpy(V_0, L_1, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:710>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:710>
 		Il2CppFullySharedGenericAny* L_2 = ___0_first;
 		Il2CppFullySharedGenericAny* L_3 = ___1_second;
 		il2cpp_codegen_memcpy(L_4, L_3, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 		il2cpp_codegen_memcpy((Il2CppFullySharedGenericAny*)L_2, L_4, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 0), (void**)(Il2CppFullySharedGenericAny*)L_2, (void*)L_4);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:711>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:711>
 		Il2CppFullySharedGenericAny* L_5 = ___1_second;
 		il2cpp_codegen_memcpy(L_6, V_0, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 		il2cpp_codegen_memcpy((Il2CppFullySharedGenericAny*)L_5, L_6, SizeOf_TValue_tB7901B7EA7EAB8CB267BE252D8ED8682211D43B2);
 		Il2CppCodeGenWriteBarrierForClass(il2cpp_rgctx_data(method->rgctx_data, 0), (void**)(Il2CppFullySharedGenericAny*)L_5, (void*)L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:712>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:712>
 		return;
 	}
 }
-// Method Definition Index: 30977
+// Method Definition Index: 30982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m79024000A16161EF127B29BDD5CEE41E81BD7DB5 (SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
 		SingleU5BU5D_t89DEFE97BCEDB5857010E79ECE0F52CF6E93B87C* L_0 = ___0_array;
 		int32_t L_1 = ___1_index1;
 		NullCheck(L_0);
@@ -19951,39 +19951,39 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisSingle_t453
 		int32_t L_3 = ___2_index2;
 		NullCheck(L_2);
 		MemoryHelpers_Swap_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m472A2788ACBEB47C0E88A41DCF150AD9DFB88B13(((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1))), ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
 		return;
 	}
 }
-// Method Definition Index: 30978
+// Method Definition Index: 30983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m640045697F1A6F2BD8DE3B91C7F66A01A2B0617D (NativeArray_1_t07975297AD7F7512193094A7C0703BA872EF7A7B ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	uint64_t V_0 = 0;
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:816>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:816>
 		int32_t L_0 = ___1_index1;
 		uint64_t L_1;
 		L_1 = IL2CPP_NATIVEARRAY_GET_ITEM(uint64_t, ((&___0_array))->___m_Buffer, L_0);
 		V_0 = L_1;
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:817>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:817>
 		int32_t L_2 = ___1_index1;
 		int32_t L_3 = ___2_index2;
 		uint64_t L_4;
 		L_4 = IL2CPP_NATIVEARRAY_GET_ITEM(uint64_t, ((&___0_array))->___m_Buffer, L_3);
 		IL2CPP_NATIVEARRAY_SET_ITEM(uint64_t, ((&___0_array))->___m_Buffer, L_2, (L_4));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:818>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:818>
 		int32_t L_5 = ___2_index2;
 		uint64_t L_6 = V_0;
 		IL2CPP_NATIVEARRAY_SET_ITEM(uint64_t, ((&___0_array))->___m_Buffer, L_5, (L_6));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:819>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:819>
 		return;
 	}
 }
-// Method Definition Index: 30977
+// Method Definition Index: 30982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppSharedGenericObject_m934E7DB46024F984798C91F3034ADFACE28D9136_gshared (__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
 		__CanonU5BU5D_tFF96AE6C231BB36A6CEE54CEEB72ED8E90201979* L_0 = ___0_array;
 		int32_t L_1 = ___1_index1;
 		NullCheck(L_0);
@@ -19991,11 +19991,11 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppShare
 		int32_t L_3 = ___2_index2;
 		NullCheck(L_2);
 		MemoryHelpers_Swap_TisIl2CppSharedGenericObject_m4AE60E563C890272A147AF52C96CC344CB64A045(((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1))), ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
 		return;
 	}
 }
-// Method Definition Index: 30978
+// Method Definition Index: 30983
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppFullySharedGenericStruct_m0B01A34B30BEA683D319F3AEC4F2ABEFB36CBE55_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -20006,29 +20006,29 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppFully
 	Il2CppFullySharedGenericStruct V_0 = alloca(SizeOf_TValue_t456139F8923B774FEB6894E13380AACFB8CAE704);
 	memset(V_0, 0, SizeOf_TValue_t456139F8923B774FEB6894E13380AACFB8CAE704);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:816>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:816>
 		int32_t L_0 = ___1_index1;
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)), il2cpp_rgctx_method(method->rgctx_data, 0), (&___0_array), L_0, (Il2CppFullySharedGenericStruct*)L_1);
 		il2cpp_codegen_memcpy(V_0, L_1, SizeOf_TValue_t456139F8923B774FEB6894E13380AACFB8CAE704);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:817>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:817>
 		int32_t L_2 = ___1_index1;
 		int32_t L_3 = ___2_index2;
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericStruct* >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 0)), il2cpp_rgctx_method(method->rgctx_data, 0), (&___0_array), L_3, (Il2CppFullySharedGenericStruct*)L_4);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)), il2cpp_rgctx_method(method->rgctx_data, 2), (&___0_array), L_2, L_4);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:818>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:818>
 		int32_t L_5 = ___2_index2;
 		il2cpp_codegen_memcpy(L_6, V_0, SizeOf_TValue_t456139F8923B774FEB6894E13380AACFB8CAE704);
 		InvokerActionInvoker2< int32_t, Il2CppFullySharedGenericStruct >::Invoke(il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 2)), il2cpp_rgctx_method(method->rgctx_data, 2), (&___0_array), L_5, L_6);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:819>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:819>
 		return;
 	}
 }
-// Method Definition Index: 30977
+// Method Definition Index: 30982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppFullySharedGenericAny_m2F6256AA7F2819350B27A391AF0D2AF5A92C870E_fshared (__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
 		__Il2CppFullySharedGenericTypeU5BU5D_tCAB6D060972DD49223A834B7EEFEB9FE2D003BEC* L_0 = ___0_array;
 		int32_t L_1 = ___1_index1;
 		NullCheck(L_0);
@@ -20036,15 +20036,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisIl2CppFully
 		int32_t L_3 = ___2_index2;
 		NullCheck(L_2);
 		((  void (*) (Il2CppFullySharedGenericAny*, Il2CppFullySharedGenericAny*, const RuntimeMethod*))il2cpp_codegen_get_direct_method_pointer(il2cpp_rgctx_method(method->rgctx_data, 1)))(((Il2CppFullySharedGenericAny*)(L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1))), ((Il2CppFullySharedGenericAny*)(L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3))), il2cpp_rgctx_method(method->rgctx_data, 1));
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
 		return;
 	}
 }
-// Method Definition Index: 30977
+// Method Definition Index: 30982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisStateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_m111038549FCC72273B6E08D89A613E69C67FB324 (StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
 		StateChangeMonitorListenerU5BU5D_t31B0C40E304DCE06EE32546D2B840D829208ABB5* L_0 = ___0_array;
 		int32_t L_1 = ___1_index1;
 		NullCheck(L_0);
@@ -20052,15 +20052,15 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisStateChange
 		int32_t L_3 = ___2_index2;
 		NullCheck(L_2);
 		MemoryHelpers_Swap_TisStateChangeMonitorListener_tB4DF9E5041A278FB15B9D5F5E9E08361A08A56BE_mF87D059D3DCE35C470BFE7456378B25B3D60CDBE(((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1))), ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
 		return;
 	}
 }
-// Method Definition Index: 30977
+// Method Definition Index: 30982
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisBitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C_m0CF61CB6B0B97ABF6F482A9C7CED27838A4DCB45 (BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* ___0_array, int32_t ___1_index1, int32_t ___2_index2, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:810>
 		BitRegionU5BU5D_t6D477477F7EB84242BA07FA65BC1BD6DA74A3D39* L_0 = ___0_array;
 		int32_t L_1 = ___1_index1;
 		NullCheck(L_0);
@@ -20068,12 +20068,12 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void ArrayHelpers_SwapElements_TisBitRegion_t
 		int32_t L_3 = ___2_index2;
 		NullCheck(L_2);
 		MemoryHelpers_Swap_TisBitRegion_tFE885CE2CC6C0287CF86BF59672C19D86D8DFC4C_m5369E0941EA8758C2EF953CB3FB7D280732A7C28(((L_0)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_1))), ((L_2)->GetAddressAt(static_cast<il2cpp_array_size_t>(L_3))), NULL);
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ArrayHelpers.cs:811>
 		return;
 	}
 }
-// Method Definition Index: 35715
-// Method Definition Index: 35715
+// Method Definition Index: 35728
+// Method Definition Index: 35728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppSharedGenericObject_mCF8DDCFCAE3EB7DF0685C3D6A1C6742E86867EBD_gshared (Il2CppSharedGenericObject* ___0_expected, Il2CppSharedGenericObject* ___1_actual, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20092,7 +20092,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppSharedGenericOb
 		return;
 	}
 }
-// Method Definition Index: 35715
+// Method Definition Index: 35728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppFullySharedGenericAny_mCDBDA95F2C978F51D211512CB608CDF5B5628FBA_fshared (Il2CppFullySharedGenericAny ___0_expected, Il2CppFullySharedGenericAny ___1_actual, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20114,7 +20114,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppFullySharedGene
 		return;
 	}
 }
-// Method Definition Index: 35715
+// Method Definition Index: 35728
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m07B69836A8997A6667CDE37A19A9B07F437E8493_gshared (int32_t ___0_expected, int32_t ___1_actual, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20133,7 +20133,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_Tis__Il2CppInt32Enum_tE5
 		return;
 	}
 }
-// Method Definition Index: 35716
+// Method Definition Index: 35729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m1C7D690BD2B4127279886CDD4F1201F22D1BB81E (int32_t ___0_expected, int32_t ___1_actual, String_t* ___2_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20155,8 +20155,8 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisInt32_t680FF22E76F6EF
 		return;
 	}
 }
-// Method Definition Index: 35716
-// Method Definition Index: 35716
+// Method Definition Index: 35729
+// Method Definition Index: 35729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppSharedGenericObject_m53ACD2A5A433B966AFAF0B5B6E45E7670BC5A645_gshared (Il2CppSharedGenericObject* ___0_expected, Il2CppSharedGenericObject* ___1_actual, String_t* ___2_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20178,7 +20178,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppSharedGenericOb
 		return;
 	}
 }
-// Method Definition Index: 35716
+// Method Definition Index: 35729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppFullySharedGenericAny_m0F394E700B5869B9BB20B6ED32461F1F56B870DA_fshared (Il2CppFullySharedGenericAny ___0_expected, Il2CppFullySharedGenericAny ___1_actual, String_t* ___2_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20203,7 +20203,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppFullySharedGene
 		return;
 	}
 }
-// Method Definition Index: 35716
+// Method Definition Index: 35729
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m31FCED152D2DE8FADA7BD7DD5FA19773E3E7129D_gshared (int32_t ___0_expected, int32_t ___1_actual, String_t* ___2_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20225,7 +20225,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_Tis__Il2CppInt32Enum_tE5
 		return;
 	}
 }
-// Method Definition Index: 35717
+// Method Definition Index: 35730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m04ACFE4F71542BDEBDA568DBACA386E56AE71486 (int32_t ___0_expected, int32_t ___1_actual, String_t* ___2_message, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20298,8 +20298,8 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 35717
-// Method Definition Index: 35717
+// Method Definition Index: 35730
+// Method Definition Index: 35730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppSharedGenericObject_m7610CEB0C7FD3E92CC1D8AD485E58A61B4BECBCB_gshared (Il2CppSharedGenericObject* ___0_expected, Il2CppSharedGenericObject* ___1_actual, String_t* ___2_message, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20369,7 +20369,7 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 35717
+// Method Definition Index: 35730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_TisIl2CppFullySharedGenericAny_m61C4BE5E4D8C4E643FEF0B1A04B51A9EC6636229_fshared (Il2CppFullySharedGenericAny ___0_expected, Il2CppFullySharedGenericAny ___1_actual, String_t* ___2_message, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20450,7 +20450,7 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 35717
+// Method Definition Index: 35730
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_AreEqual_Tis__Il2CppInt32Enum_tE5E90BB5D60D5281C33DB29D9DCBD70D5E2E1F7B_m1A1250783E324297D2A74E973B56CE52945775D7_gshared (int32_t ___0_expected, int32_t ___1_actual, String_t* ___2_message, RuntimeObject* ___3_comparer, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20523,7 +20523,7 @@ IL_005a:
 		return;
 	}
 }
-// Method Definition Index: 35722
+// Method Definition Index: 35735
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNotNull_TisIl2CppSharedGenericObject_m0A85585E00CD4BC9B649E72630F685A145E90765_gshared (Il2CppSharedGenericObject* ___0_value, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20541,7 +20541,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNotNull_TisIl2CppSharedGenericO
 		return;
 	}
 }
-// Method Definition Index: 35723
+// Method Definition Index: 35736
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNotNull_TisIl2CppSharedGenericObject_m955F3178A0FAAAC07C8029B85CBDB4DE65AC0A61_gshared (Il2CppSharedGenericObject* ___0_value, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20603,7 +20603,7 @@ IL_0047:
 		return;
 	}
 }
-// Method Definition Index: 35719
+// Method Definition Index: 35732
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNull_TisIl2CppSharedGenericObject_mFA9C5D5F27978CEEE20C03464EDC373A22A86026_gshared (Il2CppSharedGenericObject* ___0_value, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20621,7 +20621,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNull_TisIl2CppSharedGenericObje
 		return;
 	}
 }
-// Method Definition Index: 35720
+// Method Definition Index: 35733
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR void Assert_IsNull_TisIl2CppSharedGenericObject_m20BA4B8FF59E76850C490945432E7C0FD8F8D830_gshared (Il2CppSharedGenericObject* ___0_value, String_t* ___1_message, const RuntimeMethod* method) 
 {
 	if (!il2cpp_rgctx_is_initialized(method))
@@ -20683,7 +20683,7 @@ IL_0047:
 		return;
 	}
 }
-// Method Definition Index: 60132
+// Method Definition Index: 60145
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* AssetBundle_LoadAsset_TisIl2CppSharedGenericObject_m90AD270A58E231FE31AFC1BDFBF7525914BDF054_gshared (AssetBundle_tB38418819A49060CD738CB21541649340F082943* __this, String_t* ___0_name, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -20700,7 +20700,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* AssetBundle_LoadAs
 		return ((Il2CppSharedGenericObject*)Castclass((RuntimeObject*)L_3, il2cpp_rgctx_data(method->rgctx_data, 1)));
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t81F55263465517B73C455D3400CF67B4BADD85CF AsyncGPUReadbackRequest_GetData_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_mC365851AEF03CCC25905B4A8808B40AB3969C136 (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -20787,7 +20787,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tA833EB7E3E1C9AF82C37976AD964B8D4BAC38B2C AsyncGPUReadbackRequest_GetData_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_m0C8174219607025AE80D610B1767D0C69AB524CE (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -20874,7 +20874,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t3848EE4B6647317212A754634DE6DBC90B99FBEF AsyncGPUReadbackRequest_GetData_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_mCD520E10A2FF9A6B23B92761C1E60AE9793DC1C9 (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -20961,7 +20961,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t453E3DEA4CC9F1056F24E417C3308C35174BC184 AsyncGPUReadbackRequest_GetData_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_m46FBC3E19D2E01D157ACC4FCDC682119194792E0 (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21048,7 +21048,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 AsyncGPUReadbackRequest_GetData_TisIl2CppFullySharedGenericStruct_m785CA6B68B6527258558130B5F81B345AE654EF0_fshared (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -21136,7 +21136,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35751
+// Method Definition Index: 35764
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR NativeArray_1_t7F596E9F9A3A5816F1D8EAA1AA2D1E3AF09C0489 AsyncGPUReadbackRequest_GetData_TisHitEntry_tB5C47A91F398525506E16A47748007BC0EF8FD4C_m7FC5266C2B8B12DAEA3238947CB3909E43901694 (AsyncGPUReadbackRequest_t6A735D3E0F1DEF8F43EBD0E6FE550FAE564519C7* __this, int32_t ___0_layer, const RuntimeMethod* method) 
 {
 	int32_t V_0 = 0;
@@ -21223,7 +21223,7 @@ IL_0049:
 		return L_20;
 	}
 }
-// Method Definition Index: 35763
+// Method Definition Index: 35776
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR AsyncRequestNativeArrayData_tF7EA8207508AB7275CC8571CCAE60492A9741505 AsyncRequestNativeArrayData_CreateAndCheckAccess_TisIl2CppFullySharedGenericStruct_mFFDBF039D6B49C2B62C846E87304EBB8D7C0E49D_fshared (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_array, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -21327,7 +21327,7 @@ IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Task_1_tDF1FF540D7D2248A08580387A39717B7FB7A9
 		return L_2;
 	}
 }
-// Method Definition Index: 34322
+// Method Definition Index: 34327
 IL2CPP_EXTERN_C IL2CPP_METHOD_ATTR Il2CppSharedGenericObject* AttributeHelperEngine_GetCustomAttributeOfType_TisIl2CppSharedGenericObject_mE7C17681F60005EB6A86B147D267540896EAFE09_gshared (Type_t* ___0_klass, const RuntimeMethod* method) 
 {
 	il2cpp_rgctx_method_init(method);
@@ -31660,20 +31660,20 @@ IL_00f2:
 		return;
 	}
 }
-// Method Definition Index: 27108
+// Method Definition Index: 27112
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t InputControlList_1_get_Count_m19099CE7C73A2530550CFB9E2FCFD453915AFA88_gshared_inline (InputControlList_1_t84F2DA44C9BD66500A2844A168208BD391B51BF4* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Controls/InputControlList.cs:58>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Controls/InputControlList.cs:58>
 		int32_t L_0 = __this->___m_Count;
 		return L_0;
 	}
 }
-// Method Definition Index: 31328
+// Method Definition Index: 31333
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t ReadOnlyArray_1_get_Count_m62C68097BC568BB0615B56865FDD0C504C545261_fshared_inline (ReadOnlyArray_1_t05523F7AEBC3651CD21006CE14CC962381C6143B* __this, const RuntimeMethod* method) 
 {
 	{
-		//<source_info:./Library/PackageCache/com.unity.inputsystem@2436e68c60c4/InputSystem/Runtime/Utilities/ReadOnlyArray.cs:134>
+		//<source_info:./Library/PackageCache/com.unity.inputsystem@9d7289d89f9f/InputSystem/Runtime/Utilities/ReadOnlyArray.cs:134>
 		int32_t L_0 = __this->___m_Length;
 		return L_0;
 	}
@@ -31742,7 +31742,7 @@ IL_0019:
 		return L_4;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_m6C198B51ACD7B8EC62D5E0E75433C12BE9D65A58_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31752,7 +31752,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisU
 		return L_0;
 	}
 }
-// Method Definition Index: 31802
+// Method Definition Index: 31807
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafePtr_TisIl2CppFullySharedGenericStruct_m4AB802D5B1B296D0F976C1E7631699B0C4A4D00F_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
 	{
@@ -31762,7 +31762,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_Ge
 		return L_1;
 	}
 }
-// Method Definition Index: 31803
+// Method Definition Index: 31808
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR void* NativeArrayUnsafeUtility_GetUnsafeReadOnlyPtr_TisIl2CppFullySharedGenericStruct_m13C618FD69BBAB7D8C77632BF8A9116FCD17D234_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18 ___0_nativeArray, const RuntimeMethod* method) 
 {
 	{
@@ -31819,7 +31819,7 @@ IL_0034:
 		return;
 	}
 }
-// Method Definition Index: 31696
+// Method Definition Index: 31701
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR bool NativeArray_1_get_IsCreated_m527A2C3B75C25BFF29D1D9EA88C81172FF4F5A5A_fshared_inline (NativeArray_1_tDB8B8DC66CC8E16ED6D9A8C75D2C1AFC80AC1E18* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31875,7 +31875,7 @@ IL_0019:
 		return L_4;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m97C7D5E5DE74DC60A0ECAA914830BEDF2C46ACAA_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31885,7 +31885,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisB
 		return L_0;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mED481D505BF43CBD96972069EDD4E3509BE84931_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31895,7 +31895,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisI
 		return L_0;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m3E4AF62978F92E52CE242CAC83115C8EA6C850A3_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31905,7 +31905,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisS
 		return L_0;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_mD5B3C428BB4E25A820C242BF663DC5471EFFA654_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31915,7 +31915,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisU
 		return L_0;
 	}
 }
-// Method Definition Index: 31849
+// Method Definition Index: 31854
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisHitEntry_tB5C47A91F398525506E16A47748007BC0EF8FD4C_m8FC609EB5A342A765FCF9943D00FFD8D3D984DEC_inline (const RuntimeMethod* method) 
 {
 	{
@@ -31925,7 +31925,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtility_SizeOf_TisH
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m4A076BF8CCA696A6F3870DD208594E4CC660DCC3_gshared_inline (Enumerator_t6A11FE63188973969841D4B13F1F4D021BCDF090* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31934,7 +31934,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m19810E67B637A3A877880098AE4A499814991A91_inline (Enumerator_t02CD38A297320277736A838E77ADDD6185E9DCBD* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31943,7 +31943,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mAFEF2F92894DEFDE1336AEE03C5D3BC6EB0BFDF5_inline (Enumerator_t7C1888E7670B0BB598477ED601D368B0296B745F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31952,7 +31952,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mBFDA5CF8BD44713105285CABED92689E440F2B9B_inline (Enumerator_tABFB270AC141E565FB4A2352299030FB92BB1B58* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31961,7 +31961,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mCC041B0CC2BA645600E4CB340AE8ABEB68CAE200_inline (Enumerator_tBC542700822D291E0D2BABBE7814E42A93ED5EAE* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31970,7 +31970,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mF7AD50DF850378FB7F40A4B05513D9F506D3482D_inline (Enumerator_t9088FC23F01997F1718A1C16C5317EA0D8788D64* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31979,7 +31979,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mDD6AEAE70523B332674906165BABED12125CF0B0_inline (Enumerator_t7D47CEE5594385EF5CAFF555A27EF450272A8210* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31988,7 +31988,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m34C61C2E196011199D7301725A46DC64EDF456FB_inline (Enumerator_tCC5ED1F73E39E7B14964CBE64F0318FB042AB70D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -31997,7 +31997,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m1E752B432C4D0A7739023F58A13CB62E0ECAE9F4_inline (Enumerator_tB47F44C0354494C310D40DBE5134D136EB22B77C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32006,7 +32006,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m07E2669886B55B6E94309FE2365CB7EB7157F980_inline (Enumerator_t4EFFFB85C3620D0B1C29E3F817701CBB89EDEE55* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32015,7 +32015,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m32941DB97468B3FD7738E8EA76EDFEC347B01799_inline (Enumerator_t1BC64DC5630D00766F0D7E596856131BEFE3727C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32024,7 +32024,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m2FE62C0232D38150B8D6179F0140570DA16480DE_inline (Enumerator_t3648701D3843B13744B06A771CE13CE211422FFA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32033,7 +32033,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m90C4F5D7AF82872EF38E6933D951B81A92F1D195_inline (Enumerator_t7D642C44F9F61CC011E38CB49A73BD0A1C56E56C* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32042,7 +32042,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m9CFB4AE26006B00A090EB97E0AFFCD190D7916D4_inline (Enumerator_tF643BE0D5A76D18176FCE425FA913FF6C100A639* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32051,7 +32051,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m668EFCD6C6CE28C7E1BCF318C6401C7A1E1E76EE_inline (Enumerator_t6EBC20E60FF235EC2930C4A6D91D169B87DDB828* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32060,7 +32060,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m685B308324724C83FC3A172940EC6E97D9DCB02E_inline (Enumerator_t0D1401C0611E0CB7F53B5135FB51B2072C4D7AF3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32069,7 +32069,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mF7493BF25FFB576F597EC12AFFF0E38DD2A775CB_inline (Enumerator_t1761CC40B515D3EEEF28C40678DCB2B504824DC4* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32078,7 +32078,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mF44A7DB3A189032CE7BC54B30FE036F10831816E_inline (Enumerator_tB526A0C6E3C5CF88599CED12CD2666EF3020C4AC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32087,7 +32087,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mD9096CA24C0DA2B0C89BE98B0DBC770DB46FD155_inline (Enumerator_tFBAE9D59349ACFA3D59039D7932C27163387C806* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32096,7 +32096,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mE5AB3BC61EE186FBC26D1C894619FC060431E1DA_inline (Enumerator_tC142E1B25179E73F715775BE4232786AABFAC28B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32105,7 +32105,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m2C927DA0A4DE49E588232FB2F5210002B5BB3F84_inline (Enumerator_t526699C51083C81F479578A07408F02E9732FF3A* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32114,7 +32114,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m8C588FCEF5BB7582EE78147843F48A3157A9419C_inline (Enumerator_t4F9649B9C0982324DB77E993DE590C7CC1D57DDC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32123,7 +32123,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mAF2F69B6568906BB24C34F03331E4276459E6DFC_inline (Enumerator_t3E1D0FA0C8F89E6C5923A41507FF46BAADA33741* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32132,7 +32132,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m05266AF8D5E225A863A3A813B03500D0C92A42D1_inline (Enumerator_tA79504E145BC2C8314CB5C5BB7239F0C97CAF920* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32141,7 +32141,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m1F02FC3082B81F199DDCBD4E3A854F39D3D53993_inline (Enumerator_tD5BB8D99D4AD36C00126D2A84952C966B9B59C0B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32150,7 +32150,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m254743AA936C43C91A8394B9AC24452339E58245_inline (Enumerator_t62D13B65FB9FBBE11AB7B2DFE96092607701D599* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32159,7 +32159,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m654D99A08D18CFF87F7231DF48F64719E0ACB589_inline (Enumerator_tE9EE4DF9A43745316F88F43067EFB6E2392424B3* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32168,7 +32168,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mB1EA60A1B78E08284F3BDD8333254A8A0F91B1E5_inline (Enumerator_tF5225DF0A009D76D18F557B492635DD341CD9348* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32177,7 +32177,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mBB3A34B70F2E80BB02086CE8CA50C7A5FDE0C528_inline (Enumerator_tD665FC5B03B865AE47C9F880B8175F7549E6437B* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32186,7 +32186,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m1B650B4462120EC926E0DF02FB823F627EADDE23_inline (Enumerator_tE83FB1A23D34D7DD711657E8C836DABD8284C104* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32195,7 +32195,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m6E5435FDA9CCF24306E5040CB73E033469C115E6_inline (Enumerator_tC77E529B0507BBC7D768D1BC243F6F134CA1E9CA* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32204,7 +32204,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m49118FEFA8F414E32BFF1184A1552A3910213A16_inline (Enumerator_tA5C0312ACD2E722F088D8B4AF983B5361B91447D* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32213,7 +32213,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m1E72B08262202BA9982C0B707618860AA318B3A5_inline (Enumerator_t03749F3AA5BA90902DCD95A829A5DC18220485E1* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32222,7 +32222,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m265D522DCAF0ED87858703FD17373B201DAE1872_inline (Enumerator_tF85DD383939815B231E1E673DD263BEDB885C7EC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32231,7 +32231,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mA28BCD77B90EFBABF1B5BA3591078B25231BD379_inline (Enumerator_tF85A1CE5F1EF80EEB54867FF4ECBD6D7C58564EC* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32240,7 +32240,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m4E4A7D8764E25CFA2F71A50F8FC93B06B5D0DDDE_inline (Enumerator_t7AF66BBBC3E8C442CFDB484D16F6CAA8EDDA427F* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32249,7 +32249,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mD0CE13C51DD4EC906C311CCBD28A9E7FA3A31327_inline (Enumerator_tCDB03708A0730CA4707905D1557F92353B010836* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32258,7 +32258,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_m0A844B538E75DE36D11B7721B9C097C6499942A7_inline (Enumerator_tB72E3B6271F55B4EC515C3FFFD6E6E623F710E85* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32267,7 +32267,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mBD7D82991D5A5C80B911FFF7E12155CC93523698_inline (Enumerator_tBC7C1FA6A3DF0F80BA9C9449A50A8C5DD6F31184* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32276,7 +32276,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 54625
+// Method Definition Index: 54638
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Current_mC03979A94E4824B89E55767B3A92B50AAD27D0DB_inline (Enumerator_tFA69A1F1152510E19A148FEDCB734FB43F3FD282* __this, const RuntimeMethod* method) 
 {
 	{
@@ -32285,7 +32285,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR RuntimeObject* Enumerator_get_Cur
 		return L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisUInt64_t8F12534CC8FC4B5860F2A2CD1EE79D322E7A41AF_mAA2B8333B77A7410376516B6E13FCC02AEE6A5AC_inline (const RuntimeMethod* method) 
 {
 	{
@@ -32294,7 +32294,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisByte_t94D9231AC217BE4D2E004C4CD32DF6D099EA41A3_m485E79FA6794AD30B29C6414A85A867DF156E5E1_inline (const RuntimeMethod* method) 
 {
 	{
@@ -32303,7 +32303,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisInt32_t680FF22E76F6EFAD4375103CBBFFA0421349384C_mA24CDBA02971DC06DEDE40B17E72F8C262B6B131_inline (const RuntimeMethod* method) 
 {
 	{
@@ -32312,7 +32312,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisSingle_t4530F2FF86FCB0DC29F35385CA1BD21BE294761C_m2379B61902CFDAAAE7E5BE25FDA4BBBBF7E54273_inline (const RuntimeMethod* method) 
 {
 	{
@@ -32321,7 +32321,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisUInt32_t1833D51FFA667B18A5AA4B8D34DE284F8495D29B_m483305F08D432A8FC41A6E11289383D1E2C3E8AE_inline (const RuntimeMethod* method) 
 {
 	{
@@ -32330,7 +32330,7 @@ IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_Siz
 		return (int32_t)L_0;
 	}
 }
-// Method Definition Index: 59048
+// Method Definition Index: 59061
 IL2CPP_MANAGED_FORCE_INLINE IL2CPP_METHOD_ATTR int32_t UnsafeUtilityInternal_SizeOf_TisHitEntry_tB5C47A91F398525506E16A47748007BC0EF8FD4C_m032B3649911FCB2A639A294F25E20D943BDB0B28_inline (const RuntimeMethod* method) 
 {
 	{

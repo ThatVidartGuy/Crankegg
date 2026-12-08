@@ -120,22 +120,16 @@ public class PlayerScript : MonoBehaviour
 
                 Vector3Int newDir = Vector3Int.RoundToInt(transform.position + dir * multiplier);
 
-                if (buildManager.baseGrid.GetTile(newDir))//Basegrid
+                if (buildManager.grid.GetTile(newDir))//Grid
                 {
-                    TileBase tile = buildManager.baseGrid.GetTile(newDir);
+                    TileBase tile = buildManager.grid.GetTile(newDir);
 
                     if (tile.name.Contains("wall")) Rotate(true);
                     else if (tile.name.Contains("kill")) OnSpike(newDir);
                 }
-                else if (buildManager.constructionGrid.GetTile(newDir)) //Constructiongrid
+                else if (buildManager.gameobjGrid.ContainsKey(newDir)) //Gameobj
                 {
-                    TileBase tile = buildManager.constructionGrid.GetTile(newDir);
-
-                    if (tile.name.Contains("wall")) Rotate(true);
-                }
-                else if (buildManager.gameobjBaseGrid.ContainsKey(newDir)) //BaseGameObj
-                {
-                    GameObject obj = buildManager.gameobjBaseGrid[newDir];
+                    GameObject obj = buildManager.gameobjGrid[newDir];
                     ObjectScript script = obj.GetComponent<ObjectScript>();
                     string id = script.id;
 
@@ -152,26 +146,7 @@ public class PlayerScript : MonoBehaviour
                         Avanzar(newDir);
                     }
                 }
-                else if (buildManager.gameobjConstructionGrid.ContainsKey(newDir)) //ConstruccionGameObj
-                {
-                    GameObject obj = buildManager.gameobjConstructionGrid[newDir];
-                    ObjectScript script = obj.GetComponent<ObjectScript>();
-                    string id = script.id;
-
-                    if (id.Contains("portal"))
-                    {
-                        OnPortal(newDir, obj, id);
-                    }
-                    else if (id.Contains("arrow"))
-                    {
-                        OnArrow(newDir, script);
-                    }
-                    else
-                    {
-                        Avanzar(newDir);
-                    }
-                }
-                else //Nada
+                else
                 {
                     Avanzar(newDir);
                 }
@@ -252,13 +227,13 @@ public class PlayerScript : MonoBehaviour
         var lastPos = positions.Count - 1;
         var lastDir = directions.Count - 1;
 
-        if (buildManager.baseGrid.GetTile(positions[lastPos]))
+        if (buildManager.grid.GetTile(positions[lastPos]))
         {
-            TileBase tile = buildManager.baseGrid.GetTile(positions[lastPos]);
+            TileBase tile = buildManager.grid.GetTile(positions[lastPos]);
 
             if (tile.name.Contains("kill"))
             {
-                buildManager.baseGrid.SetTile(positions[lastPos], null);
+                buildManager.grid.SetTile(positions[lastPos], null);
                 puntos--;
                 puntosText.text = puntos + " Tiles";
             }
@@ -385,15 +360,12 @@ public class PlayerScript : MonoBehaviour
     {
         if (gameObj)
         {
-            return !buildManager.baseGrid.GetTile(tile)
-            && !buildManager.constructionGrid.GetTile(tile)
-            && !buildManager.gameobjBaseGrid.ContainsKey(tile)
-            && !buildManager.gameobjConstructionGrid.ContainsKey(tile);
+            return !buildManager.grid.GetTile(tile)
+            && !buildManager.gameobjGrid.ContainsKey(tile);
         }
         else
         {
-            return !buildManager.baseGrid.GetTile(tile)
-            && !buildManager.constructionGrid.GetTile(tile);
+            return !buildManager.grid.GetTile(tile);
         }
     }
     void CreateSpike(Vector3Int tile, bool check)
@@ -401,7 +373,7 @@ public class PlayerScript : MonoBehaviour
         if (check && !CheckIfNotOccupied(tile, true)) return;
 
         Vector3Int pos = Vector3Int.RoundToInt(posToGo);
-        buildManager.baseGrid.SetTile(pos, movementTile);
+        buildManager.grid.SetTile(pos, movementTile);
 
         puntos++;
         puntosText.text = puntos + " Tiles";

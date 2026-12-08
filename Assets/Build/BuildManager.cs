@@ -7,73 +7,43 @@ using UnityEngine.Tilemaps;
 public class BuildManager : MonoBehaviour
 {
     public static BuildManager instance;
-    public Tilemap baseGrid;
-    public Tilemap constructionGrid;
-    [SerializeField]public Dictionary<Vector3Int, GameObject> gameobjBaseGrid;
-    [SerializeField] public Dictionary<Vector3Int, GameObject> gameobjConstructionGrid;
+    public Tilemap grid;
+    [SerializeField]public Dictionary<Vector3Int, GameObject> gameobjGrid;
     public PlayerScript player;
-
-    [Header("Tiles")]
-    public AnimatedTile spike;
-    public bool erasing;
-    public ScriptableObj building;
+    public Tile wall;
     private void Awake()
     {
         instance = this;
     }
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            bool onUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
+        bool onUI = EventSystem.current != null && EventSystem.current.IsPointerOverGameObject();
 
-            if (onUI) return;
+        if (onUI) return;
 
-            var mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
-            var roundedPos = Vector3Int.RoundToInt(mousePos);
-            roundedPos.z = 0;
+        var mousePos = Camera.main.ScreenToWorldPoint(Input.mousePosition);
+        var roundedPos = Vector3Int.RoundToInt(mousePos);
+        roundedPos.z = 0;
 
-            if (erasing) 
+        if (Input.GetMouseButton(0))
+        {   
+            if (!SomethingInPos(roundedPos))
             {
-                if (constructionGrid.GetTile(roundedPos))
-                {
-                    constructionGrid.SetTile(roundedPos, null);
-                }
-                if (gameobjConstructionGrid.ContainsKey(roundedPos))
-                {
-                    var g = gameobjConstructionGrid[roundedPos];
-                    var script = g.GetComponent<ObjectScript>();
-                    if(script.scriptableObj.ammount != -1) script.scriptableObj.ammount++;
-
-                    Destroy(g);
-                    gameobjConstructionGrid.Remove(roundedPos);
-                }
+                grid.SetTile(roundedPos, wall);
             }
-            else if (building != null && !SomethingInPos(roundedPos))
+        }
+        if (Input.GetMouseButton(1))
+        {
+            if (SomethingInPos(roundedPos) && grid.GetTile(roundedPos).name.Contains("crate"))
             {
-                if(building.tile != null)
-                {
-                    constructionGrid.SetTile(roundedPos, building.tile);
-                }
-                else if (building.prefab != null)
-                {
-                    if (building.ammount != -1 && building.ammount <= 0) return;
-
-                    var newObj = Instantiate(building.prefab);
-                    newObj.transform.position = roundedPos;
-                    ObjectScript script = newObj.GetComponent<ObjectScript>();
-                    script.constructed = true;
-                    if (script.scriptableObj.ammount != -1) script.scriptableObj.ammount--;
-                }
+                grid.SetTile(roundedPos, null);
             }
         }
     }
     bool SomethingInPos(Vector3Int pos)
     {
-        return constructionGrid.GetTile(pos)
-            || baseGrid.GetTile(pos)
-            || gameobjBaseGrid.ContainsKey(pos)
-            || gameobjConstructionGrid.ContainsKey(pos)
+        return grid.GetTile(pos)
+            || gameobjGrid.ContainsKey(pos)
             || player.posToGo == pos
             || Vector3Int.RoundToInt(player.transform.position) == pos;
     }
