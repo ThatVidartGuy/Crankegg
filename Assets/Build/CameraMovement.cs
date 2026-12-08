@@ -1,17 +1,25 @@
+using System.Collections;
 using UnityEngine;
-using UnityEngine.InputSystem;
 
 public class CameraMovement : MonoBehaviour
 {
+    [Header("Movement")]
     private Vector3 origen;
     private Vector3 diferencia;
     private Camera cam;
     public bool dragging;
     public float maxX;
     public float maxY;
+
+    [Header("Shake")]
+    public float strenght;
+    public float shakeFade;
+    public float shaking;
+    public Vector3 startPos;
     private void Awake()
     {
         cam = Camera.main;
+        startPos = transform.position;
     }
     private void Update()
     {
@@ -19,7 +27,18 @@ public class CameraMovement : MonoBehaviour
         {
             origen = GetMousePos;
         }
-        //dragging = Input.GetMouseButton(0);
+
+        if(shaking > 0)
+        {
+            shaking = Mathf.Lerp(shaking, 0, shakeFade * Time.deltaTime);
+
+            transform.position = RandomOffset();
+
+            if(shaking <= 0.05f)
+            {
+                shaking = 0;
+            }
+        }
     }
     private void LateUpdate()
     {
@@ -28,7 +47,7 @@ public class CameraMovement : MonoBehaviour
         diferencia = GetMousePos - transform.position;
         transform.position = origen - diferencia;
 
-        if(transform.position.x > maxX)
+        if (transform.position.x > maxX)
         {
             transform.position = new Vector3(maxX, transform.position.y, transform.position.z);
         }
@@ -46,4 +65,15 @@ public class CameraMovement : MonoBehaviour
         }
     }
     private Vector3 GetMousePos => cam.ScreenToWorldPoint(Input.mousePosition);
+    public void ApplyShake()
+    {
+        shaking = strenght;
+    }
+    Vector3 RandomOffset()
+    {
+        transform.position = startPos;
+        var x = Random.Range(-shaking, shaking);
+        var y = Random.Range(-shaking, shaking);
+        return transform.position + new Vector3(x, y, 0);
+    }
 }

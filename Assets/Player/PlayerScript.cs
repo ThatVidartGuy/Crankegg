@@ -9,7 +9,8 @@ public class PlayerScript : MonoBehaviour
 {
     private BuildManager buildManager;
     private Animator anim;
-    private Animator legAnim;
+    public Animator spriteAnim;
+    public Animator legAnim;
 
     [Header("Positions")]
     public List<Vector3Int> positions;
@@ -48,7 +49,6 @@ public class PlayerScript : MonoBehaviour
     private void Start()
     {
         anim = GetComponent<Animator>();
-        legAnim = transform.GetChild(0).GetComponent<Animator>();
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
@@ -85,6 +85,8 @@ public class PlayerScript : MonoBehaviour
 
                 walkSound.pitch = Random.Range(0.7f, 1.3f);
                 walkSound.Play();
+
+                spriteAnim.SetTrigger("Walk");
             }
 
             transform.position = Vector3.Lerp(transform.position, posToGo, speed * Time.fixedDeltaTime);
@@ -110,10 +112,13 @@ public class PlayerScript : MonoBehaviour
                 }
 
                 multiplier = 1;
+
+                var pos = Vector3Int.RoundToInt(transform.position);
+                var tileInPos = buildManager.grid.GetTile(pos);
+
                 foreach (GameObject trampolin in GameObject.FindGameObjectsWithTag("Trampolin"))
                 {
                     var script = trampolin.GetComponent<ObjectScript>();
-                    var pos = Vector3Int.RoundToInt(transform.position);
 
                     if (script.pos == pos)
                     {
@@ -125,14 +130,12 @@ public class PlayerScript : MonoBehaviour
                 foreach (GameObject escalera in GameObject.FindGameObjectsWithTag("Escalera"))
                 {
                     var script = escalera.GetComponent<ObjectScript>();
-                    var pos = Vector3Int.RoundToInt(transform.position);
 
                     if (script.pos == pos)
                     {
                         onLadder = true;
                     }
                 }
-
                 Vector3Int newDir = Vector3Int.RoundToInt(transform.position + dir * multiplier);
 
                 if (buildManager.grid.GetTile(newDir))//Grid
@@ -141,9 +144,7 @@ public class PlayerScript : MonoBehaviour
 
                     if (tile.name.Contains("wall")) Rotate(true);
                     else if (tile.name.Contains("box"))
-                    {
-                        var pos = Vector3Int.RoundToInt(transform.position);
-                        var tileInPos = buildManager.grid.GetTile(pos);
+                    {            
                         if (tileInPos && tileInPos.name.Contains("box"))
                         {
                             Avanzar(newDir);
@@ -228,6 +229,7 @@ public class PlayerScript : MonoBehaviour
     void OnSpike(Vector3Int newDir)
     {
         Avanzar(newDir);
+        Camera.main.GetComponent<CameraMovement>().ApplyShake();
 
         dead = true;
         dieSound.Play();
@@ -259,6 +261,8 @@ public class PlayerScript : MonoBehaviour
             positions.Count == directions.Count);
 
         if (positions.Count < 2) yield break;
+
+        walkSound.Play();
 
         var lastPos = positions.Count - 1;
         var lastDir = directions.Count - 1;
