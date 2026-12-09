@@ -1,5 +1,5 @@
-using System.Collections.Generic;
 using System.Collections;
+using System.Collections.Generic;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -17,6 +17,7 @@ public class PlayerScript : MonoBehaviour
     [Header("Positions")]
     public List<Vector3Int> positions;
     public List<Vector3> directions;
+    [SerializeField] public Dictionary<Vector3Int, List<Vector3Int>> paredes;
     public Vector3 posToGo;
     public Vector3 dir;
     public bool savedDir;
@@ -56,8 +57,8 @@ public class PlayerScript : MonoBehaviour
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
-        SavePos();
-        SaveDir();
+        // SavePos();
+        //SaveDir();
     }
     private void FixedUpdate()
     {
@@ -65,6 +66,15 @@ public class PlayerScript : MonoBehaviour
         {
             if (!playingParticle)
             {
+                var posInt = Vector3Int.RoundToInt(transform.position);
+                var tileInPos = buildManager.grid.GetTile(posInt);
+                if (tileInPos && tileInPos.name == "box")
+                {
+                    if (!paredes.ContainsKey(posInt)) paredes.Add(posInt, new List<Vector3Int>());
+                    paredes[posInt].Add(posInt);
+                    buildManager.grid.SetTile(posInt, buildManager.boxCantTake);
+                }
+
                 savedDir = false;
                 playingParticle = true;
 
@@ -146,11 +156,23 @@ public class PlayerScript : MonoBehaviour
                 {
                     TileBase tile = buildManager.grid.GetTile(newDir);
 
-                    if (tile.name.Contains("wall")) Rotate(true);
+                    if (tile.name.Contains("wall")) Rotate();
                     else if (tile.name.Contains("box"))
                     {
                         if ((tileInPos && tileInPos.name.Contains("box")) || onLadder)
                         {
+                            if (onLadder)
+                            {
+                                var posInt = Vector3Int.RoundToInt(newDir);
+                                var tileInPos2 = buildManager.grid.GetTile(posInt);
+                                if (tileInPos2 && tileInPos2.name == "box")
+                                {
+                                    if (!paredes.ContainsKey(posInt)) paredes.Add(posInt, new List<Vector3Int>());
+                                    paredes[posInt].Add(posInt);
+                                    buildManager.grid.SetTile(posInt, buildManager.boxCantTake);
+                                }
+                            }
+
                             if (buildManager.pasosGrid.GetTile(newDir))
                             {
                                 OnSpike(newDir);
@@ -162,7 +184,7 @@ public class PlayerScript : MonoBehaviour
                         }
                         else
                         {
-                            Rotate(true);
+                            Rotate();
                         }
                     }
                     else if (tile.name.Contains("kill")) OnSpike(newDir);
@@ -188,7 +210,10 @@ public class PlayerScript : MonoBehaviour
                 }
                 else if (buildManager.pasosGrid.GetTile(newDir))//Paso
                 {
-                    OnSpike(newDir);
+                    TileBase tile = buildManager.pasosGrid.GetTile(newDir);
+
+                    if (tile)
+                        OnSpike(newDir);
                 }
                 else
                 {
@@ -200,6 +225,9 @@ public class PlayerScript : MonoBehaviour
                 cooldown += Time.fixedDeltaTime;
             }
         }
+    }
+    void Box()
+    {
     }
     void OnArrow(Vector3Int newDir, ObjectScript script)
     {
@@ -247,6 +275,12 @@ public class PlayerScript : MonoBehaviour
     {
         puntosText.text = puntos.ToString();
 
+        if (dead)
+        {
+            legAnim.SetInteger("State", 3);
+            anim.SetInteger("State", 4);
+        }
+
         if (Input.GetKeyDown(KeyCode.Z))
         {
             StartUndo();
@@ -254,6 +288,10 @@ public class PlayerScript : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R))
         {
             ResetScene();
+        }
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            Pausar();
         }
     }
     public void StartUndo()
@@ -267,34 +305,69 @@ public class PlayerScript : MonoBehaviour
     void SaveDir()
     {
         directions.Add(dir);
+
+        var nextPos = Vector3Int.RoundToInt(transform.position + dir);
     }
     IEnumerator Undo()
     {
         yield return new WaitUntil(() =>
             positions.Count == directions.Count);
 
-        if (positions.Count < 2) yield break;
+        if (positions.Count < 1) yield break;
 
         var pitch = Random.Range(0.7f, 1.3f);
         SoundManager.PlaySound(SoundType.UNDO);
 
-        var lastPos = positions.Count - 1;
-        var lastDir = directions.Count - 1;
+        var index = positions.Count - 1;
 
-        if (buildManager.pasosGrid.GetTile(positions[lastPos]))
+        if (buildManager.pasosGrid.GetTile(positions[index]))
         {
-            TileBase tile = buildManager.pasosGrid.GetTile(positions[lastPos]);
+            TileBase tile = buildManager.pasosGrid.GetTile(positions[index]);
 
-            if (tile)
+            if (tile && tile.name.Contains("kill"))
             {
-                buildManager.pasosGrid.SetTile(positions[lastPos], null);
+                buildManager.pasosGrid.SetTile(positions[index], null);
                 ChangePuntos(-1);
             }
         }
 
-        transform.position = positions[lastPos];
+        if (paredes.ContainsKey(positions[index]))
+        {
+            var grid = buildManager.grid;
+            foreach (var wallPos in paredes[positions[index]])
+            {
+                var tile = grid.GetTile(wallPos);
+                if (tile && tile.name == buildManager.boxCantTake.name)
+                {
+                    bool anotherBox = false;
+
+                    foreach (var posRotated in paredes.Values)
+                    {
+                        if (posRotated == paredes[positions[index]])
+                            continue;
+
+                        foreach (Vector3Int posWall in posRotated)
+                        {
+                            if (posWall == wallPos)
+                            {
+                                if (grid.GetTile(posWall) && grid.GetTile(posWall).name == buildManager.boxCantTake.name)
+                                {
+                                    anotherBox = true;
+                                }
+                            }
+                        }
+                    }
+
+                    if (!anotherBox) grid.SetTile(wallPos, buildManager.box);
+                }
+            }
+
+            paredes.Remove(positions[index]);
+        }
+
+        transform.position = positions[index];
         posToGo = transform.position;
-        dir = directions[lastDir];
+        dir = directions[index];
 
         cooldown = -.5f * Time.timeScale;
 
@@ -303,8 +376,8 @@ public class PlayerScript : MonoBehaviour
         dead = false;
         savedDir = false;
 
-        positions.RemoveAt(lastPos);
-        directions.RemoveAt(lastDir);
+        positions.RemoveAt(index);
+        directions.RemoveAt(index);
     }
     public void ResetScene()
     {
@@ -312,82 +385,101 @@ public class PlayerScript : MonoBehaviour
         string currentScene = SceneManager.GetActiveScene().name;
         SceneManager.LoadScene(currentScene);
     }
-    void Rotate(bool ob)
+    void Rotate()
     {
-        var posUp = Vector3Int.RoundToInt(transform.position + Vector3.up * multiplier);
-        var posDown = Vector3Int.RoundToInt(transform.position + Vector3.down * multiplier);
-        var posRight = Vector3Int.RoundToInt(transform.position + Vector3.right * multiplier);
-        var posLeft = Vector3Int.RoundToInt(transform.position + Vector3.left * multiplier);
-
-        if (dir.x != 0)
+        if (!FirstRotate())
         {
-            if (CheckIfNotOccupied(posUp))
-            {
-                dir.x = 0;
-                dir.y = 1;
-            }
-            else if (CheckIfNotOccupied(posDown))
-            {
-                dir.x = 0;
-                dir.y = -1;
-            }
-            else if (CheckIfNotOccupied(posRight))
-            {
-                dir.x = 1;
-                dir.y = 0;
-            }
-            else if (CheckIfNotOccupied(posLeft))
-            {
-                dir.x = -1;
-                dir.y = 0;
-            }
-            else if (ob)
-            {
-                Rotate90();
-            }
-        }
-        else
-        {
-            if (CheckIfNotOccupied(posRight))
-            {
-                dir.x = 1;
-                dir.y = 0;
-            }
-            else if (CheckIfNotOccupied(posLeft))
-            {
-                dir.x = -1;
-                dir.y = 0;
-            }
-            else if (CheckIfNotOccupied(posUp))
-            {
-                dir.x = 0;
-                dir.y = 1;
-            }
-            else if (CheckIfNotOccupied(posDown))
-            {
-                dir.x = 0;
-                dir.y = -1;
-            }
-            else if (ob)
-            {
-                Rotate90();
-            }
+            Die();
         }
 
         SetAnim();
     }
-    void Rotate90()
+    bool FirstRotate()
     {
-        if (dir.x != 0)
+        var originalDir = dir;
+
+        var pos = Vector3Int.RoundToInt(transform.position);
+
+        if (!paredes.ContainsKey(pos)) paredes.Add(pos, new List<Vector3Int>());
+
+        Vector3[] dirOrden = new Vector3[] {
+            Vector3.down,
+            Vector3.left,
+            Vector3.up,
+            Vector3.right};
+
+        if (dir.x > 0)
         {
-            dir.y = -dir.x;
-            dir.x = 0;
+            dirOrden = new Vector3[] {
+            Vector3.right,
+            Vector3.up,
+            Vector3.down,
+            Vector3.left};
         }
-        else if (dir.y != 0)
+        else if (dir.x < 0)
         {
-            dir.x = dir.y;
-            dir.y = 0;
+            dirOrden = new Vector3[] {
+            Vector3.left,
+            Vector3.up,
+            Vector3.down,
+            Vector3.right};
         }
+        else if (dir.y > 0)
+        {
+            dirOrden = new Vector3[] {
+            Vector3.up,
+            Vector3.left,
+            Vector3.right,
+            Vector3.down};
+        }
+        else if (dir.y < 0)
+        {
+            dirOrden = new Vector3[] {
+            Vector3.down,
+            Vector3.left,
+            Vector3.right,
+            Vector3.up};
+        }
+
+        dir = dirOrden[0];
+        if (CheckRotation(pos)) return true;
+
+        dir = dirOrden[1];
+        if (CheckRotation(pos)) return true;
+
+        dir = dirOrden[2];
+        if (CheckRotation(pos)) return true;
+
+        dir = dirOrden[3];
+        if (CheckRotation(pos)) return true;
+
+        dir = originalDir;
+        return false;
+    }
+    bool CheckRotation(Vector3Int pos)
+    {
+        var posNext = Vector3Int.RoundToInt(transform.position + dir * multiplier);
+
+        paredes[pos].Add(posNext);
+        var tile = buildManager.grid.GetTile(posNext);
+        if (tile && tile.name == "box")
+        {
+            buildManager.grid.SetTile(posNext, buildManager.boxCantTake);
+        }
+
+        if (CheckIfNotOccupied(posNext)) return true;
+
+        return false;
+    }
+    void Die()
+    {
+        Camera.main.GetComponent<CameraMovement>().ApplyShake();
+
+        positions.Add(Vector3Int.RoundToInt(transform.position));
+        dead = true;
+        SoundManager.PlaySound(SoundType.MUERTE);
+        legAnim.SetInteger("State", 3);
+        anim.SetInteger("State", 4);
     }
     void SetAnim()
     {

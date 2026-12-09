@@ -18,7 +18,8 @@ public class BuildManager : MonoBehaviour
     public Tilemap pasosGrid;
     [SerializeField] public Dictionary<Vector3Int, GameObject> gameobjGrid;
     public PlayerScript player;
-    public Tile wall;
+    public Tile box;
+    public Tile boxCantTake;
     public Modo modoActual;
     public Sprite[] modosSprite;
     public Image modoImage;
@@ -44,7 +45,7 @@ public class BuildManager : MonoBehaviour
             {
                 if (!SomethingInPos(roundedPos))
                 {
-                    grid.SetTile(roundedPos, wall);
+                    grid.SetTile(roundedPos, box);
                 }
             }
             else if (modoActual == Modo.Borrar)
