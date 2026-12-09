@@ -13,21 +13,21 @@ public class ObjectScript : MonoBehaviour
 
         if (dir.x < -5) return;
 
-        if (dir.x > 0)
+        if (transform.rotation == Quaternion.Euler(0, 0, 0))
         {
-            transform.Rotate(0, 0, 0);
+            dir = Vector3.right;
         }
-        else if (dir.x < 0)
+        else if (transform.rotation == Quaternion.Euler(0, 0, 90))
         {
-            transform.Rotate(0, 0, 180);
+            dir = Vector3.up;
         }
-        else if (dir.y > 0)
+        else if (transform.rotation == Quaternion.Euler(0, 0, 180))
         {
-            transform.Rotate(0, 0, 90);
+            dir = Vector3.left;
         }
         else
         {
-            transform.Rotate(0, 0, -90);
+            dir = Vector3.down;
         }
     }
 }

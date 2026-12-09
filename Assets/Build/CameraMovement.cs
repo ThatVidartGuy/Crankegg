@@ -18,8 +18,7 @@ public class CameraMovement : MonoBehaviour
     public Vector3 startPos;
     private void Awake()
     {
-        cam = Camera.main;
-        startPos = transform.position;
+        cam = Camera.main; 
     }
     private void Update()
     {
@@ -27,6 +26,7 @@ public class CameraMovement : MonoBehaviour
         {
             origen = GetMousePos;
         }
+        dragging =  Input.GetMouseButton(0);
 
         if(shaking > 0)
         {
@@ -42,31 +42,35 @@ public class CameraMovement : MonoBehaviour
     }
     private void LateUpdate()
     {
-        if (!dragging) return;
+        if (cam.transform.position.z != -10)
+            cam.transform.position = new Vector3(cam.transform.position.x,
+                cam.transform.position.y, -10);
+
+        if (BuildManager.instance.modoActual != Modo.Mover)
+        {
+            origen = GetMousePos;
+            return;
+        }
+
+        if (!dragging || shaking > 0)
+        {
+            origen = GetMousePos;
+            return;
+        }
 
         diferencia = GetMousePos - transform.position;
         transform.position = origen - diferencia;
 
-        if (transform.position.x > maxX)
-        {
-            transform.position = new Vector3(maxX, transform.position.y, transform.position.z);
-        }
-        if (transform.position.x < -maxX)
-        {
-            transform.position = new Vector3(-maxX, transform.position.y, transform.position.z);
-        }
-        if (transform.position.y > maxY)
-        {
-            transform.position = new Vector3(transform.position.x, maxY, transform.position.z);
-        }
-        if (transform.position.y < -maxY)
-        {
-            transform.position = new Vector3(transform.position.x, -maxY, transform.position.z);
-        }
+        transform.position = new Vector3(
+            Mathf.Clamp(transform.position.x, -maxX, maxX),
+            Mathf.Clamp(transform.position.y, -maxY, maxY),
+            -10
+        );
     }
     private Vector3 GetMousePos => cam.ScreenToWorldPoint(Input.mousePosition);
     public void ApplyShake()
     {
+        startPos = transform.position;
         shaking = strenght;
     }
     Vector3 RandomOffset()

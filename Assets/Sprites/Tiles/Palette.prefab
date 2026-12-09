@@ -42,6 +42,16 @@ Tilemap:
   m_GameObject: {fileID: 1037171466650479266}
   m_Enabled: 1
   m_Tiles:
+  - first: {x: -2, y: -1, z: 0}
+    second:
+      serializedVersion: 2
+      m_TileIndex: 5
+      m_TileSpriteIndex: 5
+      m_TileMatrixIndex: 0
+      m_TileColorIndex: 0
+      m_TileObjectToInstantiateIndex: 65535
+      dummyAlignment: 0
+      m_AllTileFlags: 1073741826
   - first: {x: -1, y: -1, z: 0}
     second:
       serializedVersion: 2
@@ -57,16 +67,6 @@ Tilemap:
       serializedVersion: 2
       m_TileIndex: 3
       m_TileSpriteIndex: 3
-      m_TileMatrixIndex: 0
-      m_TileColorIndex: 0
-      m_TileObjectToInstantiateIndex: 65535
-      dummyAlignment: 0
-      m_AllTileFlags: 1073741825
-  - first: {x: -1, y: 0, z: 0}
-    second:
-      serializedVersion: 2
-      m_TileIndex: 0
-      m_TileSpriteIndex: 0
       m_TileMatrixIndex: 0
       m_TileColorIndex: 0
       m_TileObjectToInstantiateIndex: 65535
@@ -104,7 +104,7 @@ Tilemap:
       m_Flags: 0
   m_TileAssetArray:
   - serializedVersion: 2
-    m_RefCount: 1
+    m_RefCount: 0
     m_Data: {fileID: 11400000, guid: 9e70f7b223a4b0d4093f649ecf555171, type: 2}
   - serializedVersion: 2
     m_RefCount: 1
@@ -118,9 +118,12 @@ Tilemap:
   - serializedVersion: 2
     m_RefCount: 1
     m_Data: {fileID: 11400000, guid: 7728d3649fdc3d2438a6b6092148a5e5, type: 2}
-  m_TileSpriteArray:
   - serializedVersion: 2
     m_RefCount: 1
+    m_Data: {fileID: 11400000, guid: 2cb53e8cb6fc7964596c8305eba67be4, type: 2}
+  m_TileSpriteArray:
+  - serializedVersion: 2
+    m_RefCount: 0
     m_Data: {fileID: -4415704770701272927, guid: 4074e3c86f68df040b1c409d417c0259, type: 3}
   - serializedVersion: 2
     m_RefCount: 1
@@ -133,7 +136,10 @@ Tilemap:
     m_Data: {fileID: -482976661628064355, guid: 4074e3c86f68df040b1c409d417c0259, type: 3}
   - serializedVersion: 2
     m_RefCount: 1
-    m_Data: {fileID: -5314830302759665545, guid: ae733cfeddf9ef245a4d52718708871e, type: 3}
+    m_Data: {fileID: 8204781555460454595, guid: ae733cfeddf9ef245a4d52718708871e, type: 3}
+  - serializedVersion: 2
+    m_RefCount: 1
+    m_Data: {fileID: 9140374123532969576, guid: 4074e3c86f68df040b1c409d417c0259, type: 3}
   m_TileMatrixArray:
   - serializedVersion: 2
     m_RefCount: 5
@@ -283,7 +289,7 @@ Grid:
   m_CellGap: {x: 0, y: 0, z: 0}
   m_CellLayout: 0
   m_CellSwizzle: 0
---- !u!114 &3898895105720556652
+--- !u!114 &4049562850064018456
 MonoBehaviour:
   m_ObjectHideFlags: 0
   m_CorrespondingSourceObject: {fileID: 0}

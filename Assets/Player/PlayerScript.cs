@@ -4,6 +4,7 @@ using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
+using UnityEngine.UI;
 
 public class PlayerScript : MonoBehaviour
 {
@@ -11,6 +12,7 @@ public class PlayerScript : MonoBehaviour
     private Animator anim;
     public Animator spriteAnim;
     public Animator legAnim;
+    public bool dead;
 
     [Header("Positions")]
     public List<Vector3Int> positions;
@@ -33,13 +35,21 @@ public class PlayerScript : MonoBehaviour
     public bool playingParticle;
     public ParticleSystem particle;
     public bool onLadder;
+    private bool jumped;
 
-    [Header("Dead")]
-    public bool dead;
+    [Header("Pausa")]
+    public bool paused;
+    public Image pauseImage;
+    public Sprite[] pauseSprites;
 
     [Header("Puntaje")]
     public int puntos;
     public TextMeshProUGUI puntosText;
+    public int[] puntajes;
+    public Image[] stars;
+    public Sprite[] starsSprite;
+    public UiShouldBe nextLevel;
+
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -56,9 +66,10 @@ public class PlayerScript : MonoBehaviour
             if (!playingParticle)
             {
                 savedDir = false;
-
-                particle.Play();
                 playingParticle = true;
+
+                if (jumped) return;
+                particle.Play();
 
                 if (dir.x > 0)
                 {
@@ -87,11 +98,11 @@ public class PlayerScript : MonoBehaviour
         else
         {
             playingParticle = false;
-            particle.Stop();        
+            particle.Stop();
 
             transform.position = posToGo;
 
-            if (dead) return;
+            if (dead || paused) return;
 
             if (cooldown >= waitTime)
             {
@@ -103,6 +114,7 @@ public class PlayerScript : MonoBehaviour
                     savedDir = true;
                 }
 
+                jumped = false;
                 multiplier = 1;
 
                 var pos = Vector3Int.RoundToInt(transform.position);
@@ -137,13 +149,16 @@ public class PlayerScript : MonoBehaviour
                     if (tile.name.Contains("wall")) Rotate(true);
                     else if (tile.name.Contains("box"))
                     {
-                        if (tileInPos && tileInPos.name.Contains("box"))
+                        if ((tileInPos && tileInPos.name.Contains("box")) || onLadder)
                         {
-                            Avanzar(newDir);
-                        }
-                        else if (onLadder)
-                        {
-                            Avanzar(newDir);
+                            if (buildManager.pasosGrid.GetTile(newDir))
+                            {
+                                OnSpike(newDir);
+                            }
+                            else
+                            {
+                                Avanzar(newDir);
+                            }
                         }
                         else
                         {
@@ -230,9 +245,15 @@ public class PlayerScript : MonoBehaviour
     }
     private void Update()
     {
+        puntosText.text = puntos.ToString();
+
         if (Input.GetKeyDown(KeyCode.Z))
         {
             StartUndo();
+        }
+        if (Input.GetKeyDown(KeyCode.R))
+        {
+            ResetScene();
         }
     }
     public void StartUndo()
@@ -267,15 +288,16 @@ public class PlayerScript : MonoBehaviour
             if (tile)
             {
                 buildManager.pasosGrid.SetTile(positions[lastPos], null);
-                puntos--;
-                puntosText.text = puntos + " Tiles";
+                ChangePuntos(-1);
             }
         }
 
         transform.position = positions[lastPos];
         posToGo = transform.position;
         dir = directions[lastDir];
-        cooldown = -.25f;
+
+        cooldown = -.5f * Time.timeScale;
+
         SetAnim();
 
         dead = false;
@@ -286,6 +308,7 @@ public class PlayerScript : MonoBehaviour
     }
     public void ResetScene()
     {
+        Time.timeScale = 1;
         string currentScene = SceneManager.GetActiveScene().name;
         SceneManager.LoadScene(currentScene);
     }
@@ -448,16 +471,68 @@ public class PlayerScript : MonoBehaviour
         Vector3Int pos = Vector3Int.RoundToInt(posToGo);
         buildManager.pasosGrid.SetTile(pos, selectedTile);
 
-        puntos++;
-        puntosText.text = puntos + " Tiles";
+        ChangePuntos(1);
     }
     void Avanzar(Vector3 pos)
     {
-        if (multiplier != 1) SoundManager.PlaySound(SoundType.REBOTE);
+        if (multiplier != 1)
+        {
+            jumped = true;
 
+            SoundManager.PlaySound(SoundType.REBOTE);
+            spriteAnim.SetTrigger("Voltereta");
+
+            if (dir.x > 0)
+            {
+                spriteAnim.SetInteger("Dir", 0);
+            }
+            else if (dir.x < 0)
+            {
+                spriteAnim.SetInteger("Dir", 1);
+            }
+            else if (dir.y > 0)
+            {
+                spriteAnim.SetInteger("Dir", 2);
+            }
+            else
+            {
+                spriteAnim.SetInteger("Dir", 3);
+            }
+        }
         SavePos();
         CreateSpike(Vector3Int.RoundToInt(transform.position));
         posToGo = pos;
         onLadder = false;
+    }
+    public void Pausar()
+    {
+        paused = !paused;
+
+        if (pauseImage.sprite == pauseSprites[0]) pauseImage.sprite = pauseSprites[1];
+        else pauseImage.sprite = pauseSprites[0];
+    }
+    void ChangePuntos(int change)
+    {
+        puntos += change;
+
+        bool hasStar = false;
+
+        for (int i = 0; i < puntajes.Length; i++)
+        {
+            if (puntos >= puntajes[i])
+            {
+                stars[i].sprite = starsSprite[1];
+                stars[i].GetComponent<UiShouldBe>().shouldSize = Vector3.one * 1.1f;
+                hasStar = true;
+            }
+            else
+            {
+                stars[i].sprite = starsSprite[0];
+                stars[i].GetComponent<UiShouldBe>().shouldSize = Vector3.one;
+            }
+        }
+
+        if (hasStar) nextLevel.GetComponent<UiShouldBe>().shouldPos.y = -70;
+        else nextLevel.GetComponent<UiShouldBe>().shouldPos.y = 0;
     }
 }

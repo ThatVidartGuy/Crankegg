@@ -3,16 +3,28 @@ using UnityEngine;
 
 public class ScaleGame : MonoBehaviour
 {
-    public int currentSpeed;
-    public float[] speeds;
     public TextMeshProUGUI text;
+    private void Update()
+    {
+        text.text = Time.timeScale.ToString();
+    }
     public void NextSpeed()
     {
-        currentSpeed += 1;
-        if (currentSpeed > speeds.Length - 1)
-            currentSpeed = 0;
+        var time = Time.timeScale;
 
-        Time.timeScale = speeds[currentSpeed];
-        text.text = "x" + speeds[currentSpeed];
+        if(time == 1)
+        {
+            time = 2;
+        }
+        else if (time == 2)
+        {
+            time = 5;
+        }
+        else
+        {
+            time = 1;
+        }
+
+        Time.timeScale = time;
     }
 }
