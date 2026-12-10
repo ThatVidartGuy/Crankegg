@@ -12,6 +12,7 @@ GameObject:
   - component: {fileID: 2069999776980082677}
   - component: {fileID: 8726187973929191006}
   - component: {fileID: 5258160423209703089}
+  - component: {fileID: 7750481215790287556}
   m_Layer: 0
   m_Name: Portal1
   m_TagString: Portal
@@ -132,3 +133,16 @@ MonoBehaviour:
   pos: {x: 0, y: 0, z: 0}
   constructed: 0
   dir: {x: -10, y: 0, z: 0}
+--- !u!114 &7750481215790287556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8067831859149049592}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a33cc0137c9584d9bfaf7b57efac32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetSpriteColor
+  color: 6

@@ -9,6 +9,7 @@ GameObject:
   serializedVersion: 6
   m_Component:
   - component: {fileID: 4426964446261952420}
+  - component: {fileID: 4689114350611643414}
   - component: {fileID: 5463556789875855442}
   - component: {fileID: 8897992077647913225}
   - component: {fileID: 3441008630872244641}
@@ -34,6 +35,19 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &4689114350611643414
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 6340229704066571328}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 47a33cc0137c9584d9bfaf7b57efac32, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::SetSpriteColor
+  color: 5
 --- !u!212 &5463556789875855442
 SpriteRenderer:
   serializedVersion: 3

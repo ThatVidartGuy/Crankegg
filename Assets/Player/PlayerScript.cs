@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using System.Linq;
 using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
@@ -40,26 +41,36 @@ public class PlayerScript : MonoBehaviour
 
     [Header("Pausa")]
     public bool paused;
-    public Image pauseImage;
     public Sprite[] pauseSprites;
 
     [Header("Puntaje")]
     public int puntos;
-    public TextMeshProUGUI puntosText;
     public int[] puntajes;
-    public Image[] stars;
     public Sprite[] starsSprite;
-    public UiShouldBe nextLevel;
-
+    public UiShouldBe nextLevel1;
+    public UiShouldBe nextLevel2;
+    public GameObject canvasPC;
+    public GameObject canvasAndroid;
+    private void Awake()
+    {
+#if UNITY_PLATFORM_ANDROID
+            canvasAndroid.SetActive(true);
+            canvasPC.SetActive(false);
+#else
+        canvasPC.SetActive(true);
+        canvasAndroid.SetActive(false);
+#endif
+    }
     private void Start()
     {
         anim = GetComponent<Animator>();
 
         buildManager = BuildManager.instance;
         posToGo = transform.position;
-        // SavePos();
-        //SaveDir();
+
+        canvasAndroid.SetActive(true);
     }
+
     private void FixedUpdate()
     {
         if (Vector3.Distance(transform.position, posToGo) > .01f)
@@ -273,12 +284,15 @@ public class PlayerScript : MonoBehaviour
     }
     private void Update()
     {
-        puntosText.text = puntos.ToString();
-
         if (dead)
         {
             legAnim.SetInteger("State", 3);
             anim.SetInteger("State", 4);
+
+            if (directions.Count > positions.Count)
+            {
+                positions.Add(positions.Last());
+            }
         }
 
         if (Input.GetKeyDown(KeyCode.Z))
@@ -599,9 +613,6 @@ public class PlayerScript : MonoBehaviour
     public void Pausar()
     {
         paused = !paused;
-
-        if (pauseImage.sprite == pauseSprites[0]) pauseImage.sprite = pauseSprites[1];
-        else pauseImage.sprite = pauseSprites[0];
     }
     void ChangePuntos(int change)
     {
@@ -613,18 +624,19 @@ public class PlayerScript : MonoBehaviour
         {
             if (puntos >= puntajes[i])
             {
-                stars[i].sprite = starsSprite[1];
-                stars[i].GetComponent<UiShouldBe>().shouldSize = Vector3.one * 1.1f;
                 hasStar = true;
-            }
-            else
-            {
-                stars[i].sprite = starsSprite[0];
-                stars[i].GetComponent<UiShouldBe>().shouldSize = Vector3.one;
             }
         }
 
-        if (hasStar) nextLevel.GetComponent<UiShouldBe>().shouldPos.y = -70;
-        else nextLevel.GetComponent<UiShouldBe>().shouldPos.y = 0;
+        if (hasStar)
+        { 
+            nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = -70;
+            nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = -70;
+        }
+        else
+        {
+            nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = 0;
+            nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = 0;
+        }
     }
 }

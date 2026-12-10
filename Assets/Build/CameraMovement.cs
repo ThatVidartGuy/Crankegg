@@ -20,6 +20,10 @@ public class CameraMovement : MonoBehaviour
     {
         cam = Camera.main; 
     }
+    private void Start()
+    {
+        cam.backgroundColor = PaletaColorManager.GetColor(Colores.NEGRO);
+    }
     private void Update()
     {
         if (Input.GetMouseButtonDown(0))

@@ -22,9 +22,6 @@ public class BuildManager : MonoBehaviour
     public Tile boxCantTake;
     public Modo modoActual;
     public Sprite[] modosSprite;
-    public Image modoImage;
-    public Image plusImage;
-    public Image minusImage;
     private void Awake()
     {
         instance = this;
@@ -57,13 +54,17 @@ public class BuildManager : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.Q))
+        if (Input.GetKeyDown(KeyCode.Alpha1))
         {
-            CambiarModo(-1);
+            modoActual = Modo.Construir;
         }
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.Alpha2))
         {
-            CambiarModo(1);
+            modoActual = Modo.Borrar;
+        }
+        if (Input.GetKeyDown(KeyCode.Alpha3))
+        {
+            modoActual = Modo.Mover;
         }
     }
     bool SomethingInPos(Vector3Int pos)
@@ -82,16 +83,6 @@ public class BuildManager : MonoBehaviour
         if (modoNumber < 0) modoNumber = 2;
         if (modoNumber > 2) modoNumber = 0;
 
-        int modoMinus = modoNumber - 1;
-        if (modoMinus < 0) modoMinus = 2;
-
-        int modoPlus = modoNumber + 1;
-        if (modoPlus > 2) modoPlus = 0;
-
         modoActual = (Modo)modoNumber;
-
-        modoImage.sprite = modosSprite[modoNumber];
-        minusImage.sprite = modosSprite[modoMinus];
-        plusImage.sprite = modosSprite[modoPlus];
     }
 }
