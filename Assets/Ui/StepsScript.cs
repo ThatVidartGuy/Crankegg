@@ -4,14 +4,14 @@ using UnityEngine;
 public class StepsScript : MonoBehaviour
 {
     private TextMeshProUGUI text;
-    private PlayerScript playerScript;
+    private LevelManager levelManager;
     private void Start()
     {
         text = GetComponent<TextMeshProUGUI>();
-        playerScript = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerScript>();
+        levelManager = FindAnyObjectByType<LevelManager>();
     }
     private void Update()
     {
-        text.text = playerScript.puntos.ToString();
+        text.text = levelManager.puntos.ToString();
     }
 }

@@ -5,22 +5,22 @@ public class StarScript : MonoBehaviour
 {
     public int id;
     private Image image;
-    private PlayerScript playerScript;
+    private LevelManager levelManager;
     private void Start()
     {
         image = GetComponent<Image>();
-        playerScript = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerScript>();
+        levelManager = FindAnyObjectByType<LevelManager>();
     }
     private void Update()
     {
-        if (playerScript.puntos >= playerScript.puntajes[id])
+        if (levelManager.puntos >= levelManager.puntajes[id])
         {
-            image.sprite = playerScript.starsSprite[1];
+            image.sprite = levelManager.starsSprite[1];
             GetComponent<UiShouldBe>().shouldSize = Vector3.one * 1.1f;
         }
         else
         {
-            image.sprite = playerScript.starsSprite[0];
+            image.sprite = levelManager.starsSprite[0];
             GetComponent<UiShouldBe>().shouldSize = Vector3.one;
         }
     }

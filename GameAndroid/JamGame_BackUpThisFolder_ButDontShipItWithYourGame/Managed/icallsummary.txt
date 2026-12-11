@@ -797,6 +797,7 @@ UnityEngine.Internal.InputUnsafeUtility::GetKeyUpString__Unmanaged
 UnityEngine.Internal.InputUnsafeUtility::GetButtonDown__Unmanaged
 UnityEngine.Internal.InputUnsafeUtility::GetAxisRaw_Injected
 UnityEngine.Internal.InputUnsafeUtility::GetAxisRaw__Unmanaged
+UnityEngine.Internal.InputUnsafeUtility::GetAxis_Injected
 UnityEngine.Internal.InputUnsafeUtility::GetAxis__Unmanaged
 UnityEngine.Jobs.TransformAccess::GetLocalScale
 UnityEngine.Jobs.TransformAccess::GetLocalToWorldMatrix
@@ -1563,6 +1564,7 @@ UnityEngine.SpriteRenderer::get_flipX_Injected
 UnityEngine.SpriteRenderer::get_flipY_Injected
 UnityEngine.SpriteRenderer::get_sprite_Injected
 UnityEngine.SpriteRenderer::get_size_Injected
+UnityEngine.SpriteRenderer::set_color_Injected
 UnityEngine.SpriteRenderer::set_hasSpriteChangeEvents_Injected
 UnityEngine.SpriteRenderer::set_sprite_Injected
 UnityEngine.SpriteRenderer::get_drawMode_Injected
@@ -1842,11 +1844,13 @@ UnityEngine.Tilemaps.Tilemap::GetUsedTilesCount_Injected
 UnityEngine.Tilemaps.Tilemap::Internal_GetUsedTilesNonAlloc_Injected
 UnityEngine.Tilemaps.Tilemap::GetTileAsset_Injected
 UnityEngine.Tilemaps.Tilemap::get_animationFrameRate_Injected
+UnityEngine.Tilemaps.Tilemap::RefreshAllTiles_Injected
 UnityEngine.Tilemaps.Tilemap::RefreshTile_Injected
 UnityEngine.Tilemaps.Tilemap::RefreshTilesNative_Injected
 UnityEngine.Tilemaps.Tilemap::SetTileAsset_Injected
 UnityEngine.Tilemaps.Tilemap::get_orientationMatrix_Injected
 UnityEngine.Tilemaps.Tilemap::get_tileAnchor_Injected
+UnityEngine.Tilemaps.Tilemap::set_color_Injected
 UnityEngine.Tilemaps.TilemapRenderer::OnSpriteAtlasRegistered_Injected
 UnityEngine.Time::get_realtimeSinceStartupAsDouble
 UnityEngine.Time::get_timeAsDouble

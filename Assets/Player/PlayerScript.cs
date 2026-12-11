@@ -10,6 +10,7 @@ using UnityEngine.UI;
 public class PlayerScript : MonoBehaviour
 {
     private BuildManager buildManager;
+    private LevelManager levelManager;
     private Animator anim;
     public Animator spriteAnim;
     public Animator legAnim;
@@ -38,29 +39,9 @@ public class PlayerScript : MonoBehaviour
     public ParticleSystem particle;
     public bool onLadder;
     private bool jumped;
-
-    [Header("Pausa")]
-    public bool paused;
-    public Sprite[] pauseSprites;
-
-    [Header("Puntaje")]
-    public int puntos;
-    public int[] puntajes;
-    public Sprite[] starsSprite;
-    public UiShouldBe nextLevel1;
-    public UiShouldBe nextLevel2;
-    public GameObject canvasPC;
-    public GameObject canvasAndroid;
-    private void Awake()
-    {
-#if UNITY_PLATFORM_ANDROID
-            canvasAndroid.SetActive(true);
-            canvasPC.SetActive(false);
-#else
-        canvasPC.SetActive(true);
-        canvasAndroid.SetActive(false);
-#endif
-    }
+    public TransitionScript transitionScript;
+    public RectTransform transition;
+    public RectTransform canvasRect;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -68,7 +49,7 @@ public class PlayerScript : MonoBehaviour
         buildManager = BuildManager.instance;
         posToGo = transform.position;
 
-        canvasAndroid.SetActive(true);
+        levelManager = FindAnyObjectByType<LevelManager>();
     }
 
     private void FixedUpdate()
@@ -123,7 +104,7 @@ public class PlayerScript : MonoBehaviour
 
             transform.position = posToGo;
 
-            if (dead || paused) return;
+            if (dead || levelManager.paused) return;
 
             if (cooldown >= waitTime)
             {
@@ -237,9 +218,6 @@ public class PlayerScript : MonoBehaviour
             }
         }
     }
-    void Box()
-    {
-    }
     void OnArrow(Vector3Int newDir, ObjectScript script)
     {
         Avanzar(Vector3Int.RoundToInt(newDir));
@@ -278,9 +256,28 @@ public class PlayerScript : MonoBehaviour
         Camera.main.GetComponent<CameraMovement>().ApplyShake();
 
         dead = true;
+        levelManager.Save();
         SoundManager.PlaySound(SoundType.MUERTE);
         legAnim.SetInteger("State", 3);
         anim.SetInteger("State", 4);
+    }
+    void CenterTransition()
+    {
+        if(transitionScript == null)
+        {
+            transitionScript = GameObject.FindAnyObjectByType<TransitionScript>();
+            transition = transitionScript.otherTransform;
+            canvasRect = transitionScript.canvasTranform;
+        }
+
+        if (!transition || !canvasRect) return;
+
+        Vector2 ViewportPosition = Camera.main.WorldToViewportPoint(transform.position);
+        Vector2 WorldObject_ScreenPosition = new Vector2(
+        ((ViewportPosition.x * canvasRect.sizeDelta.x) - (canvasRect.sizeDelta.x * 0.5f)),
+        ((ViewportPosition.y * canvasRect.sizeDelta.y) - (canvasRect.sizeDelta.y * 0.5f)));
+
+        transition.anchoredPosition = WorldObject_ScreenPosition;
     }
     private void Update()
     {
@@ -294,6 +291,10 @@ public class PlayerScript : MonoBehaviour
                 positions.Add(positions.Last());
             }
         }
+        else
+        {
+            CenterTransition();
+        }
 
         if (Input.GetKeyDown(KeyCode.Z))
         {
@@ -302,11 +303,7 @@ public class PlayerScript : MonoBehaviour
         if (Input.GetKeyDown(KeyCode.R))
         {
             ResetScene();
-        }
-        if (Input.GetKeyDown(KeyCode.Space))
-        {
-            Pausar();
-        }
+        } 
     }
     public void StartUndo()
     {
@@ -489,6 +486,7 @@ public class PlayerScript : MonoBehaviour
     {
         Camera.main.GetComponent<CameraMovement>().ApplyShake();
 
+        levelManager.Save();
         positions.Add(Vector3Int.RoundToInt(transform.position));
         dead = true;
         SoundManager.PlaySound(SoundType.MUERTE);
@@ -610,33 +608,29 @@ public class PlayerScript : MonoBehaviour
         posToGo = pos;
         onLadder = false;
     }
-    public void Pausar()
-    {
-        paused = !paused;
-    }
     void ChangePuntos(int change)
     {
-        puntos += change;
+        levelManager.puntos += change;
 
         bool hasStar = false;
 
-        for (int i = 0; i < puntajes.Length; i++)
+        for (int i = 0; i < levelManager.puntajes.Length; i++)
         {
-            if (puntos >= puntajes[i])
+            if (levelManager.puntos >= levelManager.puntajes[i])
             {
                 hasStar = true;
             }
         }
 
         if (hasStar)
-        { 
-            nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = -70;
-            nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = -70;
+        {
+            levelManager.nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = -70;
+            levelManager.nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = -70;
         }
         else
         {
-            nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = 0;
-            nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = 0;
+            levelManager.nextLevel1.GetComponent<UiShouldBe>().shouldPos.y = 0;
+            levelManager.nextLevel2.GetComponent<UiShouldBe>().shouldPos.y = 0;
         }
     }
 }

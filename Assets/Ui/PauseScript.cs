@@ -4,15 +4,15 @@ using UnityEngine.UI;
 public class PauseScript : MonoBehaviour
 {
     private Image image;
-    private PlayerScript playerScript;
+    private LevelManager levelManager;
     private void Start()
     {
         image = GetComponent<Image>();
-        playerScript = GameObject.FindGameObjectWithTag("Player").GetComponent<PlayerScript>();
+        levelManager = FindAnyObjectByType<LevelManager>();
     }
     private void Update()
     {
-        if (playerScript.paused) image.sprite = playerScript.pauseSprites[1];
-        else image.sprite = playerScript.pauseSprites[0];
+        if (levelManager.paused) image.sprite = levelManager.pauseSprites[1];
+        else image.sprite = levelManager.pauseSprites[0];
     }
 }

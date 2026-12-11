@@ -11,7 +11,9 @@ public enum Colores
     OBJETOS,
     PORTAL1,
     PORTAL2,
-    BOTONOUTLINE
+    BOTONOUTLINE,
+    HARD,
+    HARDOUTLINE
 }
 public class PaletaColorManager : MonoBehaviour
 {

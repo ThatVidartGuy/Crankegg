@@ -1,15 +1,18 @@
 using System.Collections;
 using UnityEngine;
+using UnityEngine.Rendering;
 
 public class CameraMovement : MonoBehaviour
 {
     [Header("Movement")]
-    private Vector3 origen;
-    private Vector3 diferencia;
+    public bool menu;
     private Camera cam;
-    public bool dragging;
-    public float maxX;
-    public float maxY;
+    private Vector3 dragOrigin;
+    public float zoomStep;
+    public float minCamSize;
+    public float maxCamSize;
+    public SpriteRenderer mapRenderer;
+    private float minX, minY, maxX, maxY;
 
     [Header("Shake")]
     public float strenght;
@@ -18,7 +21,13 @@ public class CameraMovement : MonoBehaviour
     public Vector3 startPos;
     private void Awake()
     {
-        cam = Camera.main; 
+        cam = Camera.main;
+
+        minX = mapRenderer.transform.position.x - mapRenderer.bounds.size.x / 2f;
+        maxX = mapRenderer.transform.position.x + mapRenderer.bounds.size.x / 2f;
+
+        minY = mapRenderer.transform.position.y - mapRenderer.bounds.size.y / 2f;
+        maxY = mapRenderer.transform.position.y + mapRenderer.bounds.size.y / 2f;
     }
     private void Start()
     {
@@ -26,12 +35,6 @@ public class CameraMovement : MonoBehaviour
     }
     private void Update()
     {
-        if (Input.GetMouseButtonDown(0))
-        {
-            origen = GetMousePos;
-        }
-        dragging =  Input.GetMouseButton(0);
-
         if(shaking > 0)
         {
             shaking = Mathf.Lerp(shaking, 0, shakeFade * Time.deltaTime);
@@ -43,35 +46,63 @@ public class CameraMovement : MonoBehaviour
                 shaking = 0;
             }
         }
+        else
+        {
+            if (!menu)
+            {
+                if(BuildManager.instance.modoActual == Modo.Mover)
+                {
+                    PanCamera();
+                }
+            }
+            else PanCamera();
+        }
     }
-    private void LateUpdate()
+    void PanCamera()
     {
-        if (cam.transform.position.z != -10)
-            cam.transform.position = new Vector3(cam.transform.position.x,
-                cam.transform.position.y, -10);
+        if (Input.GetMouseButtonDown(0))
+            dragOrigin = cam.ScreenToWorldPoint(Input.mousePosition);
 
-        if (BuildManager.instance.modoActual != Modo.Mover)
+        if (Input.GetMouseButton(0))
         {
-            origen = GetMousePos;
-            return;
+            Vector3 difference = dragOrigin - cam.ScreenToWorldPoint(Input.mousePosition);
+
+            cam.transform.position = ClampCam(cam.transform.position + difference);
         }
 
-        if (!dragging || shaking > 0)
-        {
-            origen = GetMousePos;
-            return;
-        }
-
-        diferencia = GetMousePos - transform.position;
-        transform.position = origen - diferencia;
-
-        transform.position = new Vector3(
-            Mathf.Clamp(transform.position.x, -maxX, maxX),
-            Mathf.Clamp(transform.position.y, -maxY, maxY),
-            -10
-        );
+        var wheel = Input.GetAxis("Mouse ScrollWheel");
+        if(wheel < 0) ZoomIn();
+        else if (wheel > 0) ZoomOut();
     }
-    private Vector3 GetMousePos => cam.ScreenToWorldPoint(Input.mousePosition);
+    void ZoomIn()
+    {
+        float newSize = cam.orthographicSize + zoomStep;
+        cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);
+
+        cam.transform.position = ClampCam(cam.transform.position);
+    }
+    void ZoomOut()
+    {
+        float newSize = cam.orthographicSize - zoomStep;
+        cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);
+
+        cam.transform.position = ClampCam(cam.transform.position);
+    }
+    Vector3 ClampCam(Vector3 target)
+    {
+        float camY = cam.orthographicSize;
+        float camX = cam.orthographicSize * cam.aspect;
+
+        float miX = minX + camX;
+        float maX = maxX - camX;
+        float miY = minY + camY;
+        float maY = maxY - camY;
+
+        float newX = Mathf.Clamp(target.x, miX, maX);
+        float newY = Mathf.Clamp(target.y, miY, maY);
+
+        return new Vector3(newX, newY, target.z);
+    }
     public void ApplyShake()
     {
         startPos = transform.position;
