@@ -266,6 +266,7 @@ public class PlayerScript : MonoBehaviour
         if(transitionScript == null)
         {
             transitionScript = GameObject.FindAnyObjectByType<TransitionScript>();
+            if (transitionScript == null) return;
             transition = transitionScript.otherTransform;
             canvasRect = transitionScript.canvasTranform;
         }

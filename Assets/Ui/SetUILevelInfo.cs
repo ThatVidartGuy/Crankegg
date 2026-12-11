@@ -12,6 +12,7 @@ public class SetUILevelInfo : MonoBehaviour
     public Sprite[] estrellasSprite;
     public TextMeshProUGUI pasosText;
     public TextMeshProUGUI nameText;
+    public bool started;
     public void ShowInfo(int estrellas, int points, Vector3 pos,SceneAsset newScene)
     {
         info.SetActive(true);
@@ -33,6 +34,10 @@ public class SetUILevelInfo : MonoBehaviour
     }
     public void Play()
     {
+        if (started) return;
+
+        started = true;
+
         var transition = FindAnyObjectByType<TransitionScript>();
         transition.SceneName = scene.name;
         transition.PlayAnim();

@@ -13,6 +13,7 @@ public class CameraMovement : MonoBehaviour
     public float maxCamSize;
     public SpriteRenderer mapRenderer;
     private float minX, minY, maxX, maxY;
+    public bool android;
 
     [Header("Shake")]
     public float strenght;
@@ -28,6 +29,14 @@ public class CameraMovement : MonoBehaviour
 
         minY = mapRenderer.transform.position.y - mapRenderer.bounds.size.y / 2f;
         maxY = mapRenderer.transform.position.y + mapRenderer.bounds.size.y / 2f;
+
+#if UNITY_EDITOR
+        android = false;
+#elif UNITY_ANDROID
+        android = true;
+#else
+        android = false;
+#endif
     }
     private void Start()
     {
@@ -50,7 +59,7 @@ public class CameraMovement : MonoBehaviour
         {
             if (!menu)
             {
-                if(BuildManager.instance.modoActual == Modo.Mover)
+                if((BuildManager.instance.modoActual == Modo.Mover && android) || !android)
                 {
                     PanCamera();
                 }
@@ -60,10 +69,10 @@ public class CameraMovement : MonoBehaviour
     }
     void PanCamera()
     {
-        if (Input.GetMouseButtonDown(0))
+        if ((Input.GetMouseButtonDown(0) && android) || Input.GetMouseButtonDown(1) || Input.GetMouseButtonDown(2))
             dragOrigin = cam.ScreenToWorldPoint(Input.mousePosition);
 
-        if (Input.GetMouseButton(0))
+        if ((Input.GetMouseButton(0) && android) || Input.GetMouseButton(1) || Input.GetMouseButton(2))
         {
             Vector3 difference = dragOrigin - cam.ScreenToWorldPoint(Input.mousePosition);
 

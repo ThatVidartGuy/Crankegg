@@ -62,10 +62,6 @@ public class BuildManager : MonoBehaviour
         {
             modoActual = Modo.Borrar;
         }
-        if (Input.GetKeyDown(KeyCode.Alpha3))
-        {
-            modoActual = Modo.Mover;
-        }
     }
     bool SomethingInPos(Vector3Int pos)
     {
@@ -75,14 +71,21 @@ public class BuildManager : MonoBehaviour
             || player.posToGo == pos
             || Vector3Int.RoundToInt(player.transform.position) == pos;
     }
-    public void CambiarModo(int add)
+    public void CambiarModo(bool pc)
     {
-        int modoNumber = (int)modoActual;
+        if (pc)
+        {
+            if (modoActual == Modo.Borrar) modoActual = Modo.Construir;
+            else if (modoActual == Modo.Construir) modoActual = Modo.Borrar;
+        }
+        else
+        {
+            int modoNumber = (int)modoActual;
 
-        modoNumber += add;
-        if (modoNumber < 0) modoNumber = 2;
-        if (modoNumber > 2) modoNumber = 0;
+            modoNumber += 1;
+            if (modoNumber > 2) modoNumber = 0;
 
-        modoActual = (Modo)modoNumber;
+            modoActual = (Modo)modoNumber;
+        }
     }
 }

@@ -15,6 +15,7 @@ public class Paleta : ScriptableObject
        new Color(1, 1 ,1 , 1 ),
        new Color(1, 1 ,1 , 1 ),
        new Color(1, 1 ,1 , 1 ),
-       new Color(1, 1 ,1 , 1 )
+       new Color(1, 1 ,1 , 1 ),
+       new Color(1,1 ,1 , 1 )
     };
 }

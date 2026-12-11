@@ -13,7 +13,8 @@ public enum Colores
     PORTAL2,
     BOTONOUTLINE,
     HARD,
-    HARDOUTLINE
+    HARDOUTLINE,
+    PISO
 }
 public class PaletaColorManager : MonoBehaviour
 {
