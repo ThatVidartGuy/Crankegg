@@ -6,19 +6,31 @@ using UnityEngine.UI;
 
 public class SetUILevelInfo : MonoBehaviour
 {
-    public SceneAsset scene;
+    public string scene;
     public GameObject info;
     public Image[] estrellasImages;
     public Sprite[] estrellasSprite;
     public TextMeshProUGUI pasosText;
     public TextMeshProUGUI nameText;
     public bool started;
-    public void ShowInfo(int estrellas, int points, Vector3 pos,SceneAsset newScene)
+    private SaveLoadManager saveLoad;
+    private void Start()
+    {
+        saveLoad = FindAnyObjectByType<SaveLoadManager>();
+    }
+    private void Update()
+    {
+        if(info.activeSelf && Input.GetKeyDown(KeyCode.Return))
+        {
+            Play();
+        }
+    }
+    public void ShowInfo(int estrellas, int points, Vector3 pos, string newScene)
     {
         info.SetActive(true);
 
         scene = newScene;
-        nameText.text = scene.name;
+        nameText.text = scene;
 
         transform.position = pos + new Vector3(0, 1.3f, 0);
 
@@ -36,10 +48,11 @@ public class SetUILevelInfo : MonoBehaviour
     {
         if (started) return;
 
+        saveLoad.SaveGame();
         started = true;
 
         var transition = FindAnyObjectByType<TransitionScript>();
-        transition.SceneName = scene.name;
+        transition.SceneName = scene;
         transition.PlayAnim();
     }
 }

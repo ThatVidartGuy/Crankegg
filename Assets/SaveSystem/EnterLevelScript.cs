@@ -6,7 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class EnterLevelScript : MonoBehaviour
 {
-    public SceneAsset scene;
+    public string scene;
     public string id;
     public int maxPuntaje;
     public int estrellas;
@@ -18,6 +18,10 @@ public class EnterLevelScript : MonoBehaviour
     private bool mouseIn;
     public float scaleSpeed;
     private PlayerMenu player;
+    public GameObject sprite;
+    public string[] levelNeeded;
+    public GameObject block;
+    public bool unlocked;
     private void Start()
     {
         startSize = transform.localScale;
@@ -32,13 +36,25 @@ public class EnterLevelScript : MonoBehaviour
     }
     private void Update()
     {
-        if(player.goingObj == gameObject)
+        if (!unlocked)
+        {
+            return;
+        }
+
+        if (player.goingObj == gameObject)
         {
             if (Vector3.Distance(player.transform.position, player.agent.destination) < .5f)
             {
-                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position,scene);
+                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene);
+                saveLoad.lastLevel = id;
+                sprite.SetActive(false);
+            }
+            else
+            {
+                sprite.SetActive(true);
             }
         }
+        else sprite.SetActive(true);
 
         if (mouseIn)
         {
@@ -71,15 +87,54 @@ public class EnterLevelScript : MonoBehaviour
             maxPuntaje = saveLoad.niveles[id].maxPuntos;
             estrellas = saveLoad.niveles[id].estrellas;
         }
+
+        if(saveLoad.lastLevel == id)
+        {
+            player.agent.enabled = false;
+            player.transform.position = transform.position;
+            Vector3 camPos= transform.position;
+            camPos.z = Camera.main.transform.position.z;
+            Camera.main.transform.position = camPos;
+            player.goingObj = gameObject;
+
+            setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene);
+            saveLoad.lastLevel = id;
+            player.agent.enabled = true;
+        }
+
+        unlocked = true;
+
+        foreach (string lev in levelNeeded)
+        {
+            if (saveLoad.niveles.ContainsKey(lev))
+            {
+                if (saveLoad.niveles[lev].estrellas <= 0) unlocked = false;
+            }
+            else
+            {
+                LevelData newData = new LevelData();
+                newData.maxPuntos = 0;
+                newData.estrellas = 0;
+                newData.puenteAbierto = false;
+                saveLoad.niveles.Add(lev, newData);
+                unlocked = false;
+            }
+        }
+
+        if (unlocked) block.SetActive(false);
     }
     private void OnMouseEnter()
     {
+        if (!unlocked) return;
+
         mouseIn = true;
         levelInfo.ShowInfo(estrellas, maxPuntaje, transform.position);
         shouldSize = shouldSize * 1.05f;
     }   
     private void OnMouseExit()
     {
+        if (!unlocked) return;
+
         mouseIn = false;
         levelInfo.HideInfo();
         shouldSize = startSize;

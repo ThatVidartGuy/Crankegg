@@ -73,11 +73,13 @@ public class LevelManager : MonoBehaviour
                 estrellas = saveLoad.niveles[id].estrellas;
 
             data.estrellas = estrellas;
+            data.puenteAbierto = saveLoad.niveles[id].puenteAbierto;
             saveLoad.niveles[id] = data;
         }
         else
         {
             data.maxPuntos = puntos;
+            data.puenteAbierto = false;
 
             int estrellas = 0;
             foreach (int p in puntajes)

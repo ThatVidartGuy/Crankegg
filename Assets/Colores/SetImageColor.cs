@@ -9,21 +9,34 @@ public class SetImageColor : MonoBehaviour
     public Colores color = Colores.NEGRO;
     private Outline outline;
     public Colores outlineColor = Colores.BOTONOUTLINE;
+    public int lastColor;
     private void Start()
     {
-        image = GetComponent<Image>();
-        if (image)   
-        { 
+        image = GetComponent<Image>();     
+        text = GetComponent<TextMeshProUGUI>();     
+        outline = GetComponent<Outline>();
+        SetColor();
+
+        lastColor = PaletaColorManager.instance.paletaActual;
+    }
+    void SetColor()
+    {
+        if (image)
+        {
             Color c = PaletaColorManager.GetColor(color);
             image.color = new Color(c.r, c.g, c.b, image.color.a);
         }
-
-        text = GetComponent<TextMeshProUGUI>();
         if (text)
             text.color = PaletaColorManager.GetColor(color);
-
-        outline = GetComponent<Outline>();
         if (outline)
             outline.effectColor = PaletaColorManager.GetColor(outlineColor);
+    }
+    private void Update()
+    {
+        if (lastColor != PaletaColorManager.instance.paletaActual)
+        {
+            lastColor = PaletaColorManager.instance.paletaActual;
+            SetColor();
+        }
     }
 }

@@ -11,5 +11,32 @@ EditorBuildSettings:
   - enabled: 1
     path: Assets/Levels/Cant go down.unity
     guid: 5518766d4fb81f6469003877ba196cb4
+  - enabled: 1
+    path: Assets/Levels/Bouncy World.unity
+    guid: ce07fc410354b0648a63ea7714ad2051
+  - enabled: 1
+    path: Assets/Levels/Bunny Hop.unity
+    guid: c1001802189e10c43a0bd44ff54a42d9
+  - enabled: 1
+    path: Assets/Levels/Ladders And Ladders.unity
+    guid: 638d4225550595a499829efcb41ebecd
+  - enabled: 1
+    path: Assets/Levels/Aperture Science.unity
+    guid: 1a327fe5b60526f42aa2ae8af2c47215
+  - enabled: 1
+    path: Assets/Levels/Ladder Fortress 2.unity
+    guid: 2849caed191af44459854443d639d2df
+  - enabled: 1
+    path: Assets/Levels/The Binding Of Eggdog.unity
+    guid: 7fda9871ecafd4a469b19dfaaeb17af7
+  - enabled: 1
+    path: Assets/Levels/Portal is you.unity
+    guid: 88c8b2ae5da19f5488aec17aef45589c
+  - enabled: 1
+    path: Assets/Levels/The end.unity
+    guid: c2826fa563f54634398dc13a81713918
+  - enabled: 1
+    path: Assets/Levels/Nothing Is Impossible.unity
+    guid: 94affc544bfe16b43a4761d3f452ad6d
   m_configObjects:
     com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 2bcd2660ca9b64942af0de543d8d7100, type: 3}

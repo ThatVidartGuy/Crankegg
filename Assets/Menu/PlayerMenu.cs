@@ -6,7 +6,7 @@ using UnityEngine.AI;
 public class PlayerMenu : MonoBehaviour
 {
     public NavMeshAgent agent;
-    public SceneAsset scene;
+    public string scene;
     public GameObject goingObj;
     private Animator anim;
     public Animator legAnim;
@@ -54,7 +54,8 @@ public class PlayerMenu : MonoBehaviour
     {
         CenterTransition();
 
-        if (Vector3.Distance(transform.position, agent.destination) < .5f)
+        float dist = agent.remainingDistance;
+        if (dist != Mathf.Infinity && agent.pathStatus == NavMeshPathStatus.PathComplete && agent.remainingDistance == 0)
         {
             anim.SetInteger("State", 0);
             legAnim.SetInteger("State", 0);
@@ -101,6 +102,19 @@ public class PlayerMenu : MonoBehaviour
             {
                 anim.SetInteger("State", 2);
                 legAnim.SetInteger("State", 2);
+            }
+        }
+        else if(x == 0)
+        {
+            if (y > 0)
+            {
+                anim.SetInteger("State", 1);
+                legAnim.SetInteger("State", 0);
+            }
+            else if (y < 0)
+            {
+                anim.SetInteger("State", 0);
+                legAnim.SetInteger("State", 0);
             }
         }
     }

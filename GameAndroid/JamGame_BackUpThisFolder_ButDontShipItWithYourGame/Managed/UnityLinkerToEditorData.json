@@ -2,6 +2,49 @@
   "report": {
     "modules": [
       {
+        "name": "AI",
+        "dependencies": [
+          {
+            "name": "NavMeshAgent",
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "NavMeshData",
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "NavMeshObstacle",
+            "scenes": [],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "NavMeshProjectSettings",
+            "scenes": [],
+            "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "NavMeshSettings",
+            "scenes": [
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 1,
+            "icon": null
+          }
+        ]
+      },
+      {
         "name": "AndroidJNI",
         "dependencies": []
       },
@@ -11,7 +54,9 @@
           {
             "name": "AnimationClip",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -19,7 +64,9 @@
           {
             "name": "Animator",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -27,7 +74,9 @@
           {
             "name": "AnimatorController",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -75,7 +124,9 @@
           {
             "name": "AudioBehaviour",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -83,7 +134,9 @@
           {
             "name": "AudioClip",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -91,7 +144,9 @@
           {
             "name": "AudioListener",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -105,7 +160,9 @@
           {
             "name": "AudioResource",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -113,7 +170,9 @@
           {
             "name": "AudioSource",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -172,7 +231,9 @@
           {
             "name": "Camera",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -191,7 +252,9 @@
           },
           {
             "name": "Cubemap",
-            "scenes": [],
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
+            ],
             "dependencyType": 0,
             "icon": null
           },
@@ -210,7 +273,9 @@
           {
             "name": "EditorExtension",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -224,7 +289,9 @@
           {
             "name": "GameObject",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -256,7 +323,9 @@
           {
             "name": "LevelGameManager",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -288,7 +357,9 @@
           {
             "name": "LightmapSettings",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -302,7 +373,9 @@
           {
             "name": "Material",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -328,7 +401,9 @@
           {
             "name": "MonoBehaviour",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -342,7 +417,9 @@
           {
             "name": "MonoScript",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -350,7 +427,9 @@
           {
             "name": "NamedObject",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 1,
             "icon": null
@@ -388,7 +467,9 @@
           {
             "name": "RectTransform",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -402,7 +483,9 @@
           {
             "name": "RenderSettings",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -434,7 +517,9 @@
           {
             "name": "Shader",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -460,7 +545,9 @@
           {
             "name": "Sprite",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -474,7 +561,9 @@
           {
             "name": "SpriteRenderer",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -493,18 +582,14 @@
           },
           {
             "name": "Texture",
-            "scenes": [
-              "Assets/Scenes/SampleScene.unity"
-            ],
-            "dependencyType": 0,
+            "scenes": [],
+            "dependencyType": 1,
             "icon": null
           },
           {
             "name": "Texture2D",
-            "scenes": [
-              "Assets/Scenes/SampleScene.unity"
-            ],
-            "dependencyType": 0,
+            "scenes": [],
+            "dependencyType": 1,
             "icon": null
           },
           {
@@ -530,6 +615,12 @@
             "scenes": [],
             "dependencyType": 1,
             "icon": null
+          },
+          {
+            "name": "Required by AI Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.ai"
           },
           {
             "name": "Required by AndroidJNI Module",
@@ -837,7 +928,9 @@
           {
             "name": "Grid",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1119,7 +1212,9 @@
           {
             "name": "ParticleSystem",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1127,7 +1222,9 @@
           {
             "name": "ParticleSystemRenderer",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1179,9 +1276,23 @@
         "name": "Physics2D",
         "dependencies": [
           {
+            "name": "BoxCollider2D",
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
             "name": "Collider2D",
             "scenes": [],
             "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "CompositeCollider2D",
+            "scenes": [],
+            "dependencyType": 0,
             "icon": null
           },
           {
@@ -1194,6 +1305,14 @@
             "name": "Physics2DSettings",
             "scenes": [],
             "dependencyType": 1,
+            "icon": null
+          },
+          {
+            "name": "PhysicsMaterial2D",
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 0,
             "icon": null
           },
           {
@@ -1273,6 +1392,12 @@
       {
         "name": "Scripting",
         "dependencies": [
+          {
+            "name": "Required by AI Module",
+            "scenes": [],
+            "dependencyType": 2,
+            "icon": "package/com.unity.modules.ai"
+          },
           {
             "name": "Required by AndroidJNI Module",
             "scenes": [],
@@ -1697,7 +1822,9 @@
           {
             "name": "Font",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1740,7 +1867,17 @@
           {
             "name": "Tilemap",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
+            ],
+            "dependencyType": 0,
+            "icon": null
+          },
+          {
+            "name": "TilemapCollider2D",
+            "scenes": [
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1748,7 +1885,9 @@
           {
             "name": "TilemapRenderer",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1778,7 +1917,9 @@
           {
             "name": "Canvas",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null
@@ -1792,7 +1933,9 @@
           {
             "name": "CanvasRenderer",
             "scenes": [
-              "Assets/Scenes/SampleScene.unity"
+              "Assets/Levels/Bouncy World.unity",
+              "Assets/Levels/Cant go down.unity",
+              "Assets/Levels/MainMenu.unity"
             ],
             "dependencyType": 0,
             "icon": null

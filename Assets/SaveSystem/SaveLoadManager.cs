@@ -13,6 +13,7 @@ public class SaveLoadManager : MonoBehaviour
 {
     private string filePath;
     [SerializeField] public Dictionary<string, LevelData> niveles;
+    public string lastLevel;
     public bool loaded;
     private void Start()
     {
@@ -28,17 +29,17 @@ public class SaveLoadManager : MonoBehaviour
             niveles = loadedData.levels;
         }
         loaded = true;
+        lastLevel = loadedData.lastLevel;
     }
     public void SaveGame()
     {
         SaveData data = new SaveData();
 
         data.levels = niveles;
+        data.lastLevel = lastLevel;
 
         string json = JsonUtility.ToJson(data, true);
         File.WriteAllText(filePath, json);
-
-        Debug.Log("Guardo en : " + filePath);
     }
     public SaveData LoadGame()
     {
@@ -46,12 +47,10 @@ public class SaveLoadManager : MonoBehaviour
         {
             string json = File.ReadAllText(filePath);
             SaveData data = JsonUtility.FromJson<SaveData>(json);
-            Debug.Log("Cargado");
             return data;
         }
         else
         {
-            Debug.LogWarning("No hay archivo");
             return null;
         }
     }

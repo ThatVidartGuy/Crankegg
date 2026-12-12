@@ -1,4 +1,5 @@
 using UnityEngine;
+using UnityEngine.Audio;
 
 public enum SoundType
 {
@@ -15,7 +16,6 @@ public class SoundManager : MonoBehaviour
     [SerializeField] private AudioClip[] soundList;
     public static SoundManager instance;
     private AudioSource audioSource;
-
     private void Awake()
     {
         instance = this;

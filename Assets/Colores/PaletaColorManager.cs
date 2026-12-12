@@ -19,15 +19,22 @@ public enum Colores
 public class PaletaColorManager : MonoBehaviour
 {
     public static PaletaColorManager instance;
-    [SerializeField]public List<Paleta> paletas;
+    [SerializeField] public List<Paleta> paletas;
     public int paletaActual;
     private void Awake()
     {
         instance = this;
+        paletaActual = PlayerPrefs.GetInt("Paleta");
     }
     public static Color GetColor(Colores color)
     {
         Color[] currentPaleta = instance.paletas[instance.paletaActual].colores;
         return (currentPaleta[(int)color]);
+    }
+    public void ChangeColor()
+    {
+        paletaActual++;
+        if (paletaActual >= paletas.Count) paletaActual = 0;
+        PlayerPrefs.SetInt("Paleta", paletaActual);
     }
 }

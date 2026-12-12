@@ -3,12 +3,20 @@ using UnityEngine.SceneManagement;
 
 public class TransitionScript : MonoBehaviour
 {
+    public static TransitionScript instance;
     public string SceneName;
     private Animator anim;
     public RectTransform canvasTranform;
     public RectTransform otherTransform;
     private void Awake()
     {
+        if(instance != null && instance != this)
+        {
+            Destroy(gameObject);
+            return;
+        }
+
+        instance = this;
         DontDestroyOnLoad(gameObject);
     }
     private void Start()

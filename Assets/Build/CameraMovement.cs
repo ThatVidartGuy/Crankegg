@@ -83,14 +83,14 @@ public class CameraMovement : MonoBehaviour
         if(wheel < 0) ZoomIn();
         else if (wheel > 0) ZoomOut();
     }
-    void ZoomIn()
+    public void ZoomIn()
     {
         float newSize = cam.orthographicSize + zoomStep;
         cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);
 
         cam.transform.position = ClampCam(cam.transform.position);
     }
-    void ZoomOut()
+    public void ZoomOut()
     {
         float newSize = cam.orthographicSize - zoomStep;
         cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);

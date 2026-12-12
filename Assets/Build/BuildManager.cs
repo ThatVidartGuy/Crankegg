@@ -54,13 +54,10 @@ public class BuildManager : MonoBehaviour
             }
         }
 
-        if (Input.GetKeyDown(KeyCode.Alpha1))
+        if (Input.GetKeyDown(KeyCode.C))
         {
-            modoActual = Modo.Construir;
-        }
-        if (Input.GetKeyDown(KeyCode.Alpha2))
-        {
-            modoActual = Modo.Borrar;
+            if (modoActual == Modo.Borrar) modoActual = Modo.Construir;
+            else if (modoActual == Modo.Construir) modoActual = Modo.Borrar;
         }
     }
     bool SomethingInPos(Vector3Int pos)

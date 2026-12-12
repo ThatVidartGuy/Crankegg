@@ -290,6 +290,7 @@ public class PlayerScript : MonoBehaviour
             if (directions.Count > positions.Count)
             {
                 positions.Add(positions.Last());
+                print("HEYA");
             }
         }
         else
@@ -326,6 +327,8 @@ public class PlayerScript : MonoBehaviour
             positions.Count == directions.Count);
 
         if (positions.Count < 1) yield break;
+
+        if(positions.Count != directions.Count) yield break;
 
         var pitch = Random.Range(0.7f, 1.3f);
         SoundManager.PlaySound(SoundType.UNDO);
