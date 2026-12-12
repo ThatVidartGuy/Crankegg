@@ -10,8 +10,12 @@ public class Mute : MonoBehaviour
     private int lastColor;
     private void Start()
     {
-        SetColor();
         lastColor = PaletaColorManager.instance.paletaActual;
+
+        float volume = PlayerPrefs.GetFloat(type);
+        mixer.SetFloat(type, volume);
+
+        SetColor();
     }
     private void Update()
     {
@@ -47,6 +51,8 @@ public class Mute : MonoBehaviour
             mixer.SetFloat(type, -80);
         }
 
+        mixer.GetFloat(type, out volume);
+        PlayerPrefs.SetFloat(type, volume);
         SetColor();
     }
 }

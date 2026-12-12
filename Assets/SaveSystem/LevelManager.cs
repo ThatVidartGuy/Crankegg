@@ -20,7 +20,7 @@ public class LevelManager : MonoBehaviour
     [Header("Pausa")]
     public bool paused;
     public Sprite[] pauseSprites;
-
+    public bool left;
     private void Awake()
     {
 #if UNITY_EDITOR
@@ -97,6 +97,9 @@ public class LevelManager : MonoBehaviour
     }
     public void SaveAndQuit()
     {
+        if (left) return;
+        left = true;
+
         Save();
         Time.timeScale = 1;
         var transition = FindAnyObjectByType<TransitionScript>();

@@ -6,6 +6,7 @@ using UnityEngine.SceneManagement;
 
 public class EnterLevelScript : MonoBehaviour
 {
+    public string customName;
     public string scene;
     public string id;
     public int maxPuntaje;
@@ -45,7 +46,8 @@ public class EnterLevelScript : MonoBehaviour
         {
             if (Vector3.Distance(player.transform.position, player.agent.destination) < .5f)
             {
-                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene);
+                string st = (customName != "") ? customName : scene;
+                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, st);
                 saveLoad.lastLevel = id;
                 sprite.SetActive(false);
             }
@@ -97,7 +99,8 @@ public class EnterLevelScript : MonoBehaviour
             Camera.main.transform.position = camPos;
             player.goingObj = gameObject;
 
-            setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene);
+            string st = (customName != "") ? customName : scene;
+            setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, st);
             saveLoad.lastLevel = id;
             player.agent.enabled = true;
         }

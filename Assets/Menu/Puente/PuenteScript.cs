@@ -1,3 +1,5 @@
+using NavMeshPlus.Components;
+//using Unity.AI.Navigation;
 using System.Collections;
 using UnityEngine;
 
@@ -6,6 +8,8 @@ public class PuenteScript : MonoBehaviour
     public string[] levelOpens;
     private Animator anim;
     private SaveLoadManager saveLoad;
+    public GameObject obstacle;
+    public NavMeshSurface surface;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -30,6 +34,12 @@ public class PuenteScript : MonoBehaviour
         }
         if (open)
         {
+            if (obstacle != null)
+            {
+                obstacle.SetActive(false);
+                surface.BuildNavMesh();
+            }
+           
             if (saveLoad.niveles[levelOpens[0]].puenteAbierto)
             {
                 anim.SetTrigger("Puente");

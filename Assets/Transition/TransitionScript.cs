@@ -8,6 +8,7 @@ public class TransitionScript : MonoBehaviour
     private Animator anim;
     public RectTransform canvasTranform;
     public RectTransform otherTransform;
+    public AudioSource click;
     private void Awake()
     {
         if(instance != null && instance != this)
@@ -23,6 +24,15 @@ public class TransitionScript : MonoBehaviour
     {
         canvasTranform = GetComponent<RectTransform>();
         anim = GetComponent<Animator>();
+    }
+    private void Update()
+    {
+        if (Input.GetMouseButtonDown(0)) 
+        {
+            var pitch = Random.Range(0.7f, 1.3f);
+            click.pitch = pitch;
+            click.Play();
+        }
     }
     public void PlayAnim()
     {

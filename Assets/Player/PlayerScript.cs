@@ -6,6 +6,7 @@ using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
 using UnityEngine.UI;
+using static UnityEditor.PlayerSettings;
 
 public class PlayerScript : MonoBehaviour
 {
@@ -54,6 +55,22 @@ public class PlayerScript : MonoBehaviour
 
     private void FixedUpdate()
     {
+        foreach (GameObject trampolin in GameObject.FindGameObjectsWithTag("Trampolin"))
+        {
+            var script = trampolin.GetComponent<ObjectScript>();
+
+            var pos2 = Vector3Int.RoundToInt(transform.position);
+            if (script.pos == pos2)
+            {
+                multiplier = 2;
+                trampolin.GetComponent<Animator>().SetBool("On", true);
+            }
+            else
+            {
+                trampolin.GetComponent<Animator>().SetBool("On", false);
+            }
+        }
+
         if (Vector3.Distance(transform.position, posToGo) > .01f)
         {
             if (!playingParticle)

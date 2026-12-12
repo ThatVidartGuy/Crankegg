@@ -10,9 +10,6 @@ public class PlayerMenu : MonoBehaviour
     public GameObject goingObj;
     private Animator anim;
     public Animator legAnim;
-    public AudioSource walkSound;
-    public float wait1;
-    public float wait2;
     public TransitionScript transitionScript;
     public RectTransform transition;
     public RectTransform canvasRect;
@@ -23,14 +20,6 @@ public class PlayerMenu : MonoBehaviour
         agent = GetComponent<NavMeshAgent>();
         agent.updateRotation = false;
         agent.updateUpAxis = false;
-
-        InvokeRepeating("PlaySound", wait1, wait2);
-    }
-    void PlaySound()
-    {
-        var pitch = Random.Range(0.7f, 1.3f);
-        walkSound.pitch = pitch;
-        walkSound.Play();
     }
     void CenterTransition()
     {
@@ -58,13 +47,9 @@ public class PlayerMenu : MonoBehaviour
         if (dist != Mathf.Infinity && agent.pathStatus == NavMeshPathStatus.PathComplete && agent.remainingDistance == 0)
         {
             anim.SetInteger("State", 0);
-            legAnim.SetInteger("State", 0);
-            walkSound.volume = 0;
+            legAnim.SetInteger("State", 3);
             return;
         }
-
-        walkSound.volume = 1;
-
         var x = agent.desiredVelocity.x;
         var y = agent.desiredVelocity.y;
 
