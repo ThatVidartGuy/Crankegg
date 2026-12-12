@@ -10,6 +10,7 @@ public class PuenteScript : MonoBehaviour
     private SaveLoadManager saveLoad;
     public GameObject obstacle;
     public NavMeshSurface surface;
+    public GameObject nextLevel;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -34,6 +35,8 @@ public class PuenteScript : MonoBehaviour
         }
         if (open)
         {
+            if(nextLevel != null) nextLevel.SetActive(true);
+
             if (obstacle != null)
             {
                 obstacle.SetActive(false);

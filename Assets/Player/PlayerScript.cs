@@ -43,6 +43,7 @@ public class PlayerScript : MonoBehaviour
     public TransitionScript transitionScript;
     public RectTransform transition;
     public RectTransform canvasRect;
+    public bool fake;
     private void Start()
     {
         anim = GetComponent<Animator>();
@@ -51,6 +52,7 @@ public class PlayerScript : MonoBehaviour
         posToGo = transform.position;
 
         levelManager = FindAnyObjectByType<LevelManager>();
+        SetAnim();
     }
 
     private void FixedUpdate()
@@ -235,6 +237,12 @@ public class PlayerScript : MonoBehaviour
             }
         }
     }
+    void RestorePos()
+    {
+        Time.timeScale = 1;
+        string currentScene = SceneManager.GetActiveScene().name;
+        SceneManager.LoadScene(currentScene);
+    }
     void OnArrow(Vector3Int newDir, ObjectScript script)
     {
         Avanzar(Vector3Int.RoundToInt(newDir));
@@ -280,7 +288,9 @@ public class PlayerScript : MonoBehaviour
     }
     void CenterTransition()
     {
-        if(transitionScript == null)
+        if (fake) return;
+
+        if (transitionScript == null)
         {
             transitionScript = GameObject.FindAnyObjectByType<TransitionScript>();
             if (transitionScript == null) return;
@@ -319,10 +329,14 @@ public class PlayerScript : MonoBehaviour
         {
             StartUndo();
         }
+        if (Input.GetKeyDown(KeyCode.Escape))
+        {
+            RestorePos();
+        }
         if (Input.GetKeyDown(KeyCode.R))
         {
             ResetScene();
-        } 
+        }
     }
     public void StartUndo()
     {
@@ -345,7 +359,7 @@ public class PlayerScript : MonoBehaviour
 
         if (positions.Count < 1) yield break;
 
-        if(positions.Count != directions.Count) yield break;
+        if (positions.Count != directions.Count) yield break;
 
         var pitch = Random.Range(0.7f, 1.3f);
         SoundManager.PlaySound(SoundType.UNDO);
@@ -413,9 +427,10 @@ public class PlayerScript : MonoBehaviour
     }
     public void ResetScene()
     {
-        Time.timeScale = 1;
-        string currentScene = SceneManager.GetActiveScene().name;
-        SceneManager.LoadScene(currentScene);
+        for (int i = positions.Count; i > 0; i--)
+        {
+            StartCoroutine(Undo());
+        }
     }
     void Rotate()
     {

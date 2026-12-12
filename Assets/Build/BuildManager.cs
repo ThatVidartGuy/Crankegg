@@ -4,6 +4,7 @@ using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.Tilemaps;
 using UnityEngine.UI;
+using static UnityEditor.PlayerSettings;
 
 public enum Modo
 {
@@ -18,6 +19,7 @@ public class BuildManager : MonoBehaviour
     public Tilemap pasosGrid;
     [SerializeField] public Dictionary<Vector3Int, GameObject> gameobjGrid;
     public PlayerScript player;
+    public PlayerScript[] players;
     public Tile box;
     public Tile boxCantTake;
     public Modo modoActual;
@@ -65,8 +67,23 @@ public class BuildManager : MonoBehaviour
         return grid.GetTile(pos)
             || pasosGrid.GetTile(pos)
             || gameobjGrid.ContainsKey(pos)
-            || player.posToGo == pos
+            || PlayerInPos(pos)
             || Vector3Int.RoundToInt(player.transform.position) == pos;
+    }
+    bool PlayerInPos(Vector3Int pos)
+    {
+        if (players == null || players.Length == 0)
+        {
+            return player.posToGo == pos;
+        }
+        else
+        {
+            foreach (var pl in players)
+            {
+                if (pl.posToGo == pos) return true;
+            }
+        }
+        return false;
     }
     public void CambiarModo(bool pc)
     {

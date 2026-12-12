@@ -25,12 +25,13 @@ public class SetUILevelInfo : MonoBehaviour
             Play();
         }
     }
-    public void ShowInfo(int estrellas, int points, Vector3 pos, string newScene)
+    public void ShowInfo(int estrellas, int points, Vector3 pos, string newScene, string customName)
     {
         info.SetActive(true);
 
         scene = newScene;
-        nameText.text = scene;
+        string t = (customName != "") ? customName : scene;
+        nameText.text = t;
 
         transform.position = pos + new Vector3(0, 1.3f, 0);
 

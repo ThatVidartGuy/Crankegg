@@ -23,6 +23,7 @@ public class EnterLevelScript : MonoBehaviour
     public string[] levelNeeded;
     public GameObject block;
     public bool unlocked;
+    public bool lastLevel;
     private void Start()
     {
         startSize = transform.localScale;
@@ -46,8 +47,7 @@ public class EnterLevelScript : MonoBehaviour
         {
             if (Vector3.Distance(player.transform.position, player.agent.destination) < .5f)
             {
-                string st = (customName != "") ? customName : scene;
-                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, st);
+                setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene, customName);
                 saveLoad.lastLevel = id;
                 sprite.SetActive(false);
             }
@@ -99,13 +99,23 @@ public class EnterLevelScript : MonoBehaviour
             Camera.main.transform.position = camPos;
             player.goingObj = gameObject;
 
-            string st = (customName != "") ? customName : scene;
-            setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, st);
+            setUILevelInfo.ShowInfo(estrellas, maxPuntaje, transform.position, scene, customName);
             saveLoad.lastLevel = id;
             player.agent.enabled = true;
+            player.agent.SetDestination(transform.position);
         }
 
         unlocked = true;
+
+        if (!saveLoad.niveles.ContainsKey(id))
+        {
+            LevelData newData = new LevelData();
+            newData.maxPuntos = 0;
+            newData.estrellas = 0;
+            newData.puenteAbierto = false;
+            saveLoad.niveles.Add(id, newData);
+            unlocked = false;
+        }
 
         foreach (string lev in levelNeeded)
         {
@@ -125,6 +135,7 @@ public class EnterLevelScript : MonoBehaviour
         }
 
         if (unlocked) block.SetActive(false);
+        else if (lastLevel) gameObject.SetActive(false);
     }
     private void OnMouseEnter()
     {
