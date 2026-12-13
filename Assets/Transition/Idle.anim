@@ -50,7 +50,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Iri/Tapar
+    path: Iri
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -71,7 +71,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Iri
+    path: Tapar
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -84,7 +84,7 @@ AnimationClip:
   m_ClipBindingConstant:
     genericBindings:
     - serializedVersion: 2
-      path: 1250710017
+      path: 2842537429
       attribute: 2086281974
       script: {fileID: 0}
       typeID: 1
@@ -94,7 +94,7 @@ AnimationClip:
       isSerializeReferenceCurve: 0
       metaData: 0
     - serializedVersion: 2
-      path: 2842537429
+      path: 506932438
       attribute: 2086281974
       script: {fileID: 0}
       typeID: 1
@@ -215,7 +215,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Iri/Tapar
+    path: Iri
     classID: 1
     script: {fileID: 0}
     flags: 0
@@ -236,7 +236,7 @@ AnimationClip:
       m_PostInfinity: 2
       m_RotationOrder: 4
     attribute: m_IsActive
-    path: Iri
+    path: Tapar
     classID: 1
     script: {fileID: 0}
     flags: 0

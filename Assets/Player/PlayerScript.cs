@@ -1,13 +1,9 @@
 using System.Collections;
 using System.Collections.Generic;
 using System.Linq;
-using TMPro;
 using UnityEngine;
 using UnityEngine.SceneManagement;
 using UnityEngine.Tilemaps;
-using UnityEngine.UI;
-using static UnityEditor.PlayerSettings;
-
 public class PlayerScript : MonoBehaviour
 {
     private BuildManager buildManager;
@@ -352,7 +348,7 @@ public class PlayerScript : MonoBehaviour
 
         var nextPos = Vector3Int.RoundToInt(transform.position + dir);
     }
-    IEnumerator Undo()
+    public IEnumerator Undo()
     {
         yield return new WaitUntil(() =>
             positions.Count == directions.Count);

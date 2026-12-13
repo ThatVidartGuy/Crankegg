@@ -14,6 +14,7 @@ public class CameraMovement : MonoBehaviour
     public SpriteRenderer mapRenderer;
     private float minX, minY, maxX, maxY;
     public bool android;
+    public bool lastLevel;
 
     [Header("Shake")]
     public float strenght;
@@ -44,6 +45,14 @@ public class CameraMovement : MonoBehaviour
     }
     private void Update()
     {
+        if (transform.position.z != -10) 
+        {
+            var pos = new Vector3();
+            pos = transform.position;
+            pos.z = -10;
+            transform.position = pos;
+        }
+
         if(shaking > 0)
         {
             shaking = Mathf.Lerp(shaking, 0, shakeFade * Time.deltaTime);
@@ -69,10 +78,10 @@ public class CameraMovement : MonoBehaviour
     }
     void PanCamera()
     {
-        if ((Input.GetMouseButtonDown(0) && android) || Input.GetMouseButtonDown(1) || Input.GetMouseButtonDown(2))
+        if ((Input.GetMouseButtonDown(0) && android) || Input.GetMouseButtonDown(2))
             dragOrigin = cam.ScreenToWorldPoint(Input.mousePosition);
 
-        if ((Input.GetMouseButton(0) && android) || Input.GetMouseButton(1) || Input.GetMouseButton(2))
+        if ((Input.GetMouseButton(0) && android) || Input.GetMouseButton(2))
         {
             Vector3 difference = dragOrigin - cam.ScreenToWorldPoint(Input.mousePosition);
 
@@ -85,14 +94,16 @@ public class CameraMovement : MonoBehaviour
     }
     public void ZoomIn()
     {
-        float newSize = cam.orthographicSize + zoomStep;
+        var zoom = (android && lastLevel) ? zoomStep * 15 : zoomStep;
+        float newSize = cam.orthographicSize + zoom;
         cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);
 
         cam.transform.position = ClampCam(cam.transform.position);
     }
     public void ZoomOut()
     {
-        float newSize = cam.orthographicSize - zoomStep;
+        var zoom = (android && lastLevel) ? zoomStep * 15 : zoomStep;
+        float newSize = cam.orthographicSize - zoom;
         cam.orthographicSize = Mathf.Clamp(newSize, minCamSize, maxCamSize);
 
         cam.transform.position = ClampCam(cam.transform.position);

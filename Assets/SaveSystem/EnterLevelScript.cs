@@ -114,7 +114,7 @@ public class EnterLevelScript : MonoBehaviour
             newData.estrellas = 0;
             newData.puenteAbierto = false;
             saveLoad.niveles.Add(id, newData);
-            unlocked = false;
+            if(levelNeeded.Length > 0) unlocked = false;
         }
 
         foreach (string lev in levelNeeded)

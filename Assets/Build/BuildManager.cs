@@ -1,10 +1,7 @@
-using System;
 using System.Collections.Generic;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using UnityEngine.Tilemaps;
-using UnityEngine.UI;
-using static UnityEditor.PlayerSettings;
 
 public enum Modo
 {
@@ -24,9 +21,20 @@ public class BuildManager : MonoBehaviour
     public Tile boxCantTake;
     public Modo modoActual;
     public Sprite[] modosSprite;
+    public bool android;
     private void Awake()
     {
         instance = this;
+    }
+    private void Start()
+    {
+#if UNITY_EDITOR
+        android = false;
+#elif UNITY_ANDROID
+        android = true;
+#else
+        android = false;
+#endif
     }
     private void Update()
     {
@@ -38,16 +46,36 @@ public class BuildManager : MonoBehaviour
         var roundedPos = Vector3Int.RoundToInt(mousePos);
         roundedPos.z = 0;
 
-        if (Input.GetMouseButton(0))
+        if (android)
         {
-            if (modoActual == Modo.Construir)
+            if (Input.GetMouseButton(0))
+            {
+                if (modoActual == Modo.Construir)
+                {
+                    if (!SomethingInPos(roundedPos))
+                    {
+                        grid.SetTile(roundedPos, box);
+                    }
+                }
+                else if (modoActual == Modo.Borrar)
+                {
+                    if (grid.GetTile(roundedPos) && grid.GetTile(roundedPos).name == "box")
+                    {
+                        grid.SetTile(roundedPos, null);
+                    }
+                }
+            }
+        }
+        else
+        {
+            if (Input.GetMouseButton(0))
             {
                 if (!SomethingInPos(roundedPos))
                 {
                     grid.SetTile(roundedPos, box);
                 }
             }
-            else if (modoActual == Modo.Borrar)
+            if (Input.GetMouseButton(1))
             {
                 if (grid.GetTile(roundedPos) && grid.GetTile(roundedPos).name == "box")
                 {
@@ -55,11 +83,19 @@ public class BuildManager : MonoBehaviour
                 }
             }
         }
-
-        if (Input.GetKeyDown(KeyCode.C))
+    }
+    public void StartUndo()
+    {
+        foreach (var pl in players)
         {
-            if (modoActual == Modo.Borrar) modoActual = Modo.Construir;
-            else if (modoActual == Modo.Construir) modoActual = Modo.Borrar;
+            pl.StartCoroutine(pl.Undo());
+        }
+    }
+    public void ResetScene()
+    {
+        foreach (var pl in players)
+        {
+            pl.ResetScene();
         }
     }
     bool SomethingInPos(Vector3Int pos)

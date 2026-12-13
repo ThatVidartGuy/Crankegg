@@ -31,10 +31,15 @@ public class PaletaColorManager : MonoBehaviour
         Color[] currentPaleta = instance.paletas[instance.paletaActual].colores;
         return (currentPaleta[(int)color]);
     }
-    public void ChangeColor()
+    public void ChangeColor(int color)
     {
-        paletaActual++;
-        if (paletaActual >= paletas.Count) paletaActual = 0;
+        if (color == -1)
+        {
+            paletaActual++;
+            if (paletaActual >= paletas.Count) paletaActual = 0;
+        }
+        else paletaActual = color;
+      
         PlayerPrefs.SetInt("Paleta", paletaActual);
     }
 }

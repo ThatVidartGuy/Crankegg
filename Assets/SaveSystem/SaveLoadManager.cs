@@ -24,12 +24,16 @@ public class SaveLoadManager : MonoBehaviour
     void Load()
     {
         SaveData loadedData = LoadGame();
-        if (loadedData != null) 
+
+        if (loadedData != null)
         {
             niveles = loadedData.levels;
+
+            if (loadedData.lastLevel != null)
+                lastLevel = loadedData.lastLevel;
         }
+
         loaded = true;
-        lastLevel = loadedData.lastLevel;
     }
     public void SaveGame()
     {
